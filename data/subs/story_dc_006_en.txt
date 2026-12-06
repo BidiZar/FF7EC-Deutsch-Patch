@@ -1,0 +1,4 @@
+## dc_アスールベヒモスVSシェルク
+440,30,Vincent,Shalua!,bottom
+1130,60,Shelke,Die extreme Stärke dieser\nSchild-Materia...,bottom
+1205,125,Shelke,...ist vergleichbar mit deinem\nBarrierefeld，Azul.,bottom

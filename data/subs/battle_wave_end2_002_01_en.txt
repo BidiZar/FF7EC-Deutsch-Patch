@@ -1,0 +1,31 @@
+## END2
+20,150,,Cloud und die anderen erreichen Nibelheim\nund ruhen sich für die Mission am nächsten Tag aus.,center
+190,170,,Am nächsten Morgen—,center
+825,50,Sephiroth,Wir brechen auf，sobald unser Führer da ist.,bottom
+916,30,Cloud,Jawohl!,bottom
+1018,106,Tifas Vater,Sephiroth，ich muss darauf bestehen，\nSie selbst auf den Berg zu führen.,bottom
+1127,33,Tifas Vater,Meine Tochter ist nicht─,bottom
+1161,30,Tifa,Papa!,bottom
+1240,30,Tifas Vater,Tifa...,bottom
+1305,79,Tifas Vater,Du kannst noch zurück. Du musst das nicht tun.,bottom
+1384,53,Tifa,Ich gehe，und damit basta!,bottom
+1445,95,Tifa,Zwei SOLDATen sind bei mir.\nMir passiert schon nichts!,bottom
+1554,40,Tifas Vater,Schätzchen!,bottom
+1622,88,Tifa,Guten Morgen!\nIch bin heute Ihre Führerin.,bottom
+1713,28,Cloud,Tifa!?,bottom
+1766,44,Cloud,<i>Du</i> bist unsere Führerin?,bottom
+1824,41,Tifa,Allerdings!,bottom
+1880,120,Tifa,Frag hier herum，wen du willst.\nIch bin die Beste.,bottom
+2001,30,Cloud,Du könntest verletzt werden!,bottom
+2043,88,Sephiroth,Nicht，wenn du deine Arbeit machst.,bottom
+2135,30,Sephiroth,Komm.,bottom
+2368,59,Fotograf,Für，äh...die Nachwelt?,bottom
+2415,30,Sephiroth,Nicht heute.,bottom
+2493,37,Fotograf,Kannst <i>du</i> mal mit ihm reden?,bottom
+2593,81,Tifa,Bitte，Sephiroth? Es würde uns viel bedeuten.,bottom
+2700,55,Cloud,Es ist nur ein Foto.,bottom
+2758,50,Cloud,Komm schon，was ist schon dabei?,bottom
+3270,30,Cloud,Danke.,bottom
+3341,40,Fotograf,Bitte lächeln!,bottom
+3389,63,<i>Barret</i>,<i>Klingt，als hättet ihr Spaß gehabt.</i>,bottom
+3504,135,<i>Tifa</i>,<i>Ja... Ich schätze schon. Eine Zeit lang.</i>,bottom

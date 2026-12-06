@@ -1,0 +1,4 @@
+release/
+build/*
+!build/liblzma-5.dll
+!build/liblzma-LICENSE.txt

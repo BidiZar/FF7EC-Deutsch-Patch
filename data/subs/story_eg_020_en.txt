@@ -1,0 +1,28 @@
+## 3-1
+5,145,,Tag 3,center
+165,150,Tifa,Cloud hat noch nie die Schule geschwänzt.\nHoffentlich geht's ihm gut...,bottom
+330,155,,<size=26pix>Du denkst an gestern zurück und machst\ndir Sorgen，dass er in Schwierigkeiten\ngeraten sein könnte.</size>,bottom
+500,150,Tifa,Ich hab ihn gestern nach der Schule\nim Park getroffen.,bottom
+665,160,Tifa,Er hat wie immer Schwünge geübt，\naber irgendwas war anders.,bottom
+840,150,Zack,Du machst dir zu viele Sorgen，Tifa.,bottom
+1005,145,Tifa,Gar nicht!,bottom
+1165,155,Tifa,Er benimmt sich vielleicht wie ein Rowdy，aber\ngeschwänzt hat er noch nie!,bottom
+1335,145,Zack,Jeder schwänzt mal.,bottom
+1495,175,Zack,Schau mich an. Die Leute sind eher überrascht，\nwenn sie mich hier sehen!,bottom
+1690,150,Tifa,Genau das ist das Problem! Ich will nicht，\ndass er sitzen bleibt wie du.,bottom
+1855,165,Zack,Auch wieder wahr. Hahaha!,bottom
+2075,155,Barret,Okay，Leute. Der Unterricht beginnt.,bottom
+2320,160,Barret,Wir machen da weiter，wo wir aufgehört haben.\nSchlagt Seite 57 auf，und...,bottom
+2565,155,Aerith,Ich will mit den Typen reden，die ich gestern\nhinter der Schule gesehen hab!,bottom
+2730,150,Zack,Was für ein Auftritt，Aerith.,bottom
+2900,150,Aerith,Zack... Dich hätte ich hier nicht erwartet.,bottom
+3065,155,Zack,Na ja，irgendwann will ich ja mal fertig werden.,bottom
+3235,150,Aerith,Dann hättest du gar nicht erst\nsitzen bleiben sollen.,bottom
+3400,160,Aerith,Pff，egal... Du da! Neuling!\nWir sehen uns auf dem Dach.,bottom
+3600,150,Zack,Sag bloß...\nDu warst hinter der Schule?,bottom
+3765,150,,Du nickst verlegen.,bottom
+3930,170,Zack,Wusste ich's doch... Obwohl ich dich\nnoch gewarnt hab. Na ja.,bottom
+4200,155,Zack,Ich kümmere mich drum.,bottom
+4445,155,Barret,<size=26pix>Halt，Zack! Wo willst du denn hin!?\nWir sind mitten im Unterricht!\nSchwing deinen Hintern zurück!</size>,bottom
+4615,150,Barret,...Du scheinst zu wissen，was los ist.,bottom
+4780,145,Barret,Geh und hol ihn，ja?,bottom

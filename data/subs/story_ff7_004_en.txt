@@ -1,0 +1,10 @@
+## プラネタリウム
+73,127,Barret,Das ist echt was!,bottom
+230,240,Aerith,So schön... Genau wie der echte.,bottom
+510,250,Bugenhagen,Ja，nicht wahr?\nDas ist mein Labor.,bottom
+830,300,Bugenhagen,Alle Vorgänge im Weltraum sind in diesem\n3D-Holografiesystem erfasst.,bottom
+1237,313,Bugenhagen,Geistesenergie ist die Quelle des Lebens für Bäume，\nVögel und Menschen.,bottom
+1950,220,Bugenhagen,Und nicht nur für Lebewesen.,bottom
+3042,308,Bugenhagen,Sie wird gebraucht，um unseren Planeten zu erhalten.,bottom
+3536,300,Bugenhagen,Und wenn diese Energie verschwände...,bottom
+5285,190,Bugenhagen,...Das sind die Grundlagen der Planetologie.,bottom

@@ -1,0 +1,12 @@
+## END2
+20,180,,Auf Sephiroth konzentriert，kommen sie\nunbemerkt der drohenden Gefahr näher.,center
+770,45,Tifa,Cloud!,bottom
+2790,41,Aerith,Aufwachen!,bottom
+2923,43,Aerith,Weißt du noch，wer ich bin?,bottom
+3015,40,Cloud,Aerith...,bottom
+3120,50,Aerith,Schön，dass du wieder da bist，Cloud.,bottom
+3395,27,Cloud,Sephiroth?,bottom
+3535,78,Cloud,Ich wusste，er ist stark，aber trotzdem...,bottom
+3752,88,Cloud,Die Typen suchen ihn auch.\nGanz sicher.,bottom
+3863,103,Aerith,Ja... Das Gefühl hab ich auch.,bottom
+4022,30,Cloud,Verlieren wir sie nicht.,bottom

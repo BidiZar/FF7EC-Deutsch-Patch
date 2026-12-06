@@ -1,0 +1,15 @@
+## オメガに突っ込むヴィンセント
+755,40,Cloud,Sorry fürs Warten.,bottom
+975,50,Tifa,Hier ist alles frei.,bottom
+1049,101,Barret,Hraaaaaah!,bottom
+1160,80,Barret,Die gehören jetzt dir，Vincent!,bottom
+1300,40,Reeve,Feuer.,bottom
+1410,29,Yuffie,Jawohl!,bottom
+1520,39,Reeve,Und gerade noch rechtzeitig.,bottom
+1595,105,Shelke,Seit wann ist mir so wichtig，\nwas passiert?,bottom
+1780,45,Shelke,Der Rest liegt bei dir.,bottom
+2100,50,,Vincent!,bottom
+2325,60,Vincent,Heh. Ich hab wohl keine Wahl.,bottom
+2400,34,Vincent,Es ist Zeit...,bottom
+2463,47,Vincent,...die Welt zu retten.,bottom
+2710,50,,Ja!,bottom

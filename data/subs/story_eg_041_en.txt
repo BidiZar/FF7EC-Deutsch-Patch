@@ -1,0 +1,14 @@
+## 5-2
+96,84,Cloud,Los geht's!,bottom
+200,83,Zack,Sieht gut aus!,bottom
+291,87,Cloud,Oh nein，nicht mit mir!,bottom
+417,111,Zack,Guter Treffer!,bottom
+640,60,Cloud,Jetzt!,bottom
+707,94,Zack,Gah! Im Ernst!?,bottom
+890,150,Cloud,Hab ich dich erwischt?,bottom
+1155,70,Zack,Schön wär's...,bottom
+1280,100,Zack,Nimm das!,bottom
+1512,68,Cloud,Ngh...,bottom
+1585,155,Cloud,Du hast mich...,bottom
+1808,152,Zack,Puh! Das war knapp.,bottom
+1965,165,Zack,Ganz schön stark，mich so weit zu tr...eiben...,bottom

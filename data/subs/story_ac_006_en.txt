@@ -1,0 +1,30 @@
+## FF7AC_6
+95,60,Marlene,Cloud!,bottom
+3040,90,Cloud,Siehst du，ich wusste，ich wäre keine Hilfe.,bottom
+3150,110,Cloud,Vincent. Was weißt du darüber?,bottom
+3300,100,Vincent,Ich komme oft hierher.,bottom
+3430,80,Vincent,Ich habe gesehen，was Kadajs Gruppe treibt.,bottom
+3560,230,Vincent,<size=26pix>Das Stigma... ist ein Symptom fremder Materie，\ndie den Körper befällt.\nDer Körper versucht，sie zu beseitigen，und übertreibt es.</size>,bottom
+3855,245,Vincent,In unseren Körpern fließt ein Strom，wie der Lebensstrom.\nDieser Strom wehrt bösartige Eindringlinge ab.,bottom
+4140,50,Cloud,Was meinst du mit „Eindringling“?,bottom
+4210,155,Vincent,Das Sephiroth-Gen. Jenovas memetisches Vermächtnis.\nNenn es，wie du willst.,bottom
+4380,85,Cloud,Wenn Kadaj also sagt，er sucht „Mutter“...,bottom
+4475,130,Vincent,Der dunkle Bote des Himmels.\nDie Katastrophe，Jenova.,bottom
+4620,100,Vincent,Wenn sie wollten，könnten sie Sephiroth neu erschaffen.,bottom
+5030,35,Cloud,Marlene!,bottom
+5070,65,Marlene,Cloud! Denzel und Tifa...!,bottom
+5145,35,Cloud,Tifa geht es gut.,bottom
+5190,85,Marlene,Ich will mit ihr reden!,bottom
+5520,100,Cloud,Marlene. Bitte gib mir etwas Zeit.\n,bottom
+5620,150,Cloud,Es gibt einen Kampf auszufechten，\naber es ist nicht so einfach，nur zu kämpfen. Verstehst du?,bottom
+5780,40,Marlene,Nein，tu ich nicht!,bottom
+5830,110,Vincent,Cloud...bist du sicher，dass es ums Kämpfen geht?,bottom
+6110,100,Cloud,Aber... Ich habe dich sterben lassen...,bottom
+6245,175,Aerith,Herumtrödeln，herumzaudern.\nWird es nicht Zeit，dass du vergibst?,bottom
+6520,80,Cloud,Werden Sünden jemals vergeben?,bottom
+6625,40,Vincent,Ich hab's nie versucht.,bottom
+6680,45,Cloud,Du meinst...,bottom
+6740,80,Cloud,Nie versucht...,bottom
+6930,70,Cloud,Marlene，gehen wir.,bottom
+7110,50,Cloud,Nun，ich werd's versuchen.,bottom
+7180,70,Cloud,Ich rufe mit dem Urteil an.,bottom

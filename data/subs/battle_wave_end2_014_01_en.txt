@@ -1,0 +1,20 @@
+## 
+1970,210,Narr,Welch bemerkenswerte Schwertkunst!\nGenug，um sein Heldentum ein für alle Mal zu beweisen.,bottom
+2195,105,Narr,Zu Unrecht eingekerkert und seiner Flügel beraubt...,bottom
+2320,170,Narr,Und dennoch! Alphreid war entschlossen，weiterzuziehen\nund den Himmel zurückzuerobern!,bottom
+2520,60,Narr,Nun，ohne weitere Umschweife...,bottom
+2685,70,Narr,Freunde，leiht mir euer Ohr!,bottom
+2800,190,Narr,Die Geschichte unseres angehenden Helden und der unbeugsamen Prinzessin\nneigt sich dem Ende zu. Nur ein Akt bleibt.,bottom
+3010,80,Narr,Abschied ist wahrlich süßer Schmerz.,bottom
+3100,125,Narr,Doch wie man sagt: Alles Gute hat ein Ende.,bottom
+3240,150,Narr,Wir wünschen uns jedoch，dass diese Geschichte\nnoch lange nach uns bei euch bleibt.,bottom
+3485,130,Narr,Also，meine Freunde，schließt ihr euch uns\nim Kampf gegen die Verzweiflung an?,bottom
+3900,50,Narr,Großartig!,bottom
+4000,70,Narr,Auch wenn unsere Geschichte <i>Loveless</i> heißt...,bottom
+4075,110,Narr,können wir dieser gebrochenen Welt die Hoffnung zurückgeben.,bottom
+4190,110,Narr,Der Drachenkönig Varvados fürchtet nur wahre Liebe.,bottom
+4310,125,Narr,Und so wird unser Held Alphreid ihm ihre Macht offenbaren.,bottom
+4440,140,Narr,Er wird zu seiner Geliebten gehen und ihren\ngesegneten Bund mit einem Kuss verkünden!,bottom
+4760,50,Rosa,Alphreid...,bottom
+5115,145,Varvados,Genug der Scharade! Liebe ist nichts als Illusion!,bottom
+5450,130,Alphreid,Göttin，lass meine Klinge treffen!,bottom

@@ -1,0 +1,29 @@
+## 4-2
+5,145,,Tag 5,center
+165,150,,Cloud und Aerith stehen auf dem Schuldach\nund starren sich finster an.,bottom
+330,155,,Eine große Gruppe Schüler hat sich versammelt，\ndarunter Tifa und Zack.,bottom
+500,165,,Du hast alles versucht，sie aufzuhalten，\naber jetzt kannst du nur noch zusehen.,bottom
+700,140,Cloud,......,bottom
+855,145,Aerith,......,bottom
+1015,155,Tifa,Hör auf，Cloud! Ich fass es nicht，dass du nur\nzum Kämpfen in die Schule kommst.,bottom
+1185,170,Tifa,Bitte，du bist doch Lehrkraft!\nDu musst etwas tun!,bottom
+1435,150,,Du versuchst，Cloud zu überzeugen，\naber er hört nicht zu.,bottom
+1600,145,Cloud,Ich muss das tun，Tifa.,bottom
+1760,160,Tifa,Cloud...,bottom
+1980,145,Zack,......,bottom
+2140,160,,In diesem Moment fliegt die Tür auf，\nund eine wütende Stimme ertönt.,bottom
+2335,160,Barret,Was zum Teufel treibt ihr hier!?,bottom
+2510,155,Tifa,Herr B! Bitte，Sie müssen sie aufhalten!,bottom
+2680,165,Barret,Ihr Bengel macht immer nur Ärger...\nWenn ihr kämpfen wollt，nehm ich's mit euch allen auf!,bottom
+2860,170,Tifa,W-was!?\nHerr B...!,bottom
+3045,160,Barret,<size=26pix>Ich war früher selbst ein ziemlich berühmter\nSchläger，wisst ihr. Ich lass mich doch nicht\nvon ein paar Kindern verdreschen!</size>,bottom
+3220,240,Barret,Und wenn ich gewinne，tritt jeder\nvon euch dem Baseballteam bei!,bottom
+3475,145,Aerith,Klar，mir egal.\nIch verliere sowieso nicht.,bottom
+3640,160,Barret,Ha! Gegen einen Ballspieler\nhast du keine Chance!,bottom
+3820,155,Zack,Ach komm，Herr B，lies mal die Stimmung.,bottom
+4027,160,Barret,Klappe! Das Einzige，was ich lesen muss，\nist der nächste Wurf!,bottom
+4260,145,Barret,Du bist zuerst dran，Cloud.,bottom
+4420,145,Cloud,Warum ich...?,bottom
+4580,160,Barret,Weil ich Baseball in deiner Zukunft sehe.,bottom
+4807,160,Barret,Jetzt gib alles，was du hast!,bottom
+4980,152,Cloud,Na gut...,bottom

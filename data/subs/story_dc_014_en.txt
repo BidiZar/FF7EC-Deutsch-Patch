@@ -1,0 +1,7 @@
+## 闇の中でシェルクを見つけるヴィンセント
+760,100,Shelke,Das ist also das Ende.,bottom
+930,30,Shelke,...!?,bottom
+975,45,Vincent,Ich glaube，das hast du verloren.,bottom
+1055,145,Vincent,Sofern du diesen Ort nicht reizvoll findest，\nschlage ich vor，wir gehen.,bottom
+1225,30,Vincent,Gehen wir.,bottom
+1380,30,Shelke,Mm.,bottom

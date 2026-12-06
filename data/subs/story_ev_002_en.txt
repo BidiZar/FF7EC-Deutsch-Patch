@@ -1,0 +1,13 @@
+## END2コラボ②
+20,180,,Nachdem er die Fassung verloren hat，verlässt Sephiroth\nden Reaktor und verschanzt sich in der Shinra-Villa.,center
+274,150,Sephiroth,Ausgegraben aus einer 2.000 Jahre alten Gesteinsschicht.\nEine Lebensform im Stillstand.,bottom
+492,137,Sephiroth,Professor Gast nannte diese Lebensform „Jenova“.,bottom
+680,229,Sephiroth,[μ]-εγλ 7.7.1977. Jenova als Alte bestätigt.,bottom
+970,213,Sephiroth,[μ]-εγλ 13.9.1977. Jenova-Projekt genehmigt.,bottom
+1265,99,Sephiroth,Also...nannten sie die Lebensform „Jenova“.,bottom
+1405,89,Sephiroth,Und als sie verstanden，was sie war...,bottom
+1567,67,Sephiroth,wurden sie ehrgeizig.,bottom
+1700,84,Cloud,Hey，Sephiroth... Was hast du da?,bottom
+1847,51,Sephiroth,Lass mich in Ruhe.,bottom
+2134,100,<i>Cloud</i>,<i>Und das war's.\nEr blieb im Keller verschanzt...</i>,bottom
+2263,100,<i>Cloud</i>,<i>und las und las...wie ein Besessener.</i>,bottom

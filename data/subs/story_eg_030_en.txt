@@ -1,0 +1,37 @@
+## 4-1
+5,140,,Tag 4,center
+160,145,,<size=26pix>Es ist ein völlig ereignisloser Tag，\nund das Chaos der letzten Tage wirkt\nwie ein Fiebertraum.</size>,center
+320,165,,Du schließt deine Berichte der letzten Tage ab\nund trottest müde nach Hause.,center
+520,150,Tifa,Oh，hey.,bottom
+715,145,,Du drehst dich um und siehst Tifa.,bottom
+875,160,Tifa,Hast du Cloud gesehen?,bottom
+1235,150,Tifa,Er war seit zwei Tagen nicht in der Schule.\nIch mache mir langsam Sorgen...,bottom
+1400,150,Tifa,Ich war bei ihm zu Hause，aber da war er\nauch nicht.,bottom
+1565,170,Tifa,Ich dachte，ich schau mal im Park，weil er\ndort normalerweise seine Schwünge übt...,bottom
+1770,145,Tifa,Aber kein Glück.,bottom
+1930,40,,......,bottom
+1975,40,,............,bottom
+2020,40,,..................,bottom
+2070,155,Tifa,...Ich glaube，es ist meine Schuld，dass er\nplötzlich stärker werden wollte.,bottom
+2240,155,Tifa,<size=26pix>Im Frühling nach unserem Abschluss\nan der Mittelschule wurden wir am Fluss\nvon ein paar Typen belästigt.</size>,bottom
+2410,155,Tifa,Cloud hat sie vertrieben，aber er wurde\nziemlich verprügelt.,bottom
+2580,150,Tifa,<size=26pix>Dann，als die High School anfing，\nredete er plötzlich davon，\nSchläger First Class zu werden.</size>,bottom
+2745,155,Tifa,Jetzt schwingt er nur noch diesen Schläger herum.\nMit Baseball hat er sogar aufgehört.,bottom
+2915,160,Tifa,Ich hasse es，ihn so zu sehen.\nIch vermisse den alten Cloud.,bottom
+3090,175,Tifa,Bitte hilf ihm weiter. Ich weiß，wir können\nihn wieder zu dem machen，der er war!,bottom
+3300,160,Tifa,Jedenfalls sollte ich nach Hause gehen.\nBis morgen!,bottom
+3535,35,,......,bottom
+3580,35,,............,bottom
+3620,35,,..................,bottom
+3660,155,Cloud,Ist sie weg?,bottom
+3910,165,,Du nickst Cloud zu，der genau im\nrichtigen Moment aufgetaucht ist.,bottom
+4140,145,Cloud,Oh... Gut.,bottom
+4300,155,Cloud,*seufz*,bottom
+4525,145,,Du fragst ihn，warum er sich versteckt hat.,bottom
+4685,150,Cloud,Ich...ich hab mich nicht versteckt.,bottom
+4850,155,Cloud,Ich hab nur...eine Pause gemacht.,bottom
+5070,170,,Dir fehlen die Worte auf diese\noffensichtliche Lüge.,bottom
+5360,180,Aerith,Wie lange wollt ihr zwei noch dastehen\nund euch anstarren!?,bottom
+5585,160,Cloud,Du bist...die Anführerin von Team Cetra...Aerith.,bottom
+5750,155,Aerith,Wir haben wohl nie wirklich miteinander geredet，was?,bottom
+5915,155,Cloud,Ja...,bottom

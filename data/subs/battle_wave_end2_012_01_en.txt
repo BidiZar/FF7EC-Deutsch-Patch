@@ -1,0 +1,19 @@
+## 
+200,240,Narr,Seht! Eine mechanische Metropole aus Blut，\nSchweiß und Zahnrädern─die Stadt Guardia.,bottom
+450,100,Narr,Eine unersättliche Maschine ohne Erbarmen.,bottom
+560,210,Narr,Nachbarn auf allen Seiten fielen ihrem Hunger zum Opfer，\nwährend sie immer größer und mächtiger wurde.,bottom
+780,120,Narr,Der Wirbelwind der Eroberung riss\nviele mit sich─auch <i>ihn</i>.,bottom
+910,230,Narr,Alphreid hieß der Reisende. Auf der Suche nach\ndem Segen der Göttin war er allein aufgebrochen.,bottom
+1150,250,Narr,Er stürzte sich ins Getümmel in der Hoffnung，ein Held zu werden...\nnur um in den Kerker geworfen und als Schurke gebrandmarkt zu werden.,bottom
+1615,60,Alphreid,Ich muss fort!,bottom
+#0,0,Alphreid,These bars shall not hold me. I must fly free!,bottom
+1735,145,Alphreid,Lasst mich frei! Meine Klinge dürstet nach Rache!,bottom
+2070,90,Rosa,Alphreid! Bist du unversehrt?,bottom
+2230,90,Alphreid,Rosa! Wie hast du mich gefunden?,bottom
+2470,120,Rosa,Deine klagenden Rufe konnten mein Ohr nicht verfehlen.,bottom
+3180,150,???,Tut keinen Schritt weiter，holde Prinzessin.,bottom
+3350,60,Rosa,Varvados...,bottom
+3460,190,Varvados,Oho! Wagt der Hund，seinem Häscher zu trotzen?,bottom
+3785,100,Alphreid,Jawohl─mit der Gnade der Göttin!,bottom
+3910,200,Alphreid,Wie Sie mich befreit hat，so wird Sie\nauch jetzt meine Klinge führen!,bottom
+4325,165,Garm,Mögen meine höllischen Fänge ihr Ziel finden\nund dein Fleisch kosten!,bottom

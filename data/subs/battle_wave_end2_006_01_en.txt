@@ -1,0 +1,22 @@
+## END2
+20,160,,Nach den Erinnerungen an die Vergangenheit fliehen Cloud und seine Freunde\nvor den Shinra-Truppen aus Kalm in das Grasland.,center
+850,40,Aerith,Schaut euch das an...,bottom
+911,50,Aerith,Alles so <i>grün</i>.,bottom
+1250,99,Aerith,...Ein lebendiger，atmender Planet.,bottom
+1378,142,Aerith,Nach allem，was wir ihm angetan haben，\nist er immer noch stark.,bottom
+1557,46,Red XIII,So mag es aussehen.,bottom
+1619,94,Red XIII,Aber in Wahrheit hält er kaum noch durch.,bottom
+1780,53,Aerith,Ich hab wohl noch viel zu lernen.,bottom
+1835,50,Barret,Was willst du denn wissen?,bottom
+1886,74,Aerith,Hmm... Zum Beispiel...,bottom
+1979,62,Aerith,Wie kommen wir über diese Ebene?,bottom
+2071,62,Barret,Ach komm. Das ist einfach.,bottom
+2134,64,Barret,Wie man überall hinkommt.,bottom
+2220,71,Barret,Richtung aussuchen und loslaufen!,bottom
+2746,104,Tifa,Wir kommen wohl so bald nicht zurück.,bottom
+2870,30,Cloud,Wohl nicht.,bottom
+3069,30,Cloud,Gehen wir.,bottom
+3336,159,Aerith,Und da war er! Der erste Schritt unserer neuen Reise.\nKommst du?,bottom
+3730,37,Red XIII,Folgt mir.,bottom
+3931,30,Barret,Also gut!,bottom
+3967,74,Barret,Dann mal los，Leute!,bottom

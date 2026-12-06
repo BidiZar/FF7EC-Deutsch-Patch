@@ -1,0 +1,93 @@
+226001	Version
+226002	Spieler-ID
+226003	Zum Anzeigen tippen
+226004	ZUM STARTEN TIPPEN
+226006	Bitte wähle deine Leistungseinstellungen.
+226007	*Diese Einstellung kann später geändert werden.
+226008	Cache leeren
+226009	Spieldaten zurücksetzen
+226010	Bitte bestätige, dass du den Nutzungsbedingungen zustimmst und die Datenschutzerklärung gelesen und verstanden hast.
+226011	Zustimmen
+226012	Abbrechen
+226013	Tutorial überspringen?
+226014	*Im Tutorial vergebene Items außer Truhenbelohnungen erhältst du trotzdem.\n*Truhenbelohnungen gibt es beim erneuten Spielen der Episode.
+226015	Cache leeren?
+226016	*Nach dem Leeren des Caches beginnt der Download\\nauf dem Titelbildschirm.\\nEine WLAN-Verbindung wird empfohlen.
+226017	Spieldaten zurücksetzen?
+226018	<align=\"left\">*Wenn du deine Daten später wiederherstellen willst,\\nverknüpfe sie unbedingt vor dem Zurücksetzen.</align>
+226019	Spieldaten können ohne verknüpftes Konto\\nnicht wiederhergestellt werden.\\nFortfahren?
+226020	Name
+226022	Geschenkcode erfolgreich eingegeben
+226023	Geschenkcode bestätigt.
+226024	Bitte gib einen Geschenkcode ein.
+226025	Bist du 18 Jahre oder älter?
+226026	Du kannst deine persönlichen Daten teilen, damit wir deine Interessen besser verstehen und dir über Werbepartner passende Werbung und Angebote zeigen können. \nMöchtest du deine persönlichen Daten teilen?
+226027	Details zu den erfassten Daten und den Richtlinien der Werbe-Drittanbieter findest du über die Schaltfläche unten.
+226028	Details
+226029	Spieldaten zurücksetzen
+226030	Spieldaten wurden zurückgesetzt.
+226031	Cache wurde geleert.
+226032	Zurücksetzen noch nicht möglich, da nicht genug Zeit vergangen ist.\\n*Noch {0} Sek. erforderlich.
+226033	\\n*Häufiges Zurücksetzen kann zu Wartezeiten beim nächsten Zurücksetzen führen.
+226039	Spiel beenden
+226040	Möchtest du das Spiel beenden?
+226042	Spieldaten zurücksetzen
+226044	Nutzungsbedingungen und Datenschutzerklärung
+226045	Bestätigen
+226046	OK
+226048	Alter des Nutzers
+226049	Werbeeinstellungen
+226050	Erfasste Daten: IDFA, IDFV, AAID, IP-Adresse, Android-ID
+226051	Werbe-Drittanbieter\\nTwitter, Inc.　Meta Platforms, Inc.　Adjust GmbH　ironSource Mobile Ltd.\\nAppsFlyer Ltd.　Google LCC　Unity Technologies　Pangle　AppLovin
+226052	*Die Richtlinien werden im Browser deines Geräts angezeigt.
+226053	Twitter-Datenschutzrichtlinie
+226054	Bestätigen
+226055	Cache leeren
+226056	Cache geleert
+226057	Kontosperrung
+226058	Datenschutz
+226059	Werbe-Tracking
+226060	Schalte dies ein, um deine persönlichen Daten zu teilen und Werbung passend zu deinen Interessen zu sehen. Ist es aus, siehst du eventuell gleich viel Werbung, die aber weniger relevant ist.\n\nDetails zu den erfassten Daten und den Richtlinien der Werbe-Drittanbieter findest du über die Schaltfläche unten.
+226061	Du kannst deine Antwort jederzeit im Menü [Optionen] ändern.
+226062	Meta-Datenschutzrichtlinie
+226063	Adjust-Datenschutzrichtlinie
+226064	ironSource-Datenschutzrichtlinie
+226065	AppsFlyer-Datenschutzrichtlinie
+226066	Bestätigen
+226067	*Mit <color=#d9dA59>Spieldaten zurücksetzen</color> kannst du das Spiel von vorne beginnen.
+226068	*Du musst deine Daten vorher <color=#d9dA59>verknüpft</color> haben, um <color=#d9dA59>das Zurücksetzen rückgängig zu machen.</color>
+226069	*So wiederhergestellte Daten haben den <color=#d9dA59>Stand zum Zeitpunkt der Verknüpfung</color>.
+226070	Um dieses Spiel zu spielen, musst du die\n Nutzungsbedingungen und Datenschutzerklärung lesen und akzeptieren.
+226071	Unterbrochene Speicherdaten
+226072	Unterbrochene Speicherdaten eines anderen Geräts werden verworfen.
+226073	Geschenkcode eingeben
+226074	Geschenkcode-Eingabe fehlgeschlagen
+226075	Ja
+226076	Nein
+226077	Auf einem anderen Gerät läuft eine Quest. \\nStartest du das Spiel auf diesem Gerät, wird der Fortschritt auf dem anderen Gerät verworfen. \\nFortfahren?
+226078	Google-Datenschutzrichtlinie
+226079	Unity-Datenschutzrichtlinie
+226080	Bestätigen
+226082	Werbe-Tracking-Einstellung
+226083	Damit die Änderungen wirksam werden, schließe die App bitte und starte sie neu.\n \nMit OK wird die App geschlossen; nicht bestätigte Änderungen gehen verloren. Bitte bestätige alle Änderungen, bevor du OK wählst.
+226084	OK
+226085	Abbrechen
+226087	Auf einem anderen Gerät oder mit nicht übertragenen Daten läuft eine Quest.\\nStartest du das Spiel auf diesem Gerät, werden diese Daten verworfen.\\nFortfahren?
+226088	Nutzungsbedingungen
+226089	Bitte bestätige, dass du unseren\nNutzungsbedingungen zustimmst.
+226090	Nutzungsbedingungen
+226091	NEIN
+226092	JA
+226093	Datenschutzerklärung
+226094	Bitte bestätige, dass du unsere Datenschutzerklärung\ngelesen und verstanden hast.
+226095	Datenschutzerklärung
+226096	NEIN
+226097	JA
+226098	Lokaler Datensparer
+226099	Pangle-Datenschutzrichtlinie
+226100	AppLovin-Datenschutzrichtlinie
+226108	Überspringen
+226109	Inhalt wird übersprungen.\nFortfahren?
+226110	*Du kannst ihn im Menü unter „Abspann-Film“\nerneut ansehen.
+226111	Ja
+226112	Nein

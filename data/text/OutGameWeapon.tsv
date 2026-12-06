@@ -1,0 +1,269 @@
+204001	R-Fähigkeiten
+204002	Arsenal
+204003	Arsenal
+204004	Unt.-Materia
+204005	Werte
+204010	Bestätigen
+204011	Im Besitz
+204020	Verstärken
+204022	Verstärken
+204028	Overboost
+204032	OVERBOOST
+204040	Keine umwandelbaren Waffenteile vorhanden.
+204042	Alle markieren
+204043	Umwandeln
+204046	Waffenteile abholen
+204049	Auto-Umw.
+204051	Tausch
+204052	Waffenmedaille
+204056	Pkt.
+204058	Materia
+204062	Level-Up
+204065	Benötigte Items
+204068	Overboost+
+204073	Rate
+204075	Zurücksetzen
+204077	Im Besitz
+204080	Änderungen verwerfen und zum anderen Charakterbildschirm zurückkehren?
+204081	Keine Waffenteile ausgewählt.
+204082	Wechseln
+204085	Waffenteil x1
+204086	Keine Waffe ausgewählt.
+204087	Träger:
+204088	Waffen
+204089	Materialien
+204090	Optimieren
+204091	Keine Materialien ausgewählt.
+204092	Weitere Verstärkung nicht möglich.
+204093	Level-Grenze kann nicht weiter erhöht werden.
+204094	SELTENHEIT ERHÖHT
+204095	Seltenheit kann nicht weiter erhöht werden.
+204096	Overboost+ nicht weiter möglich.
+204097	Waffe muss mindestens Seltenheit <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> haben.
+204098	Nicht genug Materialien.
+204099	Nicht genug Gil.
+204100	Verstärken
+204101	Folgendes zum Verstärken verbrauchen?
+204102	Level-Grenze erhöhen
+204103	Level-Grenze erhöhen
+204104	Folgendes zum Erhöhen der Level-Grenze verbrauchen?
+204105	Seltenheit erhöhen
+204106	Seltenheit erhöhen
+204107	Folgendes zum Erhöhen der Seltenheit verbrauchen?
+204108	Overboost
+204109	Folgendes für Overboost verbrauchen?
+204110	Overboost+
+204111	Folgendes für Overboost+ verbrauchen?
+204112	Waffe muss auf Max.-Level sein.
+204113	Freigeschaltet, wenn das Max.-Level der Hauptwaffe {0} ist.
+204114	*Hauptwaffe auf Lv. 90.
+204115	*Hauptwaffe auf Lv. 90 und Overboost-Stufe 5.
+204116	*Werte und Effekte als Hauptwaffe angezeigt.
+204117	C-Fähigkeit verbessern
+204118	Freigeschaltet bei Max.-Level {0}.
+204120	ERFOLG
+204121	GROSSER ERFOLG
+204122	Waffenteile in Waffenmedaillen umwandeln?
+204123	Umwandlung abgeschlossen.
+204124	Umwandeln
+204125	Nicht genug Materialien.
+204129	C-Fähigkeit verstärken
+204130	C-Fähigkeit
+204131	S-Fähigkeit
+204132	Charakter wechseln
+204133	Waffenteile umwandeln
+204134	Nicht im Besitz
+204135	Grundwerte
+204136	*Mit Grundwerten angezeigt.
+204137	Aktuelle Werte
+204138	*Werte der Waffe im Besitz.
+204139	C-Fähigkeit Stufe 1
+204140	*Werte auf Lv. 90 und Seltenheit <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>.
+204141	C-Fähigkeit Stufe 2
+204142	*Werte auf Lv. 90 und Seltenheit <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=197><sprite=\"tmp_icon\" index=197><sprite=\"tmp_icon\" index=197><sprite=\"tmp_icon\" index=197>.
+204143	C-Fähigkeit max. Stufe
+204144	*Werte auf Lv. 90 und Seltenheit <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198>.
+204145	Waffenmedaillen abholen
+204146	Waffenmedaillen getauscht
+204147	*Einschalten, um ab jetzt automatisch umzuwandeln.
+204148	*Doppelte Waffen können nur in Waffenteile umgewandelt werden.
+204149	Waffenmedaillen tauschen
+204150	Keine Waffen gelagert.
+204151	Keine Waffenteile zum Umwandeln.
+204152	*Als Hauptwaffe angezeigt.
+204153	Keine Waffe zum Anzeigen.
+204154	*Gedrückt halten für Details
+204155	*x{0} benötigt.
+204156	Zurückgegebene Materialien
+204157	Folgende Materialien wurden zurückgegeben.
+204158	Freigeschaltet nach {0}-maligem Erhöhen der Level-Grenze
+204159	Freigeschaltet bei Max.-Level {0}.
+204160	*Werte auf Lv. {0} und Seltenheit <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>.
+204161	*Werte auf Lv. {0} und Seltenheit <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=197><sprite=\"tmp_icon\" index=197><sprite=\"tmp_icon\" index=197><sprite=\"tmp_icon\" index=197>.
+204162	*Werte auf Lv. {0} und Seltenheit <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198>.
+204163	<sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> Basis
+204164	Bei Erhalt mit Seltenheit <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>.
+204165	*Auf Lv. 140.
+204166	Details Ultimative Waffe
+204167	Prägung
+204168	U-C-Fähigkeit
+204169	*Nur im Platz für ultimative Waffen ausrüstbar.
+204170	Ultimative Waffen verstärken
+204171	Ultimative Waffen
+204172	Prägungseffekte
+204175	Keine Prägung
+204176	Arsenal
+204177	Prägungseffekte
+204178	Effekte
+204182	Prägungseffekte
+204183	Keine Effekte.
+204186	Keine Prägung
+204187	Prägungen
+204188	Prägung
+204189	Materialien
+204190	Besitz {0}
+204191	Prägungspotenzial
+204192	Verwenden
+204193	Prägestein-Effekte
+204194	Art
+204195	Wert
+204196	Chancen
+204199	Plätze
+204200	Chancen
+204203	Prägestein bestätigen
+204204	Gewähltes Item verwenden?
+204205	Abbrechen
+204206	Bestätigen
+204207	Prägungswahl
+204208	Wähle eine Prägung.
+204209	Aktuell
+204210	Neu
+204211	Neu prägen
+204212	Behalten
+204213	Folgende Effekte werden angewendet:
+204214	Bestätigen
+204215	Prägung
+204217	Keine
+204218	Prägung
+204220	Ergebnis Waffenumwandlung
+204221	Folgende Items erhalten:
+204222	*Überzählige Waffen eignen sich nur zur Umwandlung in Items.
+204223	*Weitere Werte in den Waffendetails.
+204226	*Auf Lv. 140.
+204227	Bei Max.
+204228	Arsenal
+204229	*Nur im Platz für ultimative Waffen ausrüstbar.
+204230	Anzahl zum Verwenden wählen.
+204231	Level festlegen
+204232	Level festlegen
+204233	Wähle ein Level.
+204234	Materialien Level-Grenze
+204235	Materialien Level-Verstärkung
+204236	Verstärken
+204237	Abbrechen
+204238	Grenze kann nicht weiter erhöht werden.
+204239	Nicht genug Gil.
+204240	Nicht genug Items.
+204241	{0} verwenden
+204242	Overboost-Stufe wählen
+204243	Wähle eine Overboost-Stufe.
+204244	Max.
+204245	Prägung bestätigen
+204246	Waffe prägen?
+204247	Waffe neu prägen?
+204248	Aktuelle Prägung behalten?
+204249	Nachher
+204250	Vorher
+204251	Bestätigen
+204252	Bestätigen
+204253	Bestätigen
+204254	Stufe festlegen
+204256	*Werte auf Lv. {0} und Seltenheit <sprite=\"tmp_icon\" index=197><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>.
+204257	Nach Umwandlung
+204258	Entfernen/Umwandeln
+204259	Entfernen/Umwandeln
+204260	Waffenmedaillen-Werkstatt
+204261	Waffenteile in Waffenmedaillen umwandeln.
+204262	Werkstatt seltene Waffenmedaillen
+204263	Waffenteile bestimmter <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198>-Waffen in seltene Waffenmedaillen umwandeln.
+204264	Overboost+ entfernen
+204265	Plus-Werte (+) von Overboosts entfernen und in Waffenteile umwandeln.
+204266	Waffenmedaillen-Werkstatt
+204267	Werkstatt seltene Waffenmedaillen
+204268	*Nur Waffenteile von gezogenen <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198>-Waffen können in seltene Waffenmedaillen umgewandelt werden.
+204269	Umw.-Einheit
+204270	Zurücksetzen
+204271	Umwandeln
+204272	Keine Waffenteile zur Umwandlung verfügbar.
+204273	Keine Waffenteile ausgewählt.
+204274	Max. Anzahl umwandelbarer Waffenteile auf einmal: {0}.
+204275	Umwandlung seltene Waffenmedaillen
+204276	Waffenteile in seltene Waffenmedaillen umwandeln?
+204277	Umwandeln
+204278	Umwandlung seltene Waffenmedaillen
+204279	Folgende Items wurden erhalten.
+204280	*Items über der Inventargrenze werden in die Geschenkbox geschickt.
+204281	Overboost+ entfernen
+204282	*Entfernt den Overboost-Plus-Wert (+) der gewählten Waffen und\\nsetzt ihn auf 0 zurück. Der Wert wird in Waffenteile umgewandelt.
+204283	Alle wählen
+204284	Entfernen
+204285	Keine passenden Waffen.
+204286	Keine Waffe ausgewählt.
+204287	Overboost+ entfernen
+204288	Overboost+-Wert der Waffe(n) entfernen und\\nin Waffenteile umwandeln?
+204289	Erhältliche Materialien
+204290	Bestätigen
+204291	Erhältliche Materialien
+204292	Der entfernte +-Wert wird in folgende Materialien umgewandelt.
+204293	Overboost+ entfernen
+204294	Folgende Items wurden erhalten.
+204295	*Items über der Inventargrenze werden in die Geschenkbox geschickt.
+204296	Entfernen/Umwandeln
+204297	Keine umwandelbaren Waffenteile vorhanden.
+204298	Keine passenden Waffen.
+204299	Folgende Items wurden erhalten.
+204300	*Items über der Inventargrenze werden in die Geschenkbox geschickt.
+204306	Medaillentausch
+204307	{0} <sprite=\"tmp_icon\" index=840>
+204308	{0} <sprite=\"tmp_icon\" index=841>
+204309	{0} <sprite=\"tmp_icon\" index=842>
+204310	{0} <sprite=\"tmp_icon\" index=843>
+204311	Anpassung
+204312	Gesperrt
+204313	Freigeschaltet
+204314	Aktiv
+204315	Benötigte Materialien
+204316	Freigeschaltet
+204317	Aktiv
+204318	Anpassung
+204319	Wechseln
+204320	Anpassung ab <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> verfügbar.
+204321	Bereits aktiv.
+204322	Nicht genug Materialien oder Gil.
+204323	Anpassung bestätigen
+204324	Mit der Anpassung fortfahren?
+204325	*Item(s) mit Seltenheit <sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192> oder höher enthalten.
+204326	*Materialien zum Freischalten werden beim Wechsel zu einer anderen Anpassung nicht erstattet.
+204327	Anpassung anwenden?
+204328	Anwenden
+204329	Anpassung anwenden
+204330	{0} ist derzeit aktiv.\nZu {1} wechseln?
+204331	Wechseln
+204332	Anpassung wurde gewechselt.
+204333	Angepasst
+204334	Keine Anpassung
+204335	Herz-Anpassung
+204336	Pik-Anpassung
+204337	Karo-Anpassung
+204338	Kreuz-Anpassung
+204339	<sprite=\"tmp_icon\" index=840> {0}
+204340	<sprite=\"tmp_icon\" index=841> {0}
+204341	<sprite=\"tmp_icon\" index=842> {0}
+204342	<sprite=\"tmp_icon\" index=843> {0}
+204343	Angewendet
+204344	*Zeigt die Anpassungswerte\nzusätzlich zu den aktuellen Waffenwerten.
+204345	C-Fähigkeit ändern
+204346	Anpassung wählen.
+204347	Anpassung angewendet.
+204348	Die gewählte Waffe kann nicht angepasst werden.
+204349	Anbringen

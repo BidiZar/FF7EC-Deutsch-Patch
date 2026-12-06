@@ -1,0 +1,6 @@
+## ガロンバロイル襲撃
+50,60,Glenn,Willst du mir überallhin folgen?\nFür wen hältst du dich，Stamp?
+150,60,Glenn,Genau!\nSo nenne ich dich!
+256,54,Glenn,Stamp!
+310,45,Lucia,Halt die Klappe!
+500,45,Lucia,Glenn，das tut dir hoffentlich leid!

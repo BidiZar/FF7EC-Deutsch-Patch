@@ -1,0 +1,286 @@
+209001	Verbündete
+209002	Materia
+209003	Beschwörungen
+209004	R-Fähigkeiten
+209005	Charaktere
+209006	Ausrüstung
+209007	Dieser Kampf wurde noch nicht abgeschlossen.
+209008	Anführer
+209009	C-Fähigkeit
+209010	Skills
+209011	Dieser Charakter kann nicht entfernt werden.
+209012	Koop-Party kann nicht gebildet werden.
+209013	Party
+209015	Party-Namen ändern
+209019	Ausgerüstetes bevorzugen
+209028	Wechseln
+209029	Entfernen
+209048	{1} nutzt\\n<{0}>\\nals Hauptausrüstung, daher nicht änderbar.
+209051	Hauptausr.
+209052	Nebenausr.
+209069	Du musst einen Namen eingeben.
+209085	Diese Party ist für einen anderen Dungeon festgelegt und kann nicht geändert werden.
+209088	Die Ausrüstung von {0} wird entfernt.\\nFortfahren?
+209089	Ausrüstung wird mit {0} getauscht.\\nFortfahren?
+209090	Eine ausgerüstete Fähigkeitswaffe wird gewechselt. \\nFortfahren?
+209091	Werte
+209092	Hauptausrüstung
+209093	Nebenausrüstung
+209094	LB/Beschwörungen
+209095	Ausrüstung
+209096	Alle
+209101	Bestätigen
+209102	Bitte gib einen Party-Namen ein.
+209105	Party bilden
+209106	Empf. Party
+209113	Einfügen
+209114	Party zurücksetzen
+209115	Party zurücksetzen?
+209116	Zurücksetzen
+209119	Beste Ausr.
+209123	R-Fähigkeitsdetails
+209124	Gesamt
+209126	Bis zum nächsten Lv.:
+209128	+{0} Pkt.
+209129	Ausrüstbare Chara.
+209132	Limit Breaks
+209133	Sonstiges
+209134	Werte-Stream
+209135	Charaktere
+209136	Keine Party zum Einfügen.
+209137	Deine 1. Party kann nicht gelöscht werden.
+209138	Party kann nicht angepasst werden.
+209139	Es wurde keine Party gebildet.
+209140	Während eines laufenden Dungeons kann die Party nicht geändert werden.
+209141	Anführer kann nicht entfernt werden.
+209145	*Gedrückt halten für Details
+209146	Aktuell
+209147	Vorschau
+209148	Nebenwerte
+209149	Ladetempo
+209150	L-Fähigkeit
+209151	UI anzeigen
+209152	UI ausblenden
+209155	*Tippen für Details
+209156	Freigeschaltete Knoten
+209157	Wertebonus
+209158	Limit-Break-Verstärkung
+209160	Charakter
+209161	Waffe
+209162	Werte
+209163	Story-Party
+209169	Bitte wähle Ausrüstung.
+209170	S-Fähigkeit
+209171	*R-Fähigkeiten nicht berücksichtigt.
+209172	Charakter ist bereits in einer Party.
+209173	Freigeschaltet, wenn das Max.-Level der Hauptwaffe {0} ist.
+209174	Tauschmodus\n
+209175	Anpassungsmodus
+209176	Dieser Charakter kann in dieser Story nicht verwendet werden.
+209177	Im Tauschmodus nicht möglich.
+209178	Party kopiert.
+209179	Party-Info kopiert.
+209180	Hauptwaffe
+209181	Fähigk.-Waffe
+209182	L-Fähigkeiten
+209187	Solo-Party bilden
+209188	Koop-Party
+209189	Party überschreiben
+209195	Kampf
+209196	Skin
+209197	Ben. Pkt.
+209199	Tippe auf „Charaktere“\\nund wähle Charaktere als Party-Mitglieder.
+209200	Diese(s) {0} ist derzeit ausgerüstet.
+209201	Für diese Story kann die Party nicht angepasst werden.
+209202	Für Story-Quests kann die Party nicht angepasst werden.
+209205	Charaktere
+209207	Solo {0}
+209208	Koop {0}
+209210	Wurde bereits kopiert.
+209213	Party überschreiben?
+209215	Derzeit von einem Party-Mitglied als Hauptwaffe ausgerüstet.
+209216	Derzeit als Hauptwaffe ausgerüstet.
+209217	{0} \\nkann nicht gewechselt werden, da {1} mit Materia ausgerüstet ist.
+209218	{0} \\nkann nicht geändert werden, da {1} mit einer Nebenwaffe ausgerüstet ist.
+209221	Unterbrochen
+209222	Story-Party
+209223	Stärke:
+209224	Elem./Siegel
+209225	LEIHE
+209227	Bis nächstes
+209228	Lv.
+209229	R-Fähigkeit
+209230	*Fähigkeitswaffen, Nebenwaffen und Nebenausrüstung zählen mit 50 % der angezeigten Punkte.
+209231	Haupt:\\nGesamt
+209232	Neben:\\nGesamt
+209233	Fähigkeiten
+209234	R-Fähigkeiten Hauptausrüstung
+209235	R-Fähigkeiten Nebenausrüstung
+209236	Ausrüstung ändern
+209237	Ausrüstung tauschen
+209238	Ausrüstung ändern
+209239	Fehler
+209240	Diese Ausrüstung kann nicht geändert werden.
+209241	Ausrüsten
+209242	Waffe
+209243	Zwischensumme
+209244	Im Charakter-Stream freischalten
+209245	Wertebonus
+209246	Limit-Break-Verstärkung
+209247	Charakter-Stream
+209248	Stream
+209249	Party-Details
+209250	L-Fähigkeiten
+209251	Limit Break
+209252	Beschwörungsfähigkeit
+209253	Aktuelles Lv.
+209254	Festlegen
+209255	Bestätigen
+209256	Bestätigen
+209257	Bestätigen
+209258	Kein Charakter festgelegt.
+209259	Zu viele Charaktere.
+209260	Nicht genug Charaktere.
+209261	Zu viele Charaktere in der Party.\\n*Max.: {0}
+209262	Nicht genug Charaktere in der Party.\\n*Min.: {0}
+209263	Gesamtpunkte
+209264	Lv.
+209265	Gesamt:
+209266	Charakter
+209267	Party überschreiben
+209268	Diese Party überschreiben?
+209269	Söldneraufträge
+209270	Party
+209271	Kein Charakter ausgewählt.
+209272	Ausgerüstete Materia ersetzen?
+209273	Anderer Spieler
+209274	Gesperrt
+209275	Dungeon-Speicherdaten sind abgelaufen.
+209276	Keine Ausrüstung ausgewählt.
+209277	Gesperrt
+209278	Darf nicht leer bleiben.
+209279	{0} oder weniger Charaktere
+209280	{0} oder mehr Charaktere
+209281	Zu viele Charaktere in der Party.
+209282	Nicht genug Charaktere in der Party.
+209283	Party über dem Maximum.
+209284	Eingeschränkt
+209285	*Wird als Skin übernommen.
+209286	Fertig
+209287	Eine ausgerüstete Fähigkeitswaffe wird gewechselt. \\nFortfahren?
+209288	Eine ausgerüstete Nebenwaffe wird gewechselt.\\nFortfahren?
+209289	Derzeit ausgerüstet.
+209290	Stärke:
+209291	Limit Break
+209292	Party-Strategie
+209293	Party-Strategie
+209294	GAST
+209295	Gastcharakter kann nicht geändert werden.
+209296	Details des Gastcharakters können nicht angezeigt werden.
+209297	R-Fähigkeit (Party)
+209298	PT gesamt
+209299	Party
+209300	Empfohlene Aufstellung
+209301	„Empfohlene Aufstellung“ anwenden?
+209302	*Ausrüstung wird automatisch geändert.
+209303	*Ausrüstung wird automatisch geändert.\n*Party-Charaktere werden automatisch geändert.
+209304	Abbrechen
+209305	Bestätigen
+209306	Beste Ausrüstung
+209307	„Beste Ausrüstung“ anwenden?
+209308	*Ausrüstung wird automatisch geändert.
+209309	Abbrechen
+209310	Bestätigen
+209311	Vorschau
+209312	Ult. Waffen
+209313	Ausrüstung
+209314	Ausrüstung
+209315	Ausr. ändern
+209316	Ausrüstung
+209317	Waffen
+209318	Ultimative Waffen
+209319	Keine Party-Info vorhanden.\nEmpfohlene Aufstellung wurde angewendet.
+209320	Charaktere
+209321	Rollen
+209322	Freigeschaltet
+209323	Wertebonus
+209324	Fähigkeitseffekte
+209325	Streams
+209326	Overspeed verstärken
+209327	Fähigkeiten
+209328	L-Fähigkeiten
+209329	O-Fähigkeiten
+209330	Im Rollen-Stream freischalten
+209331	Empfohlene Aufstellung
+209332	Empfohlene Aufstellung mit folgenden Einstellungen anwenden?
+209333	*Ausrüstung wird automatisch geändert.
+209334	Betroffene Ziele
+209335	Ausrüstungswahl
+209336	Hauptwaffe
+209337	Fähigkeitswaffe
+209338	Ultimative Waffe
+209339	Nebenwaffe
+209340	Materia
+209341	Limit Break / Beschwörungsfähigkeit
+209342	Ausrüstung
+209343	Alle
+209344	Benutzerdefiniert
+209345	Gesamte Ausrüstung
+209346	Ausrüstung
+209347	Pflichtausrüstung kann nicht geändert werden.
+209348	Nicht verfügbare Charaktere können nicht hinzugefügt werden.
+209349	Gesperrte Ausrüstung kann nicht geändert werden.
+209351	Party-Ausrüstungswahl
+209352	R-Fähigkeit
+209353	{0} ist bereits in der Party.
+209354	Chara.
+209355	Ausrüstung
+209356	Ausrüstung & Zusatzausrüstung
+209357	Limit
+209359	E-Fähigkeit
+209360	Ausr.-C-Fähigkeit: An
+209361	Ausr.-C-Fähigkeit: Aus
+209362	Keine
+209363	Materia-C-Fähigkeit aktiv
+209364	Ausr.-C-Fähigkeit aktiv
+209365	Nebenausrüstung
+209366	Diese Ausrüstung hat keine C-Fähigkeiten.
+209367	Derzeit als Hauptausrüstung ausgerüstet.
+209368	Mit der ausgerüsteten Nebenausrüstung tauschen?
+209369	Auto-Fortschritt: An
+209370	Auto-Fortschritt: Aus
+209371	Erweiterte Einstellungen Quest-Auto-Fortschritt
+209372	Quest-Auto-Fortschritt
+209373	Ist diese Einstellung AN, startet im Kampfturm nach dem Abschluss einer Quest automatisch die nächste.\\n*Während des Auto-Fortschritts ist der automatische Ruhemodus deaktiviert.
+209374	Empfohlene Aufstellung automatisch festlegen
+209375	Ist diese Einstellung AN, wird während des Auto-Fortschritts automatisch die empfohlene Aufstellung angewendet.\\nFehlen Pflichtcharaktere, werden sie automatisch eingesetzt.
+209376	Einstellungen
+209377	Ist der Quest-Auto-Fortschritt AUS,\\nkann die automatische Aufstellung nicht aktiviert werden.
+209378	Quest-Auto-Fortschritt läuft
+209379	Bis zum Start
+209380	*Da Pflichtcharaktere fehlten, wurde automatisch die empfohlene Aufstellung angewendet.
+209381	Stopp
+209382	Quest-Auto-Fortschritt bestätigen
+209383	Alle verfügbaren Quests wurden erreicht,\\nder Quest-Auto-Fortschritt wurde gestoppt.
+209384	Alle schaffbaren Quests wurden erreicht,\\nder Quest-Auto-Fortschritt wurde gestoppt.
+209385	Änderungen verwerfen
+209386	Änderungen verwerfen und\\nzum Party-Bildschirm zurückkehren?
+209387	Bestätigen
+209388	Hauptausrüstung
+209389	Die Ausr.-C-Fähigkeit wurde auf „An“ gesetzt, da Ausrüstung mit C-Fähigkeit angelegt wurde.
+209390	Die Ausr.-C-Fähigkeit wurde für alle Charaktere mit C-Fähigkeits-Ausrüstung auf „An“ gesetzt.
+209391	Anpassung wechseln
+209392	Aktuell
+209393	Nach dem Wechsel
+209394	Wählen
+209395	Wechseln
+209398	Passende Waffe nicht ausgerüstet.
+209399	Wähle die Anpassung zum Wechseln.
+209400	Bereits aktiv.
+209401	Anpassung wurde nicht freigeschaltet.
+209402	Anpassung wechseln
+209403	Änderungen verwerfen und zum Party-Bildschirm zurückkehren?
+209404	Bestätigen
+209405	Anpassung wechseln
+209406	Zur gewählten Anpassung wechseln?
+209407	Bestätigen

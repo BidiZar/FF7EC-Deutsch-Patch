@@ -1,0 +1,8 @@
+## FF7AC_9
+1740,40,Barret,Hopp!,bottom
+2100,70,Cid,Hü!,bottom
+2360,40,Cait Sith,Da hast du's!,bottom
+2470,30,Yuffie,Nrrrrah!,bottom
+2855,30,Vincent,Flieg!,bottom
+3170,30,Tifa,Nicht aufgeben!,bottom
+4350,40,Aerith,Bereit?,bottom

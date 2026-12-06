@@ -1,0 +1,402 @@
+240001	Event endet:
+240002	Event-Info
+240003	Dein Rang
+240004	Highscore
+240005	Gruppen-ID: {0}
+240006	Bitte warte, bis die Ergebnisse ausgewertet sind.
+240007	Das Event ist beendet.
+240008	Wird berechnet
+240009	Solo
+240010	Koop
+240011	Rangliste
+240012	Freundes-Rangliste
+240013	Dein Rang
+240014	Punktebelohnungen
+240015	Ranglistenbelohnungen
+240016	Prüfung der Beschwörungen
+240017	Dungeon-Rangliste
+240018	Kritische Bedrohung
+240019	Saison-Story
+240020	Raserei-Kampf
+240021	Spez. Belohnungen
+240022	Siegesziehung endet:
+240023	Tausch endet:
+240024	Siegesziehung
+240025	Prüfung der Beschwörungen
+240026	Beschwörungskampf
+240027	Kritische Bedrohung
+240028	Kampf: Kritische Bedrohung
+240029	Saison-Story
+240030	Pkt.
+240031	Bis zum nächsten Lv.:
+240032	Tausch
+240033	Story-Level-Info
+240034	Mit steigendem Story-Level werden weitere Story-Optionen verfügbar.
+240035	Optionen
+240036	Freischalten
+240037	Mission
+240038	Story-Level
+240039	Solo
+240040	Boss
+240041	Belohnungen
+240042	Ep. {0}\n
+240043	Alle abholen
+240045	Endergebnis
+240046	Dein Rang
+240048	Solo
+240049	Koop
+240050	Solo
+240051	Koop
+240052	Spieler mit CRASH-Abschluss
+240053	*Für Solo und Koop werden bis zu {0} Spieler vom ältesten zum neuesten Abschlussdatum angezeigt.
+240054	*Die angezeigten Namen entsprechen dem Zeitpunkt der Auswertung.
+240056	*Diese Infos stammen vom Zeitpunkt der Berechnung.
+240057	*Zeigt ausgewählte Spieler mit Abschluss
+240060	{0} und darunter
+240061	Events
+240062	Events
+240063	Keine Versuche übrig.
+240064	Spieler
+240065	NORMAL
+240066	Belohnungen
+240067	Freischaltung in: {0}
+240068	Event-Info
+240069	Dungeon-Rangliste
+240070	Siegesziehungs-Ticket
+240071	Das Event ist beendet.
+240072	Das Event ist beendet.
+240073	Belohnungen wurden bereits abgeholt.
+240074	Punkteanforderungen nicht erfüllt.
+240075	Noch nicht verfügbar.
+240076	Keine Belohnungen verfügbar.
+240077	Rang
+240078	Jetzt antreten
+240079	Keine nationale Rangliste.
+240080	Keine Freundes-Rangliste verfügbar.
+240081	Keine Punktebelohnungen verfügbar.
+240082	Keine Ranglistenbelohnungen.
+240083	Anleitung
+240084	Hauptpreise
+240085	Erhalten:
+240086	Limitierte Preise
+240087	Siegesziehung
+240088	Preisdetails
+240089	Erhaltene Preise
+240090	*Bereits besessene Waffen werden automatisch in Waffenteile umgewandelt.
+240091	*Preise gehen bei vollem Inventar in die Geschenkbox.
+240092	*Bereits besessene Waffen werden ins Arsenal geschickt.
+240093	Abholen
+240094	Abgeholt
+240095	Punktebelohnungen abholen
+240096	Folgende Belohnungen wurden erhalten.
+240097	Rangbelohnungen
+240098	Folgende Belohnungen wurden erhalten.
+241001	Siegesziehungen
+241002	Preise erhältst du mit Siegesziehungs-Tickets aus den laufenden Events.
+241003	Preise
+241004	Die Anzahl der Haupt- und limitierten Preise auf dem aktuellen Level ist begrenzt.\\nFür Standardpreise gibt es keine Begrenzung.\\n\\nBei der Siegesziehung wird zuerst die Preiskategorie nach den Chancen gezogen.\\nWerden Haupt- oder limitierte Preise gezogen, verteilen sich die Chancen darin stets gleichmäßig nach der verbleibenden Anzahl.\\nWerden Standardpreise gezogen, verteilen sich die Chancen gleichmäßig nach der Anzahl der Preisarten.
+241005	Chancen
+241006	Preiskategorie
+241007	Chancen
+241008	Hauptpreise/Limitierte Preise
+241009	Standardpreise
+241011	Level-Aufstieg
+241012	Sobald du alle Hauptpreise des aktuellen Levels erhalten hast, wird das nächste Level freigeschaltet. Gibt es keine Hauptpreise, genügen alle limitierten Preise. Auch danach kannst du weiter Preise auf dem aktuellen Level erhalten. Ab Level {0} wiederholt sich das Level, und das Sortiment wird zurückgesetzt, sobald alle verfügbaren Haupt- und limitierten Preise erhalten wurden.
+242001	Level aufsteigen?
+242002	*Du kannst nicht zum vorherigen Level zurück. Nicht erhaltene Preise gehen verloren.
+242003	Level-Aufstieg
+242004	Level
+242005	Level-Aufstieg
+242006	Level aufgestiegen.
+242007	Preisdetails
+242008	Aufstieg erst möglich, wenn alle Hauptpreise erhalten wurden.
+242009	Besitz:
+242010	Level
+242011	Level {0}
+242012	Aktuell
+242013	Level-Aufstieg
+242014	Hauptpreise
+242015	Standardpreise
+242016	Limitierte Preise
+242020	{0}\\nCRASH verfügbar
+242021	CRASH-Info
+242022	Spitze
+242023	Ranglistenbelohnungen
+242024	<sprite=\"tmp_icon\" index=832> Pkt.
+242025	Noch nicht alle limitierten Preise erhalten.
+242026	{0}\\nBonuskampf
+242027	Alle Hauptpreise erhalten.\\nLevel wird zurückgesetzt.
+242028	Alle limitierten Preise erhalten.\\nLevel wird zurückgesetzt.
+242029	Alle Haupt- und limitierten Preise erhalten.\\nLevel wird zurückgesetzt.
+242030	Nicht genug {0}.
+242031	Noch nicht alle Haupt- und limitierten Preise erhalten.
+242033	Verfügbar:
+242034	Spielanleitung
+242035	Spez. Belohnungen
+242036	Boss-Info
+242037	Empf. Ziehungen
+242038	Neue Kämpfe und Preise wurden hinzugefügt.
+242039	Freigeschaltet
+242040	<command_color=“common_03”>CRASH</color> wurde freigeschaltet.
+242041	Event beendet
+242042	Dieses Event ist beendet.\\nZurück zum Titelbildschirm.
+242043	Keine Versuche übrig.
+242044	Noch in Auswertung, Bestätigung nicht möglich.
+242045	Belohnungen gültig bis:
+242046	Außerhalb des festgelegten Zeitraums nicht möglich.
+242047	Belohnungen gültig: {0}
+242049	SCHWER
+242050	SEHR SCHWER
+242051	Event-Missionen
+242052	Freigeschaltet bei max. Koop-Party-Stärke von {0}+
+242053	Nicht abgeschlossen
+242054	Übersicht
+242055	Level-Aufstieg
+242056	Auto-Tausch: An
+242057	Auto-Tausch: Aus
+242058	Pkt.
+242059	Bonusbelohnung
+242060	Gültiges Item
+242061	Keine passenden Waffen oder Ausrüstung angelegt.
+242062	*Der max. Gesamtwert für Bonusbelohnungen beträgt +{0} %.
+242063	Bonusdetails
+242064	Saison-Story
+242065	Kämpfe
+242066	Itemsammlung
+242067	Weiter
+242068	Max.
+242069	Sammeln
+242070	Lv.
+242071	Solo
+242072	Koop
+242073	Punktekämpfe
+242074	Story & Kämpfe
+242075	Solo
+242076	Glückskarte gewählt
+242077	Wähle eine Glückskarte.
+242078	Übrig: {0}
+242079	Erneuern
+242080	Bestätigen/Starten
+242081	Keine Nutzungen übrig.
+242082	Keine Glückskarte gewählt.
+242083	Bestätigung
+242084	Glückskarten erneuern?
+242085	Nutzungen übrig:
+242086	Nicht genug Items.
+242087	Event-Bestätigung
+242088	Dieses Event ist beendet.\\nZurück zum Titelbildschirm.
+242089	Zum Titelbildschirm
+242090	Keine Items zum Sammeln.
+242091	Items werden gesammelt
+242092	Items können nicht gesammelt werden, da du keine weiteren Punktekampf-Schlüssel halten kannst.
+242093	Maximale Sammelmenge erreicht
+242094	Sammelzeit verkürzen
+242095	Sammelzeit verkürzen?
+242096	Bis zur max. Sammelmenge
+242097	Sammelmenge
+242098	Weiter verkürzen nicht möglich
+242099	Kein Item ausgewählt
+242100	Sammelzeit wurde verkürzt
+242101	STANDARD
+242102	BONUS
+242103	HOHES RISIKO
+242104	Verkürzen
+242105	Dungeon-Kampf
+242106	Einladungen
+242107	Der Event-Zeitraum ist beendet.
+242108	Für die Teilnahme am Event ist eine Anmeldung nötig.
+242109	Stage-Info
+242110	Zeitlimit
+242111	Highscore
+242112	Erstabschluss-Belohnungen
+242113	Erstabschluss-Belohnungen
+242114	Erstabschluss-Belohnungen (Rang {0})
+242115	Punktebelohnungen
+242116	Punkte {0} oder mehr
+242117	Berechnungszeitraum: {0}
+242118	Ziehtickets
+242119	Du kannst jetzt die schwere Herausforderung <command_color=emphasis>Crash</color> bestreiten.
+242120	Crash freigeschaltet.
+242121	Erhalten ({0}/{1})
+242122	Keine Versuche übrig.
+242123	Waffe
+242124	Gültige Ausrüstung
+242125	Aktuelle Party
+242126	Gültige Waffen
+242127	Gültige Ausrüstung
+242128	Bonusdetails
+242129	Bonusdetails
+242130	Bonusbelohnungs-Skala
+242131	Seltenheit
+242132	Crash-Kampf
+242134	Bonus aktiv
+242135	Status Bonus-Ausrüstung
+242136	Spez. Belohnungen
+242137	Ein neuer Kampf wurde hinzugefügt.
+242138	Eine neue Story wurde hinzugefügt.
+242139	Eine neue Story und ein Kampf wurden hinzugefügt.
+242140	Level aufgestiegen!\\nLv. {0} → {1}
+242141	Event {0}
+242142	Drop-Rate
+242143	Crossover-Quests
+242144	Bonus
+242145	Empf. Stärke
+242146	{0} / Event-Story
+242147	Story-Party
+242148	Event-Story
+242149	Event-Kampf
+242150	Keine passenden Items gefunden.
+242152	Kampf-Rangliste
+242153	Effektdetails
+242154	Kampf-Rangliste
+242155	Belohnungen
+242156	Versuche übrig: {0}/{1}
+242157	Zusatzpunkte: {0}
+242158	Gesamtpunkte-Belohnungen
+242159	Aktuelle Gesamtpunkte
+242160	{0} Gesamtpunkte erreichen
+242161	Stage-Level-Belohnungen
+242162	Stage-Lv. {0} abschließen
+242163	Effektdetails
+242164	Aktuelle Effekte: {0}
+242165	Effekt
+242166	Stage-Level
+242167	Bonus
+242168	Nicht mehr anzeigen
+242169	Gesamtpunkte-Belohnung
+242170	Aktuelles Stage-Level
+242171	Stage-Level
+242172	Einstellungen ändern
+242173	Aktuelle Einstellungen
+242174	Festlegen
+242175	Kampfeffekte
+242176	Kampf: Kritische Bedrohung
+242177	Story & Kampf
+242178	Story & Kampf
+242179	Bestätigen
+242180	Alle Kampfeffekte auf Standard zurücksetzen?
+242181	Einstellungen bestätigen
+242182	Mit den gewählten Einstellungen fortfahren?
+242183	Änderungen verwerfen und zum Party-Bildschirm zurückkehren?
+242184	Es wurden keine Änderungen vorgenommen.
+242185	DU
+242186	Festlegen
+242187	Du hast nicht an der Rangliste teilgenommen.
+242188	Quests
+242189	Gesamtbonus
+242190	Beginnt in:
+242191	Strategiephase
+242192	Bis zu den offiziellen Matches:
+242193	Wird berechnet ...
+242194	Bis zu den Ergebnissen:
+242195	Abholzeitraum
+242196	Offizielle Matches
+242197	Zusatzpunkte: {0}
+242198	Alle Belohnungen wurden bereits erhalten.
+242200	Ein Versuch pro Tag!
+242201	Nutze Kampfeffekte zu deinem Vorteil\\nund sammle Punkte und Belohnungen!
+242202	Bestreite Kämpfe ohne Ausdauer\\nund platziere dich so hoch wie möglich!
+242203	*Stage-Level-Belohnungen können nicht erhalten werden.
+242204	Aktuelles Stage-Level
+242205	Wählen
+242206	Max. Level
+242207	Max. Stage-Level
+242208	Alle Stage-Level auf Maximum setzen?
+242209	*Die Kampfschwierigkeit steigt.
+242210	Stage-Level auf Maximum gesetzt.
+242211	Stage-Level zurücksetzen
+242212	Stage-Level zurücksetzen?
+242213	*Alle Stage-Level kehren zu den Standardeinstellungen zurück.
+242214	Stage-Level wurden zurückgesetzt.
+242215	Änderungen an Kampfeffekten verwerfen?
+242216	Gewählte Kampfeffekte anwenden?
+242217	Kampfeffekte
+242218	Änderungen verwerfen
+242219	Bestätigen
+242220	Kampfeffekte bestätigen
+242221	Bestätigen
+242222	Pflicht
+242223	Wählbar
+242224	Chara.-Einschränkungen
+242225	Wählbar
+242226	Die Pflichtcharaktere müssen in der Party sein.
+242227	Die Party muss aus Pflicht- und/oder wählbaren Charakteren bestehen.
+242228	Ja
+242229	Prüfung
+242230	Steigerungs-Herausforderung
+242231	Demnächst
+242232	Steigerungs-Herausforderung wurde freigeschaltet.
+242233	Steigerungslevel
+242234	Lv. {0}
+242235	Empf.
+242236	Erstabschluss-Belohnung
+242237	Bestätigen
+242238	{0} Lv. {1} abschließen zum Freischalten
+242239	Stage-Details
+242240	Steigerungs-Herausforderung:\\n{0}
+242241	Steigerungslevel
+242242	Belohnungen
+242243	Abgeschlossene Steigerungslevel
+242244	Steigerungslevel
+242245	Belohnungsdetails
+242246	{0} Lv. {1}
+242247	Lv. {1}
+242248	Event vorbei
+242249	Dieses Event ist beendet.\nZurück zum Startbildschirm.
+242250	Keine Belohnungen verfügbar.
+242251	Keine
+242252	Belohnungen
+242253	Kampfeffekte
+242254	Keine
+242255	Keine
+242256	Belohnungen/ Chara.-Anf.
+242257	Pflicht
+242258	Berechtigt
+242259	Festgelegte Charaktere müssen in der Party sein
+242260	Bilde eine Party mit den festgelegten Charakteren
+242261	Unbegrenzt
+242262	Schadens-Rangliste
+242263	Pkt.-Boosts übrig: {0}
+242264	Highscore
+242265	Highscore-Belohnung
+242266	Belohnungsfortschritt
+242268	Highscore-Belohnung
+242269	Aktuelles Kostenlimit
+242270	Aktueller Highscore
+242271	Sammle Punkte und Belohnungen und steige in der Rangliste auf!
+242272	Nutze im Kampf den Beschleunigten Modus, um effizient Punkte und Belohnungen zu verdienen.
+242273	*Punkte aus Punktequests zählen nicht zum Highscore.
+242274	Kostenlimit
+242275	Pkt.-Boost aktiv
+242276	Übrig: {0}
+242277	Pkt.-Boost: Aus
+242278	Pkt.-Boost: An
+242279	Erhaltene Punkte werden x{0} erhöht.
+242280	*Täglich werden {0} Nutzungen wiederhergestellt, bis zu {1} können gespeichert werden.
+242281	Keine Nutzungen übrig.
+242282	Kostenlimit wurde überschritten.
+242283	Kosten
+242284	Gesamtkosten
+242285	Empfohlen
+242286	Empfohlene Einstellungen bestätigen
+242287	Empfohlene Kampfeffekt-Einstellungen anwenden?
+242288	*Kampfeffekte werden automatisch geändert.
+242289	Empfohlene Kampfeffekt-Einstellungen wurden angewendet.
+242290	Zurücksetzen bestätigen
+242291	Kampfeffekt-Einstellungen zurücksetzen?
+242292	*Alle Parameter werden auf Standard zurückgesetzt.
+242293	Kampfeffekte wurden zurückgesetzt.
+242294	Änderungen verwerfen
+242295	Änderungen an Kampfeffekten verwerfen?
+242296	Restkosten bestätigen
+242297	Es können noch weitere Kampfeffekte angewendet werden.\\nVor dem Kampf automatisch zusätzliche Kampfeffekte anwenden?
+242298	Jetzt starten
+242299	Festlegen und starten
+242300	Jetzt neu starten
+242301	Festlegen und neu starten
+242302	Highscore
+242303	Kampfeffekte festlegen
+242304	Punktzahl von {0}: {1} oder mehr
+242305	Pkt.-Boost aktiv
+242306	*Die aktuellen Einstellungen werden zurückgesetzt.
+242307	DEMNÄCHST

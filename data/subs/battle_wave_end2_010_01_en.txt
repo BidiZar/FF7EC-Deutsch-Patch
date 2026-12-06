@@ -1,0 +1,18 @@
+## END2
+168,47,Red XIII,Er ist hier，nicht wahr?,bottom
+264,28,Cloud,Weiß nicht.,bottom
+329,70,Aerith,Na，Monster jedenfalls schon.,bottom
+450,30,Tifa,Ganz sicher.,bottom
+524,102,Cloud,Mit Monstern werden wir fertig.\nWir hatten schon Schlimmeres.,bottom
+636,49,Aerith,Du hast leicht reden.,bottom
+690,74,Aerith,Du hast beruflich gegen das Schlimmste gekämpft.,bottom
+777,30,Tifa,Wir aber nicht.,bottom
+810,44,Barret,Ja，guter Punkt!,bottom
+855,55,Barret,Gehst du voran，Söldner?,bottom
+970,35,Cloud,Für zweitausend.,bottom
+1070,81,Aerith,Genug für zweimal ihren\nStandardkurs，oder?,bottom
+1158,39,Tifa,Ihren was bitte?,bottom
+1233,20,Aerith,Frag ihn.,bottom
+1276,40,Tifa,Cloud...?,bottom
+1400,25,Cloud,Vergiss es.,bottom
+1430,25,Cloud,Konzentriert euch.,bottom

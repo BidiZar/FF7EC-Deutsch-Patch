@@ -1,0 +1,231 @@
+201001	Synthese
+201002	Shop
+201003	Freunde
+201004	Mitteilungen
+201005	Dungeons
+201006	Verstärkungsquests
+201008	Kampf
+201010	Party
+201011	Verstärken
+201016	Waffe
+201017	Materia
+201019	Missionen
+201020	Shop
+201030	Koop-Inhalte
+201031	Kriterium-Dungeons
+201038	Geschenke
+201039	Abholen
+201040	Verlauf
+201041	*Beim Abholen aller Geschenke werden die auf der Seite angezeigten Geschenke mit kürzerer Laufzeit zuerst abgeholt.\\n*Abgelaufene Geschenke werden automatisch gelöscht.
+201042	*Einträge, deren Anzeigedatum überschritten ist, werden automatisch entfernt.\\n*Es werden bis zu 50 Einträge angezeigt. Weitere werden nach Datum entfernt, die ältesten zuerst.
+201043	Alle abholen
+201044	Abholen
+201049	Keine Geschenke zum Abholen.
+201050	Kein Verlauf vorhanden.
+201054	Folgende Geschenke wurden abgeholt.
+201055	*Einige Geschenke konnten nicht abgeholt werden.
+201056	Geschenke konnten nicht abgeholt werden.\\nSchaffe Platz im Inventar und versuche es erneut.
+201057	Die Belohnungen sind abgelaufen\\nund konnten nicht abgeholt werden.
+201063	Abgelaufen
+201065	Zeitraum: {0}–{1}
+201068	Tippen
+201070	Charaktere
+201071	Beschwörung
+201072	Tausch
+201073	Ablauf:
+201074	Erhalten:
+201077	Geschichte
+201078	Solo-\\nInhalte
+201079	Koop-\\nInhalte
+201080	Events
+201081	Chocobo
+201082	Entwicklung
+201083	Entwicklung
+201084	Accessoire
+201085	Koop
+201086	Start
+201087	Spieler-Lv.
+201094	Koop beitreten
+201096	Solo-Inhalte
+201098	Erhalten:
+201099	Einladungen
+201100	Lobby-ID eingeben
+201101	Weiter
+201102	Ungespielt
+201103	Bitte warte auf zukünftige Updates.
+201104	Unterbrochen
+201106	Ticket-Tausch
+201107	Dieser Inhalt ist derzeit nicht verfügbar.
+201108	Keine
+201109	Details
+201110	Inhalt
+201112	Titel: {0}
+201113	Symbol: {0}
+201114	Ein Titel, der im Profil festgelegt werden kann.
+201115	Items
+201116	Erhältlich durch
+201118	Keine Kämpfe zum Beitreten verfügbar.
+201119	Trainingsquests
+201120	Waffenquests
+201121	Synthesequests
+201122	Eine Quest, die Materialien zum Verstärken und Entsiegeln von Waffen gewährt.
+201123	Eine Quest, die Materialien zur Materia-Synthese gewährt.
+201124	Labyrinth-Dungeon
+201125	Ein schwerer Dungeon mit \nBelohnungen wie \nwertvollen Rezepten.
+201126	Wähle einen Kampf, um Koop beizutreten.
+201127	Kampfeinladungen ansehen
+201128	Lobby-ID eingeben und einer\\nbestehenden Lobby beitreten.
+201129	Premium-Quests
+201130	Eine besondere Quest mit vielen seltenen Items für Waffen und Charaktere.
+201136	Eine Quest mit Items, die EP geben oder die Charakterentwicklung fördern.
+201144	Keine Koop-Kämpfe verfügbar.
+201146	Corneo-Kolosseum
+201147	Eine Quest, in der du\nverschiedenen Gegnern begegnest.
+201148	Kampfturm
+201149	Tutorial fortsetzen
+201150	Das Tutorial wird fortgesetzt.
+201151	Fortsetzen
+201156	Krisen-Dungeons
+201157	Ein Dungeon mit\nBelohnungen wie\nZiehungstickets.
+201158	Info
+201159	Items
+201160	Tägliche Quests
+201161	ERLEDIGT
+201162	Söldneraufträge
+201163	Erledigt
+201164	SPEZIALAUFTR.
+201165	Die heutigen Aufträge sind bereits erledigt.
+201166	Hintergrund-Einstellungen
+201167	Anzeige-Einstellungen
+201168	Hintergründe
+201169	Hintergründe der Reihe nach oder zufällig anzeigen.
+201170	Der Reihe nach
+201171	Zufällig
+201172	Kein Hintergrund zum Entfernen.
+201173	Kein Hintergrund ausgewählt.
+201174	Noch nicht erhalten.
+201175	Hintergrund nicht verfügbar
+201176	Dieser Hintergrund ist nicht mehr verfügbar\\nund wurde entfernt.
+201177	Verfügbarkeitszeitraum
+201178	Hintergrund-Details
+201179	Zurücksetzen
+201180	Hintergrund
+201181	Season-\\nPass
+201182	Kampagnendetails
+201183	Beschwörungsquests
+201184	Nebengeschichte
+201185	Versiegelter Turm der Cetra
+201186	Bestreite besondere Kämpfe, um\nCharakter-Erinnerungen zu erhalten.
+201187	Kriterium-Dungeon
+201188	Titelplakette: {0}
+201189	Ein Item, das als Symbol im Spielerprofil festgelegt werden kann.
+201190	Ein Item, das als Titelplakette im Spielerprofil festgelegt werden kann.
+201191	Krisen-Dungeons
+201192	Waffen
+201193	Koop-Inhalte
+201196	Ansehen
+201197	Geschenkfehler
+201198	Geschenkfehler
+201199	Prüfung der Beschwörungen
+201200	Schalte Bindungsmissionen frei und \nerhalte Beschwörungs-Erinnerungen.
+201201	Ein Hintergrundbild für den Startbildschirm.
+201202	Details
+201203	Story-Quests
+201204	Story wiederholen
+201205	Eine Quest, in der du die verborgenen\\nErinnerungen der Charaktere erkundest.
+201206	Eine Quest, in der du frühere Event-Quests erneut spielen kannst.
+201207	Charakterquests
+201208	Geschenke abholen
+201209	Koop-Kampfbelohnungen abholen
+201210	Folgende Koop-Belohnungen erhalten.
+201211	Login-Bonus abholen
+201212	Folgende Belohnungen erhalten.
+201213	Werbebelohnungen abholen
+201214	Folgende Belohnungen wurden erhalten.
+201215	Derzeit kein Event verfügbar.
+201216	Geschenkbox
+201217	Kein Hintergrund festgelegt.
+201218	*Gedrückt halten für Bezugsquelle.
+201219	Verfügbar: {0}–{1}
+201220	Einladung
+201221	Gilde
+201222	Gilde gründen
+201223	Gründe eine Gilde und werde Gildenmeister
+201224	Suchen
+201225	Gilde suchen und Beitrittsanfrage senden
+201226	Abklingzeit endet in:
+201227	*Während der Abklingzeit keine Anfragen möglich.
+201228	Während der Abklingzeit keine Gildengründung möglich.
+201229	Blockliste
+201230	Kämpfe
+201231	Einladungen
+201232	Kampfbelohnungen
+201233	Kampfbelohnungen wurden erhalten
+201234	Expeditionen
+201235	Highwind
+201236	Ansehen
+201237	Item-Pool
+201238	Wahlbox
+201239	Wähle die gewünschten Items.
+201240	Öffnen
+201241	{0} mit den\nausgewählten Items öffnen?
+201242	Abbrechen\nÖffnen
+201243	Ergebnis
+201244	Folgende Items wurden erhalten.\n*Items über der Inventargrenze werden in die Geschenkbox geschickt.
+201245	OK
+201246	Item-Pool
+201247	Lotteriebox
+201248	Anzahl zum Öffnen wählen.
+201249	Öffnen
+201250	Folgende Items wurden erhalten.
+201251	*Items über der Inventargrenze werden in die Geschenkbox geschickt.
+201252	Keine Items ausgewählt.
+201253	Keine Anzahl ausgewählt.
+201254	Ausgewählte Items
+201255	Kampfturm
+201256	Bestreite Kämpfe mit besonderen Bedingungen und erobere den Turm.
+201257	Keine Itemboxen vorhanden.
+201258	Ungelesen
+201259	Gelesen
+201260	Benachrichtigung
+201261	Benachrichtigungen
+201262	Keine Benachrichtigungen.
+201263	Erhalten
+201264	Läuft ab
+201265	Benachrichtigungen
+201266	Ultimative Waffen
+201267	Die Geschichte wurde abgeschlossen.
+201268	Herausforderungsquests
+201269	Max.-Schaden-Herausforderung
+201270	Verursache so viel Schaden wie\nmöglich innerhalb des Zeitlimits.
+201271	Wird gelöscht ...
+201272	Die Verarbeitungsgeschwindigkeit hängt von Gerät und Verbindung ab.
+201273	Memoria
+201274	Kampf überspringen
+201275	Quests
+201276	Überspringen
+201277	Quest wählen
+201278	Keine Quest ausgewählt.
+201279	Quest wählen
+201280	Wähle eine Quest.
+201281	Ausgewählt
+201282	Bestätigen
+201283	Änderungen verwerfen
+201284	Änderungen verwerfen und zum\nKampf-überspringen-Bildschirm zurückkehren? 
+201285	Bestätigen
+201286	Kampf überspringen
+201287	Kampf überspringen und Quest abschließen?
+201288	*Beim Überspringen werden Belohnungen auf Rang S festgelegt.
+201289	Ergebnis
+201290	Charakter-EP-Details
+201291	Memoria-EP-Details
+201292	Premium
+201293	Täglich
+201294	Event
+201295	*EP werden gleichmäßig auf alle Charaktere und Memoria verteilt.
+201296	Gegnerfähigkeiten
+201297	Erhaltene Belohnungen
+201298	Quest noch nicht verfügbar.
+201299	Event läuft derzeit nicht.
+201300	Die 1/Tag-Quest des aktuellen Events wurde noch nicht auf Rang S abgeschlossen.
+201301	*Event-Belohnungsboni werden automatisch optimal gewählt.

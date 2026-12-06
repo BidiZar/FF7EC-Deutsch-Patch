@@ -1,0 +1,22 @@
+## FSオープニング
+1345,70,Sephiroth,Bitte... Geh ran.
+1835,30,???,Ungedeckt!
+2115,35,???,Yo，
+2200,60,???, lange nicht gesehen.
+2320,60,???,Viel zu tun，was?
+2495,50,???,Suchst du einen Freund?
+2630,65,Sephiroth,Woher weißt du das?
+2765,100,???,Weil ich ein Held bin.
+2972,50,Sephiroth,Na dann.
+3090,55,Sephiroth,Dann bist du ein Feind.
+3180,50,???,Du hast es so gewollt!
+3320,50,Matt,Hm.\nUnd du gibst ihm eine?
+3377,135,Lucia,Wenn du ihm nicht irgendwann mal eine verpasst，\nhörst du das ewig von ihm.
+3545,45,Glenn,Wahrscheinlich.
+3645,90,Glenn,Aber ich bin zum ersten Mal Anführer.
+3748,88,Glenn,Ich finde noch meinen Rhythmus，
+3900,70,Glenn,also mach mal halblang，ja?
+4005,50,Matt,Du siehst aber aus，als wolltest du mich schlagen.
+4120,140,Matt,Ob du's ernst meinst oder nicht，damit\nhast du im Nu einen schlechten Ruf.
+4323,80,Glenn,Ein schlechter Ruf ist besser als keiner.
+4575,150,,[μ]-εγλ1992\nIm Rhadore-Archipel

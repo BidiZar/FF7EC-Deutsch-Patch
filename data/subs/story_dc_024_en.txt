@@ -1,0 +1,38 @@
+## ED
+1535,110,Reeve,Omega steigt auf!\nAber das würde bedeuten...,bottom
+4520,55,Yuffie,Vincent?,bottom
+6280,40,Shelke,Vincent...,bottom
+6370,95,Shelke,Seit jenem Tag ist fast eine Woche vergangen.,bottom
+6500,70,Shelke,Der Lebensstrom ist zum Planeten zurückgekehrt...,bottom
+6588,104,Shelke,...und fließt wieder ganz normal.,bottom
+6748,102,Shelke,Und ich habe begonnen，...,bottom
+6855,135,Shelke,...die zehnjährige Lücke in meinem Leben zu füllen.\nOder es zumindest zu versuchen.,bottom
+7010,70,Shelke,Ich habe in den letzten Wochen so viel gelernt.,bottom
+7104,81,Shelke,Jetzt，wo ich weiß，dass ich nicht allein bin...,bottom
+7213,127,Shelke,...bin ich vielleicht ein bisschen stärker\nals früher.,bottom
+7420,55,Yuffie,Hast du was von Cloud gehört?,bottom
+7490,80,Tifa,Er hat noch nichts gefunden.,bottom
+7590,145,Yuffie,Ach Mann... Warum ist das immer so mühsam?,bottom
+7780,40,Shelke,Vincent.,bottom
+7845,50,Shelke,Erinnerst du dich...,bottom
+7920,90,Shelke,...an unsere letzten Worte?,bottom
+8030,60,Shelke,Erinnerst du dich an unser Versprechen?,bottom
+8105,105,Shelke,Dein Versprechen an Lucrecia?,bottom
+8240,60,Shelke,Geh.,bottom
+8316,54,Shelke,Sag ihr，was du fühlst.,bottom
+8385,45,Shelke,Sag ihr，was wirklich in deinem Herzen ist.,bottom
+8485,85,Shelke,Ich weiß，dass du das wohl nie sehen wirst.,bottom
+8580,100,Shelke,Aber ich muss es versuchen.,bottom
+8785,40,Shelke,Ich muss daran glauben.,bottom
+8835,65,Shelke,Ich habe gelernt，niemals die Hoffnung aufzugeben.,bottom
+8930,50,Shelke,Niemals...,bottom
+9400,40,Vincent,Lucrecia.,bottom
+9490,50,Vincent,Jetzt ist alles gut.,bottom
+9570,110,Vincent,Omega und Chaos sind zum Planeten\nzurückgekehrt.,bottom
+10060,40,Vincent,Danke.,bottom
+10110,40,Vincent,Du warst es.,bottom
+10179,96,Vincent,Du warst der Grund，warum ich überlebt habe.,bottom
+11270,90,Shelke,Alle warten，Vincent Valentine.,bottom
+11475,110,Shelke,Ich weiß nicht，warum sie mich hier\nhochgeschickt haben，um dich zu holen.,bottom
+11755,40,Shelke,Heh.,bottom
+11844,86,Shelke,Nicht，dass es mich stört.,bottom

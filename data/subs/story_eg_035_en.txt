@@ -1,0 +1,23 @@
+## 4-4
+5,160,Barret,Verdammt! Wie konnte ich gegen so einen Bengel verlieren!?,bottom
+175,148,Cloud,Überrascht?,bottom
+335,155,Barret,Ich hatte so gehofft，dich\nins Team zu kriegen...,bottom
+495,180,Barret,Nein，ich geb noch nicht auf!,bottom
+690,148,Barret,Ich bring dich zum Baseball，\nund wenn's das Letzte ist，was ich tu!,bottom
+853,155,Barret,Du hast echtes Talent—Talent，das nur\nim Team richtig zur Geltung kommt!,bottom
+1023,154,Barret,Mit dir könnten wir die Shinra-Akademie locker\nschlagen und zur Meisterschaft fahren!,bottom
+1192,167,Tifa,Denken Sie eigentlich an etwas anderes als Baseball?,bottom
+1430,145,Zack,Warum sind Sie überhaupt so besessen davon?,bottom
+1590,171,Barret,<size=26pix>Weil's Tiefe hat! Es hat Ebenen!\nVieles muss genau zusammenpassen，\num ein Spiel zu gewinnen.</size>,bottom
+1785,169,Barret,Du brauchst einen guten Pitcher，der die Lage\nund den Schlagmann lesen kann.,bottom
+1980,166,Barret,Und du brauchst Schlagmänner，die den Ball\ngenau dahin schlagen，wo er hin muss.,bottom
+2166,163,Barret,Mit nur einem Star allein gewinnst du nicht.,bottom
+2370,160,Barret,Du brauchst ein Team，dessen Spieler\ndie Schwächen der anderen ausgleichen.,bottom
+2615,144,Zack,Hm... Ich komm zwar nicht ganz mit，\naber man merkt，wie sehr Sie dafür brennen.,bottom
+2774,150,Zack,Kein Wunder，dass Sie ständig\nLeute zum Spielen bringen wollen.,bottom
+2940,160,Barret,Genau. Baseball ist Leben!,bottom
+3246,166,Barret,Also tritt dem Team bei，Cloud!\nIch bring dich auch zum Brennen!,bottom
+3427,164,Cloud,...Wie kommen Sie darauf，dass ich nach all dem\nbeitreten will?,bottom
+3606,153,Cloud,Ich trete nicht bei.\n...Ich muss Zack besiegen.,bottom
+3774,147,Cloud,Ich will Tifa zeigen，dass ich allein klarkomme.,bottom
+3936,149,Tifa,Cloud...,bottom

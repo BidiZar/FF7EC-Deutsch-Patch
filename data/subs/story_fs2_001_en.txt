@@ -1,0 +1,20 @@
+## FS2部オープニング
+1500,100,Alissa,In diesem Land wohnt eine geheimnisvolle Macht.,bottom
+1620,127,Alissa,Unsere Arbeit ist wohl erst getan，\nwenn wir herausfinden，was sie ist.,bottom
+1870,170,Angeal,Die vermissten SOLDATEN sind meine Partner.\nMeine Mentoren. Meine Freunde.,bottom
+2050,150,Angeal,Ich bringe sie zurück nach Midgar，\nkoste es，was es wolle.,bottom
+2380,78,Sephiroth,Du und ich wuchsen in verschiedenen Welten auf.,bottom
+2479,109,Sephiroth,Wir werden nie einer Meinung sein.,bottom
+2695,152,Alissa,Ich habe das Gefühl，in dem Moment，in dem Sephiroth\ndieses Schwert ergreift，wird sich die Welt verändern.,bottom
+2890,55,Angeal,Glaubst du wirklich?,bottom
+3090,144,Angeal,Egal wer es ist，egal was\nsie sagen oder tun...,bottom
+3235,95,Angeal,...du musst es ausblenden und dich\nbis zum Ende durchkämpfen!,bottom
+3540,125,,[μ]-εγλ 1992\nÜber Wutai,bottom
+3740,56,???,Wach auf，Sephiroth.,bottom
+3860,119,???,Wir sind fast da.\nIch wollte mit dir reden.,bottom
+4050,90,Angeal,Ich bin Angeal. Angeal Hewley.,bottom
+4160,137,Angeal,Ich bin nicht viel älter als du，weißt du，\nauch wenn ich noch ein Neuling bin.,bottom
+4540,46,Angeal,...Wirklich?,bottom
+4597,60,Bachman,Wir schreiben das Jahr 1992.,bottom
+4665,124,Bachman,Dies ist das wichtigste Werk meines Lebens:,bottom
+4790,156,Bachman,eine Aufzeichnung des Moments，in dem der Lauf\nder Geschichte für immer verändert wurde.,bottom

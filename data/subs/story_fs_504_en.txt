@@ -1,0 +1,3 @@
+## 島へ向かうヘリ
+640,120,Lucia,Ich sehe nirgends eine sichere Landestelle!,bottom
+780,75,Glenn,Da!\nDer Hügel!,bottom

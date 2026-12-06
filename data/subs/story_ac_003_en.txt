@@ -1,0 +1,25 @@
+## FF7AC_3
+270,45,Rufus,Warum hast du das getan?,bottom
+325,75,Kadaj,Wir brauchen Mutters Kraft.,bottom
+425,95,Kadaj,Die Wiedervereinigung naht... und wir BRAUCHEN sie.,bottom
+545,45,Rufus,Wiedervereinigung...,bottom
+600,100,Kadaj,Meine Brüder und Schwestern，die Mutters\nZellen teilen，werden sich alle versammeln.,bottom
+700,90,Kadaj,Und gemeinsam nehmen wir\nRache am Planeten.,bottom
+805,85,Kadaj,Die Einladungen haben wir schon\nverschickt，aber...du weißt ja.,bottom
+900,130,Kadaj,Jemand hat den Ehrengast\nversteckt.,bottom
+1045,45,Rufus,Einladungen...?,bottom
+1100,40,Kadaj,Das Stigma.,bottom
+1160,65,Kadaj,Aber darüber wissen Sie ja alles，Sir.,bottom
+1250,140,Kadaj,Mutters memetisches Vermächtnis lebt im\nLebensstrom weiter und bewirkt es.,bottom
+1410,170,Kadaj,Sie tut so viel für uns，\nund wir...wir wissen nicht mal，wo sie ist.,bottom
+1610,210,Kadaj,Aber was können wir tun，wir sind nur Überreste--bloße\nÜberreste von Mutters Vermächtnis.,bottom
+1820,150,Kadaj,Bis wir Mutter finden und ihre Zellen erhalten，\nkönnen wir nicht wieder vollständig sein.,bottom
+2000,190,Kadaj,Geostigma und ein Vermächtnis reichen nicht.\nNicht für eine wahre Wiedervereinigung.,bottom
+2930,70,Loz,Willst du spielen?,bottom
+3100,80,Loz,Das heißt wohl nein.,bottom
+3225,75,Loz,Wo ist Mutter?,bottom
+3520,65,Loz,Eklig.,bottom
+3615,55,Loz,Hey，wo ist Mutter?,bottom
+3670,45,Tifa,Hier ist niemand!,bottom
+3765,85,Loz,Na gut. Spiel mit mir.,bottom
+4250,60,Loz,Das wird lustig.,bottom

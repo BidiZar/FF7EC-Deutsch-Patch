@@ -1,0 +1,9 @@
+## cc ヘリ到着～ジェネシスのLOVELESS朗読
+200,280,???,Es muss eine wichtige Angelegenheit sein，\nwenn sie uns beide schicken.,bottom
+590,180,???,Angeblich wird das Subjekt unser\nBruder werden.,bottom
+810,120,???,Ist das so?,bottom
+1545,170,???,Aber wird er...,bottom
+1750,160,???,...sein Schicksal bereitwillig annehmen?,bottom
+3750,550,Genesis,<i>„Auch wenn das Morgen keine Versprechen birgt\nnichts wird meine Rückkehr verhindern“</i>,bottom
+4800,650,Genesis,<i>„Zum Tau zu werden，der das Land tränkt\nUm Sand，Meere und Himmel zu verschonen“</i>,bottom
+5465,250,Genesis,<i>„Bringe ich dir dieses stille Opfer dar“</i>,bottom

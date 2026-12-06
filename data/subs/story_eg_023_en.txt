@@ -1,0 +1,11 @@
+## 3-4a
+5,180,Aerith,...Es war also keine Absicht?\nGut，ich glaube dir.,bottom
+200,150,Aerith,Uns tut es auch leid，dass wir dich bedrängt haben.,bottom
+365,150,Aerith,Also...sind wir wohl quitt.,bottom
+530,150,Handlanger E,Ehrlich gesagt wollte die Chefin nur mit dir reden.,bottom
+695,155,Handlanger C,Ja，sie wollte nur gegen dich kämpfen，\num dich kennenzulernen.,bottom
+865,145,Aerith,Ihr zwei，haltet die Klappe!,bottom
+1025,145,Handlanger E & C,E-Entschuldigung!,bottom
+1185,155,Aerith,Kommt，wir gehen.,bottom
+1375,145,Handlanger E,Ja，Chefin!,bottom
+1535,160,Handlanger C,Wir folgen dir bis ans\nEnde der Welt，Chefin!,bottom

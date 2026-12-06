@@ -1,0 +1,27 @@
+## END2
+20,130,,Mit Tifa im Schlepptau suchen sie einen anderen Weg\nzum Reaktor.,center
+170,130,,Als sie sich durch eine dunkle Höhle bewegen，\ntut sich vor ihnen ein helles Licht auf.,center
+560,40,Sephiroth,Eine Mako-Quelle.,bottom
+655,45,Cloud,Wunderschön.,bottom
+725,200,Tifa,Ja，aber wenn wir weiter mit Mako unsere\nHäuser versorgen，verschwinden solche Quellen，oder?,bottom
+940,60,Cloud,Wovon redest du? Wer hat dir das erzählt?,bottom
+1005,35,Tifa,Mein Vater.,bottom
+1045,57,Tifa,Und der Bürgermeister，wenn du's genau wissen willst.,bottom
+1133,107,Cloud,Nur dass der Planet riesig ist.\nMako geht <i>niemals</i> aus.,bottom
+1243,30,Cloud,Oder?,bottom
+1345,70,Sephiroth,Natürlich entstandene Materia.,bottom
+1471,102,Sephiroth,Und sieh dir die Größe an. Erstaunlich.,bottom
+1600,160,Sephiroth,Damit sich Mako-Energie zu so etwas verdichtet，\nmuss eine Ewigkeit vergangen sein.,bottom
+1765,129,Cloud,Ich hab mich immer gefragt: Wie genau\nlässt einen Materia zaubern?,bottom
+1918,79,Sephiroth,Wie bist du bloß SOLDAT geworden?,bottom
+2090,138,Sephiroth,Einfach gesagt ist in jeder Kugel\ndas Wissen der Alten versiegelt.,bottom
+2235,90,Sephiroth,Dieses Wissen verbindet uns nicht nur mit dem Planeten...,bottom
+2359,191,Sephiroth,es erlaubt uns，seine Kraft anzuzapfen.\nSo können wir Magie wirken，heißt es.,bottom
+2567,38,Cloud,Wirklich...?,bottom
+2650,63,Cloud,Magie ist schon komisch.,bottom
+2877,198,Sephiroth,Ich kenne jemanden，der rasen würde，wenn er „komisch“\nhörte─oder überhaupt „Magie“. Ich kann mir genau vorstellen，was er sagen würde.,bottom
+3088,62,Sephiroth,Das ist eine Beleidigung der Wissenschaft!,bottom
+3154,25,Cloud,Wer?,bottom
+3227,213,Sephiroth,Hojo aus Forschung & Entwicklung.\nSein Vorgänger war ein großer Mann，aber er?,bottom
+3491,67,Sephiroth,Ganz und gar nicht.,bottom
+3612,68,Sephiroth,Wir sollten weiter.,bottom

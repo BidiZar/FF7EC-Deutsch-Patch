@@ -1,0 +1,8 @@
+## ザックスの夢
+35,70,Angeal,Und du nennst dich SOLDAT?,bottom
+260,70,Angeal,Du beschmutzt den Namen SOLDAT!,bottom
+342,55,Zack,Angeal!,bottom
+470,50,Zack,Warte!,bottom
+1321,59,Zack,Diese Flügel...,bottom
+1395,55,Zack,Die will ich auch...,bottom
+2900,60,Zack,Cloud...,bottom

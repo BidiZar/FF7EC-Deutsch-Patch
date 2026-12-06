@@ -1,0 +1,845 @@
+260001	Gildengründung
+260002	Eine Gilde gründen?
+260003	Hinweis
+260004	- Kristalle werden sofort verbraucht, der Vorgang kann nicht storniert werden.\\n- Die Gilde wird sofort gegründet.
+260005	*Blaue Kristalle werden zuerst verbraucht.
+260006	Im Besitz
+260007	Bestätigen
+260008	Abbrechen
+260009	Gildenname
+260010	Gib einen Gildennamen ein.
+260011	*Der Gildenname kann später geändert werden.
+260012	Max. 12 Zeichen
+260013	Gilde
+260014	Bestätigen
+260015	Ein Name muss eingegeben werden.
+260016	Du musst einen Namen eingeben.
+260017	vor {0} Tag(en)
+260018	vor {0} Std.
+260019	vor {0} Min.
+260020	Bearbeiten
+260021	Gilden-ID
+260022	Gildenmeister
+260023	Mitglieder
+260024	Aufnahme
+260025	Gegründet
+260026	Gildenfokus
+260027	Gilden-ID kopiert.
+260028	Anfängerfreundlich
+260029	Nur Bekannte
+260030	Event-orientiert
+260031	Koop-Fans
+260032	Strategische Hilfe
+260033	Chatten erwünscht
+260034	Kein Chat-Zwang
+260035	Aktiv: Morgens
+260036	Aktiv: Mittags
+260037	Aktiv: Nachts
+260038	{0}-mal
+260039	1. Platz in Gildenkämpfen
+260040	Aktuelle Punkte
+260042	Lv.
+260043	Bis zum nächsten Lv.:
+260044	Lv.
+260045	Missionen
+260046	Menü
+260047	Gildenboni
+260048	Gildennachricht
+260049	Gib eine Gildennachricht ein.
+260050	Max. 200 Zeichen
+260051	Bestätigen
+260052	Du musst eine Gildennachricht eingeben.
+260053	Gildenmenü
+260054	Einstellungen
+260055	Mitglieder
+260056	Gildenaufzeichnungen
+260057	Gildensuche
+260058	Einstellungen
+260059	Name
+260060	Aktualisieren
+260061	Emblem
+260062	Aktualisieren
+260063	Hintergrund
+260064	Aktualisieren
+260065	Einstellungen Empfohlene Suche
+260066	Empfohlene Suche
+260067	Anzeigen
+260068	Ausblenden
+260069	Anfrage-Einstellung
+260070	Mitgliedsaufnahme
+260071	Automatisch
+260072	Manuell
+260073	Gildenhaltung
+260074	Gesamtausrichtung
+260075	Offen für alle
+260076	Locker
+260077	Hardcore
+260078	Frei
+260079	Gilden-Spielstil
+260080	Anfängerfreundlich
+260081	Nur Bekannte
+260082	Chatten erwünscht
+260083	Kein Chat-Zwang
+260084	Koop-Fans
+260085	Event-orientiert
+260086	Strategische Hilfe
+260087	Aktiv: Morgens
+260088	Aktiv: Mittags
+260089	Aktiv: Nachts
+260090	Vorstellung
+260091	Aktualisieren
+260092	Gildenemblem
+260093	Wähle ein Gildenemblem.
+260094	Bestätigen
+260095	Gildenhintergrund
+260096	Vorschau
+260097	Hintergründe
+260098	*Gedrückt halten für Details
+260099	Bestätigen
+260100	Gildenvorstellung
+260101	Gib eine Vorstellung ein.
+260102	Max. 120 Zeichen
+260103	Bestätigen
+260104	Du musst eine Vorstellung eingeben.
+260105	Du musst eine Vorstellung eingeben.
+260106	Fehler Gildenrechte
+260107	Nur Gildenmeister und Untermeister dürfen dies tun.
+260108	Schließen
+260109	Gildenfehler
+260110	Diese Aktion ist nicht möglich, da du keiner Gilde angehörst.\\nDu kehrst zum Startbildschirm zurück.
+260111	OK
+260112	Aktiv
+260113	Ausstehend
+260114	Mitglieder
+260115	DU
+260116	Gildenmeister
+260117	Untermeister
+260118	Befördern
+260119	Herabstufen
+260120	Entfernen
+260121	Gilde verlassen
+260122	Zum Verlassen musst du jemanden zum Gildenmeister befördern.
+260123	Gildenrechte
+260124	{0} zum Gildenmeister befördern?
+260125	*Du wirst zum Untermeister herabgestuft.
+260126	Bestätigen
+260127	Abbrechen
+260128	{0} ist jetzt Gildenmeister.
+260129	Gildenrechte
+260130	Du wurdest zum Gildenmeister befördert.
+260131	OK
+260132	Gildenrechte
+260133	Du wurdest zum Gildenmeister befördert, da der vorherige Gildenmeister entfernt wurde.
+260134	OK
+260135	Fehler Gildenrechte
+260136	Nur Gildenmeister und Untermeister dürfen dies tun.
+260137	Schließen
+260138	Gildenfehler
+260139	Diese Aktion ist nicht möglich, da du keiner Gilde angehörst.\\nDu kehrst zum Startbildschirm zurück.
+260140	Schließen
+260141	Fehler Gildenrechte
+260142	Der Spieler ist nicht mehr in der Gilde.
+260143	Schließen
+260144	{0} als Untermeister einsetzen?
+260145	Bestätigen
+260146	Abbrechen
+260147	{0} ist jetzt Untermeister.
+260148	Gildenrechte
+260149	Du bist jetzt Untermeister.
+260150	OK
+260151	{0} als Untermeister herabstufen?
+260152	*Der Spieler wird nicht aus der Gilde entfernt.
+260153	Bestätigen
+260154	Abbrechen
+260155	{0} ist kein Untermeister mehr.
+260156	Gildenrechte
+260157	Du bist kein Untermeister mehr.
+260158	OK
+260159	Mitglied entfernen
+260160	{0} aus der Gilde entfernen?
+260161	Bestätigen
+260162	Abbrechen
+260163	{0} wurde aus der Gilde entfernt.
+260164	Gildenfehler
+260165	Diese Aktion ist nicht möglich, da du keiner Gilde angehörst.\\nDu kehrst zum Startbildschirm zurück.
+260166	OK
+260167	Aus Gilde entfernt
+260168	Du wurdest aus der Gilde entfernt.
+260169	*Das Entfernen löst eine 24-stündige Abklingzeit aus.\\n*In dieser Zeit kannst du keine Gilde gründen oder beitreten.
+260170	Schließen
+260171	Gilde verlassen?
+260172	- Wer Gilden mehr als {0}-mal am Tag verlässt, erhält eine Abklingzeit von {1} Stunden.\\n(In dieser Zeit kannst du keine Gilde gründen oder beitreten.)
+260173	- Verlässt der Gildenmeister die Gilde, wird sie aufgelöst.
+260174	Bestätigen
+260175	Abbrechen
+260176	Du hast die Gilde verlassen.
+260177	Aus Gilde entfernt
+260178	Du wurdest automatisch aus der Gilde entfernt,\\nda du dich längere Zeit nicht angemeldet hast.
+260179	*Das Entfernen löst eine 24-stündige Abklingzeit aus.\\n*In dieser Zeit kannst du keine Gilde gründen oder beitreten.
+260180	OK
+260181	Derzeit sind keine Untermeister eingesetzt.\\nDu kannst sie über das Menü einsetzen.
+260182	Ablehnen
+260183	Annehmen
+260184	Keine ausstehenden Anfragen.
+260185	Anfrage annehmen
+260186	Beitrittsanfrage von {0} annehmen?
+260187	Bestätigen
+260188	Abbrechen
+260189	{0} ist der Gilde beigetreten.
+260190	Fehler bei Annahme
+260191	Diese Anfrage wurde zurückgezogen.
+260192	Schließen
+260193	Fehler bei Annahme
+260194	Die Gilde ist bereits voll.
+260195	Schließen
+260196	Fehler bei Ablehnung
+260197	Diese Anfrage wurde bereits angenommen.
+260198	Schließen
+260199	Fehler bei Annahme
+260200	Aktion fehlgeschlagen.
+260201	Schließen
+260202	Gilde
+260203	Einzeln
+260204	Erfolge
+260205	Erhaltene Belohnungen
+260206	Gilden-Spielprotokoll
+260207	Gildenkampf-MVP
+260208	Höchste Punktzahl
+260209	Meiste benötigte Items erhalten
+260210	Gildenbeiträge
+260211	Gesendet:
+260212	Chat
+260213	Zum Eingeben tippen (max. 160 Zeichen)
+260214	Senden
+260215	Heute
+260216	Ungelesen
+260217	Erneut posten in: {0}
+260218	Waffen verstärken
+260219	Expeditionen
+260220	Ausdauer
+260221	Gildenkampf
+260222	Lv. {0}
+260223	Gesperrt
+260224	Freischalten
+260225	Level-Up
+260226	Nicht genug Gildenbonuspunkte.
+260227	Level-Grenze erhöht bei Gilden-Lv. {0}
+260228	Level-Grenze erhöht bei Gilden-Lv. {0}
+260229	Gildenbonus freischalten
+260230	{0} freischalten?
+260231	Im Besitz
+260232	Bestätigen
+260233	Abbrechen
+260234	Gildenbonus aufleveln
+260235	Aufleveln?
+260236	Lv. {0}
+260237	Im Besitz
+260238	Bestätigen
+260239	Abbrechen
+260240	Level aufgestiegen
+260241	Tippen
+260242	Gildenbenachrichtigung
+260243	Gildenbonus verstärkt.
+260244	Gildenbonus freigeschaltet.
+260245	Tippen
+260246	Untermeister
+260247	*Zeigt bis zu 50 Spieler
+260248	Gildensuche
+260249	Suchen
+260250	Merkliste
+260251	Ausstehend
+260252	Suchen
+260253	Anzeige umschalten
+260254	Liste aktualisieren
+260255	Merkliste
+260256	Ausstehend
+260257	Anfrage senden
+260258	Merkliste
+260259	Keine Gilden gefunden.
+260260	Keine weiteren Anfragen möglich.
+260261	Anfrage wurde bereits gesendet.
+260262	In einer Gilde können keine Anfragen gesendet werden.
+260263	Innerhalb von 24 Stunden nach Verlassen einer Gilde keine Anfragen möglich.
+260264	Gilde gemerkt.
+260265	Merkliste ist voll.
+260266	Gildensuche
+260267	Suchen
+260268	Nach Bedingungen
+260269	Nach ID
+260270	Alle
+260271	Gib eine Gilden-ID ein.
+260273	Max. 13 halbbreite alphanumerische Zeichen
+260274	Du musst eine Gilden-ID eingeben.
+260275	Du musst eine Gilden-ID eingeben.
+260276	Gilde nicht gefunden.
+260277	Anfrage senden
+260278	Eine Anfrage senden?
+260279	Bestätigen
+260280	Abbrechen
+260281	Anfrage wurde gesendet.
+260282	Anfrage konnte nicht gesendet werden, da die Gilde voll ist.
+260283	Gilde nicht gefunden.
+260284	Entfernen
+260285	Keine Gilden gemerkt.
+260286	Gilde gemerkt.
+260287	Merkliste ist voll.
+260289	Von Merkliste entfernen
+260290	Gilde von deiner Merkliste entfernen?
+260291	Bestätigen
+260292	Abbrechen
+260293	Gilde entfernt.
+260294	Anfrage zurückziehen
+260295	Keine Anfragen gesendet.
+260296	Anfrage zurückziehen
+260297	Deine Anfrage zurückziehen?
+260298	Bestätigen
+260299	Abbrechen
+260300	Anfrage wurde zurückgezogen.
+260301	Fehler beim Senden
+260302	In einer Gilde kannst du keine Anfrage senden.\\nDu kehrst zum Startbildschirm zurück.
+260303	OK
+260304	Fehler beim Zurückziehen
+260305	Aktion fehlgeschlagen.
+260306	Schließen
+260307	Keine weiteren Untermeister möglich.
+260308	Untermeister
+260310	Gildenmissionen
+260311	*Belohnungen nach dem Abholzeitraum gehen in die Geschenkbox/Gilde.
+260312	Gilden-EP
+260314	Bonuspunkte
+260316	Fortschritt:
+260317	Anfrage ablehnen
+260318	Beitrittsanfrage von {0} ablehnen?
+260319	Abbrechen
+260320	Bestätigen
+260321	Suche Mitstreiter für Koop-Kampf
+260323	Neu
+260324	Gestern
+260325	Ungelesen
+260326	{0} ist der Gilde beigetreten.
+260327	{0} ist jetzt Gildenmeister.
+260328	{0} ist jetzt Untermeister.
+260329	{0} hat einen Bonuskampf freigeschaltet.
+260330	{0} hat die Gildenkraft aktiviert.
+260331	Die Gilde ist jetzt Level {0}.
+260332	Beitreten
+260333	Keine aktiven Gilden-Events.
+260334	Gildenkampf-Vorrunde
+260335	Gildenkampf-Hauptrunde
+260336	Demnächst
+260337	Läuft
+260338	Wird berechnet ...
+260339	Ergebnisse veröffentlicht
+260340	Beginnt in:
+260341	Match {0} endet in:
+260342	Match {0} beginnt in:
+260343	Ergebnisse in:
+260344	Endet in:
+260345	Hauptrunde beginnt in:
+260346	Rang
+260347	Kampfbilanz
+260348	Rangliste
+260349	Gesamtpunktzahl
+260350	Tageshöchstpunktzahl
+260351	Hauptrunde
+260352	Gilde
+260353	Verteilung
+260354	Einzeln
+260355	Event endet:
+260356	Vorrunde endet:
+260357	Hauptrunden-Match {0} endet:
+260358	Energieaufladung
+260359	Aufladekämpfe
+260360	Ranglistenkampf
+260362	Gilden-Ranglistenkampf
+260363	Tagespunktzahl des Gegners
+260364	Hauptrunde
+260365	Blockliste
+260366	Blockierung aufheben
+260367	Keine Spieler gefunden.
+260368	Blockierung aufheben
+260369	Von der Blockliste entfernen?
+260370	Bestätigen
+260371	Abbrechen
+260372	Folgenden Spieler von der Blockliste entfernen?
+260373	Alle Aufzeichnungen
+260374	Blockieren
+260375	Blockieren
+260376	Zur Blockliste hinzufügen?
+260377	Unter Menü > Blockliste kannst du Spieler ansehen und entfernen.
+260378	*Blockierte Spieler werden aus deinen Freunden entfernt.
+260379	Blockliste
+260380	Bestätigen
+260381	Abbrechen
+260382	{0} wurde zur Blockliste hinzugefügt.
+260383	Keine weiteren Spieler blockierbar.
+260384	{0} besiegt.
+260385	Von {0} besiegt.
+260386	{0} wurde von der Blockliste entfernt.
+260387	Der Spieler muss erst als Untermeister herabgestuft werden, bevor er entfernt werden kann.
+260388	*Beim Verlassen geschieht automatisch Folgendes:
+260389	Gewonnen
+260390	Verloren
+260392	Der Gildenkampf hat noch nicht begonnen.
+260393	Bitte warte, bis die Berechnung abgeschlossen ist.
+260394	Solo-Kampf
+260395	Koop-Kampf
+260396	Vorrunde
+260397	Boss-Info
+260398	Hauptrunden-Match {0}
+260399	Stündlich aktualisiert
+260400	Endet:
+260401	- Gildenkampf-Energie im Besitz verfällt.
+260402	- Du kannst am laufenden Gildenkampf nicht teilnehmen.
+260403	*Alle gesendeten Anfragen werden zurückgezogen.
+260404	*Du kannst am aktiven Gildenkampf nicht teilnehmen.
+260405	Lv.
+260406	Rest-KP
+260408	*Bei < 5 Min. Restzeit nicht möglich
+260409	Login-Bonus
+260410	EP
+260411	Tippen
+260412	Level-Up
+260413	Vorrunde
+260415	Gildenenergie-Verteilung
+260416	Wähle eine Verteilungsmethode.
+260417	Alle
+260418	Einzelne
+260419	Leistung
+260420	Verteilen
+260421	Hauptrunde
+260422	Verteilungsbedingungen
+260423	Verteilungsart
+260424	Alle
+260425	Meiste Beiträge
+260426	Höchste Punktzahlen
+260427	Meiste erhaltene Energie
+260428	Empfänger
+260429	Top {0}
+260430	Bedingungen
+260433	Auto
+260434	Gildenenergie-Verteilung
+260435	Gildenkampf-Energie an Gildenmitglieder verteilen?
+260436	*Gibt es keine passenden Gildenmitglieder,\\nwird die Energie gleichmäßig an alle verteilt.
+260438	Gildenkampf-Energie wurde verteilt.
+260439	Verteilungsfehler
+260440	Keine Gildenkampf-Energie zum Verteilen vorhanden.
+260441	*Bitte prüfe Inventar und Verteilungseinstellungen.
+260442	Auto
+260443	Schalte Auto ein, um die gesamte Gildenenergie einmal täglich zu verteilen.
+260444	*Energie wird täglich um {0} verteilt.
+260445	Empfänger
+260446	Empfänger für die automatische Verteilung festlegen.
+260447	Keine Gildenkampf-Energie zum Verteilen.
+260448	Erreichte Punktzahl
+260449	Erhaltene Energie
+260450	Manuell
+260451	VS
+260452	Menge
+260453	Gildenanfrage
+260454	Deine Anfrage wurde angenommen.
+260455	Gildenaufzeichnungen
+260456	Gesamt
+260457	Punktzahlen
+260458	Energie
+260459	Einzeln
+260460	Beitrag
+260461	MVP
+260462	Punktzahl
+260463	Gesamtenergie
+260464	Keine Spieler gefunden.
+260465	Neues Gildenemblem verfügbar.
+260466	Neuer Gildenhintergrund verfügbar.
+260468	Gesamt
+260469	Gildenemblem
+260470	Gildenemblem: {0}
+260471	Beschreibung
+260472	Gildenhintergrund
+260473	Gildenhintergrund: {0}
+260474	Beschreibung
+260475	Gesamtpunktzahl
+260476	Limitiert
+260477	Gildenranglisten
+260478	Rangliste Tageshöchstpunktzahl
+260479	Rangliste Gesamtpunktzahl
+260480	Top 20
+260481	Anzeige:
+260482	Gildenkampf
+260484	Kampfbilanz
+260485	Platz
+260486	Gilden
+260488	Hauptrunde
+260489	Endergebnis
+260490	Platz Tageshöchstpunktzahl
+260491	Match-Siegbonus
+260492	Bonus Gesamtsiege
+260493	Ranglistenbelohnungen
+260494	Tageshöchstpunktzahl
+260495	{0} Gildenkampf-Energie nutzen, um den Schaden um {1} % zu erhöhen.
+260496	Schadensbonus festlegen
+260497	Schadensbonus-Einstellung
+260498	Keine
+260499	Wähle eine Einstellung.
+260500	Bonuskampf freigeschaltet.
+260501	Gildenkraft aktiv.
+260502	Aufladeitems verteilt.
+260503	Lege eine Menge zum Verteilen fest.
+260504	Nicht genug Items.
+260505	Gildenkampf-Fehler
+260506	Bei weniger als 5 Minuten Restzeit sind keine Versuche möglich,\\nda die Berechnung bereits begonnen hat.
+260507	Bei weniger als 5 Minuten Restzeit sind keine Versuche möglich,\\nda die Berechnung bereits begonnen hat.
+260508	Wählen
+260509	Zuletzt gesehen
+260510	Verlauf
+260511	Gildenmitglieder haben bereits einen oder mehrere Gegner besiegt.\\nTrotzdem antreten?
+260512	Gegner-Info
+260513	Antreten
+260515	Stempel erhalten!
+260516	Keine
+260517	Diese Aktion ist nicht möglich, da du keiner Gilde angehörst.
+260528	Du hast keine Nachricht eingegeben.
+260529	Während des Gildenkampf-Zeitraums keine Anfragen möglich.
+260530	Während des Gildenkampf-Zeitraums keine Annahme von Anfragen möglich.
+260531	Gilde ist aufgestiegen.
+260532	Materia verstärken
+260533	*Während des Gildenkampf-Zeitraums keine Anfragen möglich
+260534	(Zeitraum endet in {0} Tag(en))
+260535	(Zeitraum endet in {0} Std.)
+260536	(Zeitraum endet in {0} Min.)
+260537	Gildenkampf
+260538	Rang
+260539	Kampfbilanz
+260540	Gilden-Ranglistenkampf
+260541	Gildenrangliste
+260542	Gilde
+260543	Übrig: {0}/{1}
+260544	Vorrunde
+260545	Wählen
+260546	Wählen
+260547	Bosse
+260548	Energie-Aufladekampf
+260549	Energie-Aufladekampf
+260550	Du erfüllst die Voraussetzungen nicht.
+260552	Gilden-Ranglistenkampf
+260553	Keine
+260555	Im Besitz
+260556	{0} % Schadensbonus
+260557	Bestätigen
+260558	Fehler beim Kampfantritt
+260559	Bei weniger als 5 Minuten Restzeit kannst du nicht antreten,\\nda die Berechnung bereits begonnen hat.
+260560	Schließen
+260561	Abbrechen
+260562	Bestätigen
+260563	DU
+260564	Gruppe
+260565	Beitrag
+260566	Gesamtpunktzahl
+260567	Gesamtenergie
+260568	Vorrunde
+260569	Hauptrunden-Match {0}
+260571	Im Besitz
+260572	Energie im Besitz
+260573	Keine Gildenkampf-Energie zum Verteilen.
+260574	Einstellungen Verteilungsbedingungen
+260576	Bestätigen
+260579	Leistungseinstellung
+260580	Leistung
+260581	Im Besitz
+260582	Abbrechen
+260583	Bestätigen
+260584	Gildenkampf-Energie erhalten.
+260585	Schließen
+260586	Event endet:
+260587	Deine Gilde
+260588	DU
+260589	Gesamtpunktzahl
+260592	Gilde verlassen
+260593	Deine Anfrage wurde angenommen.\\nDu wirst zum Gildenbildschirm gebracht.
+260594	Ein neuer Kampf wurde hinzugefügt.
+260595	Du kannst an den laufenden Gilden-Events nicht teilnehmen.
+260596	Dieser Koop-Kampf ist beendet.
+260597	Du besitzt diesen Stempel nicht.
+260598	Tagespunktzahl
+260600	Übrig: {0}
+260601	Mitglieder
+260603	Andere Gegner
+260604	Das Event ist bald verfügbar.
+260609	Heute übrig: {0}
+260611	Belohnungsdetails
+260612	Ranglistenbelohnungen
+260613	Effektdetails
+260614	Gildenbonus-Effekte
+260615	Gesamtpunktzahl
+260616	Gilde nicht gefunden.
+260617	EP der Woche
+260618	Bonuspkt. der Woche
+260621	Empfohlene Aufstellung mit folgenden Einstellungen anwenden?
+260622	Betroffene Ziele
+260623	Charaktere
+260624	Charaktere & Zusatzausrüstung
+260625	Priorität Zusatzausrüstung
+260626	Punkte
+260627	Hervorgehoben
+260628	Bestätigen
+260629	Hervorgehobene Ausrüstung
+260630	Waffen
+260631	Ausrüstung
+260632	Besitzstatus anzeigen
+260633	Details Zusatzausrüstung
+260634	Waffen
+260635	Ausrüstung
+260636	Zusatzausrüstung
+260637	Effekte
+260639	+{0} Pkt.
+260640	Lv.
+260641	Bis zum nächsten Lv.:
+260642	Pkt.
+260643	Nicht im Besitz
+260644	Highscores
+260645	Übungskampf
+260646	Hauptrunde
+260647	Gildenkampf
+260648	Schwierigkeit
+260649	Teilnehmer: {0}
+260650	KP
+260651	Buff
+260692	Charakter-EP
+260694	Übungskampf-Punktzahl
+260696	Gegner-Info
+260697	Belohnungen
+260698	Bosse
+260699	Empf. Elem.
+260700	Empf. Siegel
+260701	Andere Gegner
+260702	Buff
+260703	Lv. {0}
+260704	Die Hauptrunde hat noch nicht begonnen.
+260705	Keine täglichen Versuche übrig.
+260706	Dieser Boss wurde bereits besiegt.
+260707	Kampf antreten
+260708	Derzeit gibt es {0} Teilnehmer.\nDem Kampf beitreten?
+260709	*Besiegt ein anderes Gildenmitglied den Boss vor dir, erhältst du keine Punkte oder Belohnungen aus dem Kampf. Je nach Rest-KP des Bosses kann dein Versuch trotzdem verbraucht werden.
+260710	Beitreten
+260711	Abbrechen
+260712	Kampffehler
+260713	Die Bosse wurden besiegt.
+260714	OK
+260715	Ausrüstung tauschen
+260716	Mit der als Zusatzausrüstung festgelegten Ausrüstung tauschen?
+260717	Bestätigen
+260718	Abbrechen
+260719	Ausrüstung ändern
+260720	Als Zusatzausrüstung festgelegte Ausrüstung wird entfernt. Fortfahren?
+260721	Bestätigen
+260722	Abbrechen
+260723	Empfohlene Aufstellung mit folgenden Einstellungen anwenden?
+260724	*Ausrüstung wird automatisch geändert.
+260725	Betroffene Ziele
+260726	Charaktere
+260727	Charaktere & Zusatzausrüstung
+260728	Priorität Zusatzausrüstung
+260729	Punkte
+260730	Hervorgehoben
+260731	Bestätigen
+260732	Ausrüstung wählen.
+260733	Gesamtstärke
+260735	Waffen
+260737	Ausrüstung
+260739	Hervorgehoben
+260740	Auto-Aufstellung
+260741	Zusatzausrüstung
+260742	Lv. {0}
+260743	Bis zum nächsten Lv.:
+260745	Effekte
+260747	Lv. {0}
+260748	+{0} Pkt.
+260749	Waffen
+260750	*Gedrückt halten für Details
+260751	Entfernen
+260752	Alle anzeigen
+260753	Ausrüsten
+260754	Derzeit von einem Charakter als Hauptwaffe ausgerüstet.
+260755	Derzeit von einem Charakter ausgerüstet.
+260756	Ausrüstung
+260757	Ausrüstung tauschen
+260758	Ausrüstung mit {0} tauschen?
+260759	Bestätigen
+260760	Abbrechen
+260761	Ausrüstung ändern
+260762	Die Ausrüstung von {0} wird entfernt.\\nFortfahren?
+260763	Bestätigen
+260764	Abbrechen
+260765	Hervorgehoben
+260766	Alle
+260767	Hervorgehoben
+260768	Effekte Zusatzausrüstung
+260769	Zusatzausrüstung
+260770	Lv. {0}
+260771	Aktuell
+260772	{0} Pkt.
+260773	Bis zum nächsten Lv.:
+260774	{0} Pkt.
+260775	Lv. {0} - {1}
+260776	Aktuell
+260777	Beginnt in:
+260778	Hauptrunde beginnt in:
+260779	Hauptrunde endet in:
+260780	Ergebnisse in:
+260781	Belohnungen abholen innerhalb:
+260782	Rang
+260785	Gesamtpunktzahl
+260787	Bilanz
+260788	Hauptrunde beginnt:
+260789	Event endet:
+260790	Belohnungen abholen bis:
+260791	Event-Info
+260792	Missionen
+260793	Tausch
+260794	Strategiephase
+260795	Hauptrunde beginnt in {0} Tag(en)
+260796	Hauptrunde beginnt in {0} Std.
+260797	Hauptrunde beginnt in {0} Min.
+260798	STG {0}
+260800	KP
+260802	Tag
+260803	Noch {0} Std.
+260804	Noch {0} Min.
+260805	Besiegt
+260806	Wiederbelebung in {0} Std.
+260807	Wiederbelebung in {0} Min.
+260808	Rangliste
+260809	DU
+260810	Bosse
+260811	Empf.
+260812	Belohnungen
+260813	Teilnehmer
+260814	Liste
+260815	Wählen
+260816	Stage-Info
+260817	Lv. {0}
+260818	Benötigte Pkt.
+260819	{0} Pkt.
+260821	Aktuelles Level
+260822	Auto-Aufstellung mit folgender Einstellung anwenden?
+260823	*Die Ausrüstung der Charaktere wird nicht geändert.
+260824	Priorität Zusatzausrüstung
+260825	Punkte
+260826	Hervorgehoben
+260827	Bestätigen
+260828	Hervorgehobene Ausrüstung
+260829	Waffen
+260830	Ausrüstung
+260831	Besitzstatus anzeigen
+260832	AN
+260833	AUS
+260834	Nicht im Besitz
+260835	<sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> Basis
+260836	*Bei Erhalt mit Seltenheit <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>.
+260837	*Als Hauptwaffe ausgerüstet.
+260838	Neue Bosse wurden hinzugefügt.
+260839	TIPPEN
+260840	Bosse wurden wiederbelebt.
+260841	Bosse besiegt
+260842	Belohnungen
+260843	Belohnungen erhalten.
+260844	OK
+260846	Gilde verlassen
+260847	- Der Zähler wird täglich um {0} zurückgesetzt.
+260848	*Highscores enthalten keine Punktboni.
+260849	Highscores
+260850	Highscores
+260851	Punktzahl
+260852	Gesamtstärke
+260853	Name:
+260854	Gilde:
+260855	Empf. Stärke
+260856	Rest-KP
+260857	Gildenkarte
+260858	Alle Bosse wurden besiegt und wiederbelebt.
+260859	Weitere Verstärkung nicht möglich.
+260860	Missionen
+260861	Tausch
+260862	Ankündigungen
+260863	Aktualisieren
+260864	Menü
+260865	Gildentausch
+260866	*An andere Gilden gesendete Anfragen werden zurückgezogen.
+260867	Gildenankündigungen
+260868	Bearbeiten
+260869	Aktualisiert:
+260870	Ankündigung bearbeiten
+260871	Gib eine Nachricht ein.
+260872	Max. 120 Zeichen
+260873	Festlegen
+260874	Eine Nachricht muss eingegeben werden.
+260875	Du musst eine Nachricht eingeben.
+260877	Strategiephase beginnt
+260878	Hauptrunde beginnt
+260879	Gildenbonus freigeschaltet
+260880	Gildenanfrage ausstehend.
+260881	Strategiephase
+260882	Hauptrunde
+260883	{0} besiegt.
+260884	Derzeit als Zusatzausrüstung festgelegt.
+260885	*Kann von Gildenmeister und Untermeistern freigeschaltet und verstärkt werden.
+260886	Aktuelles Level
+260887	Benötigte Pkt.
+260888	Lv.
+260890	Lv.
+260892	Lv.
+260896	Während des Gildenkampf-Zeitraums kann die Gilde nicht verlassen werden.
+260898	vor {0} Tag(en)
+260899	vor {0} Std.
+260900	vor {0} Min.
+260904	Lv. {0} - {1}
+260905	{0} hat die KP von {1} Boss(en) unter {2} % gesenkt.
+260906	{0} hat {1} Boss(e) besiegt.
+260907	Belohnungen (alle Gildenmitglieder erhalten sie, wenn der Boss besiegt ist)
+260908	Drops
+260910	Gildenkampf aktiv
+260911	GILDENKAMPF-ERGEBNISSE
+260912	Hauptrunden-Match antreten?
+260913	Besiegt
+260914	Ein anderes Gildenmitglied hat den Boss bereits besiegt.
+260915	Bonuspunkte
+260916	Siege:
+260919	Siege
+260920	Fehler bei Datenaktualisierung
+260921	Daten wurden aktualisiert.\\nZurück zum Startbildschirm.
+260922	OK
+260923	Tausch
+260924	*Nur Gildenmeister oder Untermeister können tauschen.
+260925	*Getauschte Items werden an die Gildenmitglieder geschickt.
+260926	Tausch abgeschlossen.\\nItems werden an die Gildenmitglieder geschickt.
+260927	*Belohnungen gehen bei vollem Inventar in die Geschenkbox.
+260928	Nicht genug Gildenbonuspunkte für die gewählten Items.
+260929	Tausch fehlgeschlagen.\\nBitte versuche es später erneut.
+260930	Nur Gildenmeister oder Untermeister dürfen\\nGildenbonuspunkte tauschen.
+260931	Punkte können nur von Gildenmeister oder Untermeistern getauscht werden.
+260932	*Getauschte Items werden an die Gildenmitglieder geschickt.
+260933	Getauschte Items
+260934	Folgende Items wurden erhalten.
+260935	*Nicht abgeholte Items werden in die Geschenkbox geschickt.
+260936	OK
+260937	Nicht genug Gildenbonuspunkte.
+260938	{0} hat Gildenbonuspunkte gegen Items getauscht.
+260939	Ranglistenbelohnungen wurden in deine Geschenkbox geschickt.
+260940	Alle Gilden
+260941	Deine Gilde
+260942	{0} hat „{1}“ abgeschlossen.
+260943	{0} hat die ultimative Waffe „{1}“ erhalten.
+260944	{0} hat „{1}“ abgeschlossen.
+260945	{0} hat Rang S+ in „{1}“ erreicht.
+260946	{0} hat „Steigerungs-Herausforderung: {1} Lv. {2}“ abgeschlossen.
+260947	 und {0} {1}-mal besiegt
+260948	{0} wurde freigeschaltet.
+260949	Zurücksetzung in:
+260950	*Die Bonusstufe des Tauschs für kleine Gildenmedaillen wird jeden Monat am {0}. zurückgesetzt.
+260951	*Noch {0} bis zur Zurücksetzung
+260952	Gildenbonus
+260953	Monatsbelohnung
+260954	Effekte Tausch kleine Gildenmedaillen
+260955	Die Items im Tausch für kleine Gildenmedaillen\nwerden verbessert oder leichter erhältlich.
+260956	Zusätzliche Items
+260957	Reduzierte Items
+260958	*Die Bonusstufe des Tauschs für kleine Gildenmedaillen wird jeden Monat am {0}. um {1}:{2} zurückgesetzt.

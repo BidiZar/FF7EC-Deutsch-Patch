@@ -1,0 +1,10 @@
+## 1-4a
+30,160,Tifa,Ich dachte mir，dass du das sagst，hehe.,bottom
+280,150,Tifa,Ich weiß nicht warum，aber Cloud bewundert sie，\nund...,bottom
+445,145,Tifa,Oh，Cloud ist ein guter Freund von mir.\nIch kenne ihn seit unserer Kindheit.,bottom
+605,150,Tifa,Früher war er ganz verrückt nach Baseball.\nKämpfen war nie sein Ding，aber jetzt...,bottom
+770,160,Tifa,<size=26pix>Seit wir auf der High School sind，redet er\nununterbrochen davon，den Titel\nSchläger First Class zu holen.</size>,bottom
+945,165,Tifa,Aber ich will nicht，dass er verletzt wird...,bottom
+1125,160,Tifa,Hey，vielleicht kannst du mir helfen，\nihm das auszureden!,bottom
+1300,155,Tifa,Auf Herrn B hört er nicht，aber vielleicht\nauf dich.,bottom
+1470,160,Tifa,Bitte?,bottom

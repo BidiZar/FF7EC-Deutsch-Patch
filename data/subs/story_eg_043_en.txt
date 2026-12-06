@@ -1,0 +1,26 @@
+## 5-5
+10,140,,Der letzte Tag,center
+155,159,,Schweren Herzens verabschiedest du dich von den\nSchülern und dem Kollegium der Seventh High.,center
+330,141,Barret,Tolle Arbeit diese Woche.,bottom
+490,152,Barret,Ich war nicht sicher，ob du's draufhast，aber du\nhast Mumm. Aus dir wird eine tolle Lehrkraft.,bottom
+657,156,Barret,Apropos... Du hast doch deinen Abschluss\nan der Shinra-Akademie gemacht，oder?,bottom
+828,145,Barret,Gib das bitte ihrem Trainer，ja?,bottom
+988,152,,Du betrachtest den Brief und fragst，was das ist.,bottom
+1155,164,Barret,Eine offizielle Herausforderung vom\nBaseballteam der Seventh High!,bottom
+1417,146,Zack,Das war's dann wohl，was?,bottom
+1578,150,Zack,Weißt du，es ist teilweise dein Verdienst，\ndass ich Baseball entdeckt hab.,bottom
+1743,166,Zack,Freu dich drauf，uns bei der Meisterschaft zu sehen!,bottom
+2010,147,Handlanger E,Hey，wir haben gehört，heute ist dein letzter Tag.,bottom
+2172,147,Handlanger C,...Wie sollen wir dich nennen，\nwenn wir dich wiedersehen?,bottom
+2334,157,Aerith,<size=26pix>„Lehrkraft“，wetten? Hey，falls du dich entscheidest，\nhier zu arbeiten，kannst du jederzeit\nzum Blumenbeet kommen.</size>,bottom
+2515,160,Aerith,Es wird noch schöner sein als jetzt，wirst sehen.,bottom
+2773,152,Tifa,Ich will mich nur bedanken für das，was du\nfür Cloud getan hast!,bottom
+2940,151,Tifa,Er hat so viel Spaß im Team，\ndass ich auch beigetreten bin!,bottom
+3106,167,Tifa,Ich werde eine tolle Pitcherin und\nbringe das Team zur Meisterschaft!,bottom
+3480,160,Cloud,Hey.,bottom
+3645,160,Cloud,Äh... Sorry，dass ich dir so viel Ärger gemacht hab.,bottom
+3905,150,Cloud,...Ob es mir im Team gefällt?,bottom
+4070,153,Cloud,Ja. Fühlt sich gut an，einen Ball zu treffen.,bottom
+4252,148,Cloud,Mach doch mit，wenn du mal wieder\nan die Seventh High kommst!,bottom
+4450,147,,Und so ging deine Praktikumswoche\nzu Ende.,center
+4612,174,,<size=26pix>Doch die Tage an der\nMidgard Seventh High School werden immer\neinen besonderen Platz in deinem Herzen haben.</size>,center

@@ -1,0 +1,12 @@
+## 金剛坊とのバトル
+#0,0,,
+#30,30,,
+#40,60,,
+#25,45,,
+#0,0,,
+#0,0,,
+#0,0,,
+#0,0,,
+135,65,Zack,Wir waren noch nicht fertig?
+348,60,Zack,Ich hab's hier eilig!
+885,70,Zack,Nicht gut...

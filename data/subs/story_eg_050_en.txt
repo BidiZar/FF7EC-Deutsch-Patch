@@ -1,0 +1,65 @@
+## 6-1
+60,115,,Ein paar Tage später,center
+180,140,,Shinra-Privatakademie - Lehrerzimmer,center
+410,165,Sephiroth,<size=26pix>Wenn wir den Kapitalfluss vollständig\ndigitalisieren，dürfte das auch für die\nRegierung äußerst vorteilhaft sein.</size>,bottom
+580,165,Sephiroth,Welche Vorteile hätte es zum Beispiel，\neine virtuelle Währung zu verbreiten?,bottom
+750,175,Matt,Man könnte Geldflüsse nachverfolgen\nund hätte umfassende Kontrolle darüber.,bottom
+930,175,Matt,Und je nach Aufbau des Systems könnte es\nfrei von zentraler Kontrolle sein.,bottom
+1110,155,Sephiroth,Also ein dezentrales Finanzsystem.,bottom
+1270,160,Matt,Dann bräuchte man ein starkes\nÜberwachungssystem.,bottom
+1460,175,Angeal,<size=26pix>Mit anderen Worten: Entscheidend ist ein\ngutes Gleichgewicht zwischen Regierung，\nUnternehmen und neuer Technologie.</size>,bottom
+1645,155,Sephiroth,Angeal...,bottom
+1805,170,Sephiroth,Ich habe mich mit Matt unterhalten.\nBitte misch dich nicht ein.,bottom
+1980,165,Angeal,Aber mich interessiert das Thema auch.\nDarf ich nicht mitmachen?,bottom
+2150,160,Matt,Mehr Meinungen machen die Diskussion\nnur lohnender.,bottom
+2315,165,Sephiroth,Das bestreite ich nicht，aber dein Hauptinteresse\ngilt doch der Landwirtschaft，oder?,bottom
+2485,165,Angeal,Das heißt nicht，dass ich nicht über\nWirtschaft mitreden kann.,bottom
+2655,160,Angeal,Wirtschaft und Landwirtschaft sind eng\nmiteinander verflochten，weißt du.,bottom
+2820,170,Matt,Genau. Gesellschaftliche Probleme existieren\nnicht im luftleeren Raum. Alles hängt zusammen.,bottom
+2995,165,Angeal,<size=26pix>Auch die Pläne des Schülerrats laufen\nnie so，wie man es sich vorstellt，oder?\nWir sollten unseren Horizont erweitern.</size>,bottom
+3165,125,Sephiroth,Na gut. Ich erlaube es.,bottom
+3415,165,Lucia,Hey，hörst du mir zu!? Wie oft hast du\nallein diesen Monat verschlafen?,bottom
+3585,160,Glenn,Achtmal... Aber an all den Tagen hatte ich\nkeine erste Stunde，also was soll's?,bottom
+3750,170,Lucia,<size=26pix>Die Lehrerversammlungen am Morgen gibt es\nnicht umsonst! Was，wenn du eine wichtige\nAnkündigung verpasst!?</size>,bottom
+3925,165,Glenn,<size=26pix>Nicht mal meine Stinksocken kriegen mich\nmorgens aus dem Bett. Und wenn die's\nnicht schaffen，weiß ich auch nicht...</size>,bottom
+4095,165,Lucia,Kannst du nicht irgendwas ernst nehmen!?,bottom
+4265,150,Glenn,Meine Güte，sorry...,bottom
+4420,165,Glenn,Oh，mir fällt gerade ein，heute besucht mich\neine alte Bekanntschaft aus der Schulzeit.,bottom
+4590,160,Lucia,Jetzt lenkst du nur vom Thema ab.,bottom
+4755,175,Glenn,Tu ich nicht! Anscheinend gibt es etwas\nWichtiges zu besprechen.,bottom
+4935,155,Lucia,Und dafür wurdest ausgerechnet du ausgesucht...?,bottom
+5095,165,Glenn,Hey，viele Leute vertrauen mir!,bottom
+5265,150,Matt,Wer ist denn diese Bekanntschaft?,bottom
+5420,165,Glenn,<size=26pix>Wir waren in derselben AG. Sie studiert\njetzt auf Lehramt und hat ein paar\nFragen an mich.</size>,bottom
+5590,160,Lucia,Dann war sie also auch hier.,bottom
+5755,170,Glenn,Na ja，Abschluss an dieser Schule，\naber ein paar Jahrgänge unter mir.,bottom
+5950,150,Angeal,Eine Absolventin also?,bottom
+6105,170,Sephiroth,Moment... Sie haben Ihren Abschluss an\ndieser Schule gemacht，Herr Lodbrok!?,bottom
+6360,170,Glenn,Ja. Hast du ein Problem damit?\nHahahaha!,bottom
+6615,150,Glenn,Wenn man vom Teufel spricht...,bottom
+6830,160,Glenn,Schön，dich zu sehen! Aber was ist so wichtig，\ndass du extra hergekommen bist?,bottom
+6995,160,,Du gibst Glenn den Brief von Barret.,bottom
+7160,155,Glenn,...Was ist das?,bottom
+7320,170,Glenn,Ein Brief von einem Lehrer der Seventh High?\nMal sehen...,bottom
+7695,155,Glenn,Was zum...!?\nOoh，das ist interessant!,bottom
+7855,165,Glenn,Leute，ich hab tolle Neuigkeiten!,bottom
+8055,155,Sephiroth,Warum habe ich dabei ein ungutes Gefühl?,bottom
+8215,165,Glenn,<size=26pix>Ach，sei nicht so. Schau mal.\nDas Baseballteam der Seventh High\nfordert uns zu einem Spiel heraus!</size>,bottom
+8385,160,Matt,Unser Baseballteam war vielleicht mal\ngroßartig，aber jetzt nicht mehr.,bottom
+8550,170,Lucia,Ja，alle Schüler hatten genug von dir\nund sind ausgetreten，Glenn. Weißt du noch?,bottom
+8725,155,Glenn,Kein Problem，wir beleben es wieder—\nund machen es noch besser als vorher!,bottom
+8885,170,Glenn,Denn diesmal seid ihr alle\nauch im Team!,bottom
+9060,165,Angeal,Moment. Ich habe in meinem Leben noch nie Baseball\ngespielt. Sephiroth wohl auch nicht.,bottom
+9230,155,Matt,Dasselbe gilt für mich und Lucia.,bottom
+9390,175,Glenn,Kein Problem!,bottom
+9570,165,Glenn,<size=26pix>Es geht nicht nur um Körperkraft!\nIhr vier könntet die Seventh High\nim Schlaf ausmanövrieren!</size>,bottom
+9740,155,Angeal,Ich glaube，du unterschätzt sie.,bottom
+9900,160,Glenn,Ich bring euch alles bei，was ihr wissen müsst!\nIm Nu seid ihr tolle Spieler!,bottom
+10065,155,Angeal,Aber ist das Spiel nicht bald?,bottom
+10335,155,Sephiroth,Machen wir's，Angeal.,bottom
+10495,165,Sephiroth,Wenn Herr Lodbrok sich etwas in den\nKopf gesetzt hat，lässt er nicht locker.,bottom
+10665,160,Sephiroth,Außerdem warst du es doch，der sagte，\nwir sollten unseren Horizont erweitern?,bottom
+10830,155,Angeal,...Das stimmt.,bottom
+10990,153,Glenn,Dann ist es beschlossen!,bottom
+11195,160,Glenn,Du bist auch im Team!,bottom
+11385,168,,Damit packt Glenn dich nachdrücklich\nan den Schultern.,bottom

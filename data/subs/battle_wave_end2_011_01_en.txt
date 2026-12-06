@@ -1,0 +1,25 @@
+## END2
+20,235,,Während sie den schwarz gekleideten Gestalten folgen，\nhören sie Stimmen in der Höhle und halten inne.,center
+282,82,Elena,Mal ehrlich，was machen wir hier eigentlich?,bottom
+497,58,Elena,Sorry，aber das muss raus.,bottom
+550,90,Elena,Diese Mission? Ergibt keinen Sinn.,bottom
+650,117,Elena,Warum verschwenden wir unsere Zeit damit，\ndiesen Kapuzen-Spinnern hinterherzulaufen?,bottom
+787,56,Rude,Befehl ist Befehl.,bottom
+861,88,Rude,Das Warum und Weshalb geht uns nichts an.,bottom
+980,105,Elena,Meine Güte... Vielleicht brauchst <i>du</i> mal Urlaub.,bottom
+1119,94,Elena,Und was ist mit ihm，Herr Workaholic? Meinung?,bottom
+1345,50,Elena,Ich sage，wir schalten ihn aus.,bottom
+1429,74,Elena,Ich meine，das würde Tseng tun，wenn er hier wäre.,bottom
+1550,35,Tifa,Mistkerle.,bottom
+1590,40,Elena,Wer ist da!?,bottom
+1700,39,Cloud,Gute Ohren.,bottom
+1750,30,Tifa,Verdammt.,bottom
+1884,106,Elena,Das gibt's doch nicht!,bottom
+2005,38,Rude,Avalanche...,bottom
+2103,109,Elena,Bestaunt das neueste und beste Mitglied\nder Turks─Elena!,bottom
+2233,85,Elena,Aber ihr drei könnt mich euren schlimmsten Albtraum nennen!,bottom
+2331,40,Aerith,Wo ist Reno?,bottom
+2385,61,Rude,Im Urlaub.,bottom
+2470,109,Elena,Und zu eurem Pech springe <i>ich</i> für ihn ein!,bottom
+2607,61,Rude,Sie ist vielleicht neu，aber trotzdem eine Turk.,bottom
+2689,65,Rude,Und durch und durch professionell.,bottom

@@ -1,0 +1,5 @@
+## シェルクからルクレツィアの思いを受け取る
+640,60,Shelke,Nur noch ein bisschen...,bottom
+1110,40,Lucrecia,Hier...,bottom
+2280,50,Lucrecia,Nimm das...,bottom
+2380,60,Lucrecia,...Vincent.,bottom

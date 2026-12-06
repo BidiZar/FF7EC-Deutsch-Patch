@@ -1,0 +1,53 @@
+## FF7AC_2
+1780,80,Cloud,Rufus Shinra?,bottom
+1910,80,Rufus,Wir brauchen deine Hilfe，Cloud.,bottom
+2000,135,Rufus,Ich gebe zu，dass Shinra dem Planeten viel schuldet.,bottom
+2150,185,Rufus,Es versteht sich von selbst，dass meine Firma und ich\ndie Welt in diesen erbärmlichen Zustand gebracht haben.,bottom
+2345,150,Rufus,Daher liegt es in unserer Verantwortung，\ndie Dinge in Ordnung zu bringen.,bottom
+2515,175,Rufus,Als ersten Schritt haben wir eine\nUntersuchung von Sephiroths Spuren begonnen.,bottom
+2710,50,Rufus,Es ist zwei Jahre her.,bottom
+2760,165,Rufus,Jetzt，wo die Welt wieder auf den Beinen ist，\nwas ist die größte Bedrohung?,bottom
+2950,170,Rufus,Nun，das ist einfach: Geostigma.,bottom
+3140,110,Rufus,Und wir haben Grund zu der Annahme，\ndass Sephiroth dafür verantwortlich ist.,bottom
+3255,30,Cloud,Sephiroth ist tot.,bottom
+3290,75,Rufus,Ja，aber ist auch sein Geist gestorben?,bottom
+3380,180,Rufus,Was，wenn er sich irgendwie im Lebensstrom aufgelöst hat\nund unverdünnt durch den Planeten fließt?,bottom
+3615,195,Rufus,Ich weiß--es ist nur eine Vermutung...\nAber...es ist möglich，nicht wahr?,bottom
+3840,110,Rufus,Und wir können das Stigma nicht heilen，\nbevor wir die Wahrheit kennen. ,bottom
+3970,150,Rufus,Also handelten wir;\nwir suchten nach Spuren von Sephiroth.,bottom
+4140,110,Rufus,Wir begannen-- Weißt du，wo?,bottom
+4270,60,Reno,Jep，im Nordkrater!,bottom
+4345,65,Rufus,Und was glaubst du，haben wir gefunden?,bottom
+4440,150,Rufus,Entspann dich. Wir haben nichts gefunden.,bottom
+4620,240,Rufus,Allerdings lief nicht alles nach Plan.\nWir wurden...unterbrochen.,bottom
+4885,90,Rufus,Kadaj und seine Bande.,bottom
+4980,30,Cloud,Kadaj...?,bottom
+5030,130,Rufus,Sie werden auch hinter dir her sein.\nFalls sie dich nicht schon gefunden haben.,bottom
+5170,30,Cloud,Lasst mich da raus.,bottom
+5215,60,Kadaj,Glaub nicht，dass ihr sie lange\nvor uns verstecken könnt.,bottom
+5280,180,Rufus,Wie denn? Deine Verbindung zu Sephiroth ist\ngenauso tief wie unsere，Cloud.,bottom
+5475,160,Rufus,Wenn Kadaj alles Nötige tun will，\num sich auf den Moment vorzubereiten--,bottom
+5635,85,Rufus,dann sind wir seine größte Bedrohung.,bottom
+5745,55,Cloud,Moment?,bottom
+5825,125,Rufus,Sephiroth...wiedergeboren.,bottom
+5970,25,Cloud,Bist du fertig mit Reden?,bottom
+6005,55,Rufus,Kommen wir zur Sache.,bottom
+6090,135,Rufus,Um Kadaj zu bekämpfen，\nbrauchen wir jemanden mit deinen Fähigkeiten.,bottom
+6245,145,Rufus,Schließt du dich uns an? Ex-SOLDAT Cloud...,bottom
+6445,80,Cloud,In meinem Kopf.,bottom
+6615,135,Reno,Jetzt müssen wir nur noch Elena und den Direktor finden.,bottom
+6780,50,Reno,Haben dir die anderen Angestellten Hinweise gegeben?,bottom
+6840,65,Rude,Nein. Noch nichts.,bottom
+7045,135,Reno,Wer hätte das gedacht?\nViele von Shinras Leuten sind tatsächlich zur Arbeit zurückgekehrt!,bottom
+7180,140,Reno,Das nenn ich Hingabe.\nIch sag dir，das könnte ein Neuanfang sein!,bottom
+7340,120,Rude,Nun，die Überlebenden haben viel wiedergutzumachen.,bottom
+7520,180,Reno,Schon zwei Jahre... Hm，\nkommt mir viel länger vor...,bottom
+7760,60,Reno,Was für ein Albtraum，was?,bottom
+7830,160,Reno,Die Welt wäre fast ausgelöscht worden，\nund wir waren die Auslöscher. ,bottom
+8060,135,Reno,Mal im Ernst... Wie sollen wir\ndas jemals wiedergutmachen?,bottom
+8220,110,Reno,Schade，dass der Direktor nicht da ist，weißt du?,bottom
+8350,80,Rude,Elena auch.,bottom
+8510,50,Reno,Hoffentlich leben sie noch.,bottom
+8580,240,Rude,Tun sie. Tseng ist wie der Präsident.\nDie sind wie Katzen. Neun Leben，weißt du.,bottom
+8835,45,Reno,Da hast du recht!,bottom
+9135,70,Kadaj,Gggefunden.,bottom

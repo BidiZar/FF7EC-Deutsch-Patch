@@ -1,0 +1,21 @@
+## FF7AC_12
+200,75,Sephiroth,Sag mir，was dir am meisten bedeutet.,bottom
+335,65,Sephiroth,Gönnst du mir das Vergnügen，es dir zu nehmen?,bottom
+480,65,Zack,Na und，wenn es hoffnungslos aussieht? ,bottom
+560,80,Zack,Ich würde trotzdem nicht aufgeben.,bottom
+660,40,Zack,Umarme deine Träume. ,bottom
+715,130,Zack,Und was auch passiert，\nbeschütze deine Ehre als SOLDAT! ,bottom
+865,150,Zack,Na gut，du bist nie SOLDAT geworden.\nAber was hier drin ist，zählt.,bottom
+1090,90,Zack,Cloud. Du weißt，was ich dir gesagt habe.,bottom
+1215,135,Cloud,Genau. Ich bin dein lebendes Vermächtnis.,bottom
+1795,95,Cloud,Bleib，wo du hingehörst. In meinen Erinnerungen.,bottom
+1940,150,Sephiroth,Ich werde...niemals eine Erinnerung sein.,bottom
+2705,45,Kadaj,Bruder...,bottom
+2815,50,Aerith,Kadaj?,bottom
+2925,30,Kadaj,Hm?,bottom
+3290,105,Aerith,Du musst nicht länger festhalten.,bottom
+3550,80,Kadaj,Mutter... Bist du das...,bottom
+3665,95,Aerith,Alle warten，wenn du bereit bist.,bottom
+5280,115,Aerith,Siehst du? Alles ist...in Ordnung.,bottom
+5545,30,Cloud,Ich weiß... ,bottom
+5645,155,Cloud,Ich bin nicht allein. Nicht mehr.,bottom

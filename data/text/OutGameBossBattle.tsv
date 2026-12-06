@@ -1,0 +1,127 @@
+212001	Koop-Kampf
+212002	Lobby-ID
+212003	Bosse
+212004	Empf. Elem.
+212005	Empf. Siegel
+212006	Belohnungen
+212007	Empf.
+212009	Max. Stärke
+212010	Kampagnen
+212011	Kampagnen
+212012	Events
+212013	Charakter-EP
+212014	Keine Versuche übrig.
+212023	Spielersuche läuft
+212025	Kampf starten
+212027	Wird vorbereitet ...
+212031	Warte auf andere Spieler.
+212032	Warte auf andere Spieler ... ({0}/{1})
+212033	Zufallsmatch
+212034	Privates Match
+212036	BEITRETEN
+212037	Lobby beitreten
+212038	Gib die ID der Lobby ein, der du beitreten möchtest.
+212040	Koop-Kämpfe
+212041	Lobby
+212042	Gegner
+212047	Lobby-ID nicht gefunden.
+212048	Keine Mitspieler gefunden.
+212049	Lobby konnte nicht erstellt werden.
+212050	Ben. Stärke
+212052	Lobby-Info
+212055	Ben. Stärke Zufallsmatch: {0}
+212056	Lobby-Einstellungen
+212057	Lobby-ID
+212058	Einstellungen Zufallsmatch
+212059	Zufällig mit anderen Spielern zusammenspielen.
+212060	*Zufallsmatch kann nicht aktiviert werden, solange\\nSpieler die benötigte Stärke nicht erreichen.
+212061	*Ein Zufallsmatch kann nicht in ein privates Match umgewandelt werden.
+212066	Die Zeit ist abgelaufen.\\nDie Lobby wird aufgelöst.
+212067	Spielersuche fehlgeschlagen.\\nErneut versuchen?
+212072	Lobby verlassen?
+212073	Verlassen
+212074	Party-Mitglieder
+212075	{0} kopiert.
+212076	Kampf
+212077	Benötigte Stärke nicht erreicht.
+212078	Wöchentlich:
+212082	Bereit
+212083	Abbrechen
+212084	Von:
+212086	Auflösung in:
+212087	Einige Spieler erreichen die benötigte Stärke nicht.
+212090	Nicht genug Party-Mitglieder.
+212091	Lobby wegen Verbindungsverlust verlassen.
+212092	Ein Spieler fehlt in der Lobby.
+212093	Raum kann nicht betreten werden.
+212094	Du musst eine Lobby-ID eingeben.
+212095	Optimal
+212096	Koop-Medaillen-Belohnung *Abschluss mit Freunden x{0}
+212097	Lobby-ID nicht gefunden.
+212098	Die App-Version stimmt nicht überein.\\nBeitritt zur Lobby nicht möglich.
+212099	Diese Lobby existiert nicht mehr.
+212100	Voraussetzungen für diesen Kampf nicht erfüllt.
+212101	Belohnung für erstes Match
+212102	Erstes Match mit {1} Spielern (über {0}),
+212103	Erstes Match mit {0} verschiedenen Spielern,
+212104	Erstes Match mit {0} und {1} verschiedenen Spielern,
+212105	*Du kannst keine weiteren Koop-Medaillen halten.
+212106	Gegner-Info
+212107	Die Lobby ist voll.
+212108	Lobby auflösen
+212109	Koop-Kampf beendet
+212110	Lobby verlassen
+212111	Der Koop-Kampf, an dem du teilgenommen hast, ist beendet.
+212112	Match:
+212113	Privat
+212114	Zufällig
+212115	Diese Lobby ist voll.
+212116	Diese Lobby existiert nicht mehr.
+212117	Diese Einladung ist abgelaufen.
+212118	Die App-Version stimmt nicht überein.\\nBeitritt zur Lobby nicht möglich.
+212119	Diese Lobby existiert nicht mehr.
+212120	*Max. 8 Ziffern
+212121	Zeit abgelaufen
+212122	Fehler bei Spielersuche
+212123	Fehler bei Lobby-Erstellung
+212124	Kampfbericht
+212125	Spieler-Lv.
+212126	Details
+212127	Gesamtschaden
+212128	Max. Schaden in 1 Angriff
+212129	Overkill-Schaden
+212130	Zerstörte Siegel
+212131	Ausgenutzte Schwächen
+212132	Insgesamt geheilte KP
+212133	Insgesamt entfernte Statuseffekte
+212134	Insgesamt genutzte ATB
+212135	Limit Breaks
+212136	Limit-Kombos
+212137	Taktikwechsel
+212138	Taktik maximiert
+212139	Gewirkte Buffs
+212140	Aufgehobene Buffs
+212141	Gewirkte Debuffs
+212142	Aufgehobene Debuffs
+212143	Gewirkte Statuseffekte
+212144	Einladungen
+212145	Auflösung in:
+212147	Zeitraum:
+212149	Einladung verfügbar.
+212150	Du bist bereits in einer anderen Lobby.\\nUm eine andere Einladung anzunehmen, tippe oben links auf <sprite=\"tmp_icon\" index=833> und verlasse die aktuelle Lobby.
+212151	Kampf beendet
+212152	Der Kampf ist beendet.
+212153	Lobby-Fehler
+212154	Beitritt zur Lobby fehlgeschlagen.
+212155	Bereit: Manuell
+212156	Bereit: Auto
+212157	Einstellung Bereitschaft
+212158	Wähle, wie du bei Zufallsmatches deine Bereitschaft bestätigst.
+212159	Manuell
+212160	In der Lobby <color=#95C7FF>manuell</color> „Bereit“ wählen.
+212161	Auto
+212162	Beim Betreten der Lobby <color=#95C7FF>automatisch</color> „Bereit“ wählen.
+212163	Bestätigen
+212164	Schadenssiegel
+212165	Belohnung kleine Gildenmedaillen   *Mit Gildenmitgliedern gibt es mehr
+212166	Belohnung kleine Gildenmedaillen

@@ -1,0 +1,18 @@
+## 5-1
+15,123,,An jenem Tag nach der Schule...,center
+153,172,,Alle haben sich am Fluss versammelt，um Cloud\nund Zack beim Kampf zuzusehen.,center
+360,144,Zack,Yo! Du bist also gekommen.,bottom
+519,157,Cloud,Ja，ich bin bereit.,bottom
+782,141,Tifa,Cloud...,bottom
+940,148,Handlanger E,Das wird ein unvergesslicher Kampf，\nwas，Chefin?,bottom
+1103,149,Handlanger C,Keine Ahnung，warum ich so nervös bin...!,bottom
+1267,157,Aerith,<size=26pix>Verpasst ja keine Sekunde davon.\nDieser Kampf entscheidet，wer den Titel\nSchläger First Class bekommt.</size>,bottom
+1439,156,Tifa,...Zeig mir，wofür du hergekommen bist，Cloud.,bottom
+1645,142,Barret,Moment，Moment!,bottom
+1802,149,Barret,Ihr braucht doch einen Schiedsrichter，oder?,bottom
+1966,174,Barret,Als ehemaliger Anführer von Team Avalanche\ngibt's keinen besseren Schiedsrichter als mich!,bottom
+2200,169,Zack,Danke，Herr B!,bottom
+2425,166,Cloud,Ich geb alles，Zack.,bottom
+2613,164,Zack,Das will ich hoffen!\nKomm schon，Cloud!,bottom
+2790,147,Barret,Uuund...,bottom
+2950,158,Barret,los!,bottom

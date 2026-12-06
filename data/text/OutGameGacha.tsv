@@ -1,0 +1,217 @@
+220004	Stempel
+220005	Hervorgeh. Waffen
+220006	Zieh-Info
+220007	{0} Ziehung(en)
+220008	Items kaufen
+220009	Chancen
+220010	Ausrüstung
+220012	Seltenheit
+220013	Waffe
+220014	Waffendetails
+220015	Max. Level
+220016	Unterstützungs-Materia
+220019	Chancen nach Seltenheit
+220020	Aufschlüsselung nach Waffe
+220021	{2}\\n{3}-mal ausführen?
+220023	*Nicht genug Kristalle.
+220024	Überspringen
+220025	Folgende Belohnungen wurden erhalten.
+220027	Zurück
+220028	Erneut ziehen
+220032	{1}\\n{2}-mal ausführen?
+220034	Stufe {0}
+220035	× {1} ziehen mit Kristall/Magicit × {0}
+220036	× {1} ziehen mit Kristall × {0}
+220037	Stempelkarten-Belohnungen
+220038	Ziehbonus
+220039	Umgewandelte Teile
+220040	Tippen
+220041	{1}\\n{2}-mal ausführen?
+220042	Keine weiteren Ziehungen möglich.\n
+220043	Nicht genug Items.
+220048	Ziehdetails
+220049	Ziehung(en)
+220050	Benötigte Kristalle
+220052	*10 Ziehungen garantieren mindestens eine 4★+-Waffe.\n\\n*Blaue Kristalle werden zuerst verbraucht.
+220057	Nur rote Kristalle
+220058	{0} Ziehung(en) (Max. Versuche: {1})
+220059	{0} (nur rote Kristalle)
+220063	Hervorgehobene Waffen
+220064	Karte {0}
+220065	Einzelchancen
+220066	Träger
+220067	Allgemein
+220068	<sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192> oder höher garantiert
+220069	<sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> oder höher garantiert
+220070	Hervorgehobenes garantiert
+220071	Ziehzeitraum
+220072	Ziehungsarten
+220073	Hervorgehoben
+220074	Keine weiteren Ziehungen möglich.\\n*Zurückgesetzt jeden {0} um {1}.
+220075	*Angezeigt als Hauptwaffe auf Lv. 90 und Overboost-Stufe 10.\\n*Tippe auf „Details“ für mehr Informationen.
+220076	Gültige Ziehungen
+220077	Stempeldetails
+220078	Chancen
+220079	Stempelkarten
+220080	Du besitzt keine Items zum Ziehen.
+220081	Keine Ziehungen verfügbar.
+220082	Hervorgehoben
+220083	Garantiert!
+220084	Oder höher garantiert!
+220085	Max. täglich: {0}
+220086	Max.: {0}
+220087	Hervorgehobene <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>-Waffe
+220088	Garantiert <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> oder höher
+220089	<sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192>+-Waffenfeld
+220090	Ist dieser Stempel aktiv, hat der 10. Platz deiner Ziehung eine Erscheinungsrate von 100 % für hervorgehobene <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>-Waffen.\\nGibt es keine hervorgehobene Waffe, beträgt die Rate für eine <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196>-Waffe 100 %.
+220091	Ist dieses Feld gestempelt, ist einer der Preise\\ndeiner Ziehung eine Waffe mit\\n<sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> oder höher aus dieser Ziehung.
+220092	Wird dieser Stempel bei einer Ziehung aktiviert, ist <sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192>+ auf dem 10. Platz garantiert.
+220093	FEATURE
+220094	NEUES FEATURE
+220095	Kartenfortschritt
+220096	Kartendetails
+220097	Spez. Belohnungen
+220098	Overboost-Stufe 10
+220099	Bestätigen
+220100	{0}\\n{1}-mal ausführen?
+220101	Wählen
+220102	Spezial
+220103	Ticket
+220104	Ziehdetails
+220105	STEMPELKARTE
+220106	*Belohnungen gehen bei vollem Inventar in die Geschenkbox.
+220107	Auto-Umw.: {0}
+220108	Markierte Waffen wurden in Items umgewandelt.
+220109	Markierte Waffen wurden ins Arsenal geschickt.
+220112	Verfügbare Stempel
+220113	*Nicht genug Kristalle.
+220114	*Nicht genug Kristalle.
+220115	Ziehbelohnungen
+220116	Ziehen
+220119	Stempelchancen
+220120	Waffe wählen
+220121	Waffe zum Hinzufügen wählen.
+220122	Träger:
+220123	*Angezeigt auf Lv. 90 und Overboost-Stufe 10.
+220124	Nicht erhalten
+220125	Ausrüstung wählen
+220126	Wähle Ausrüstung für die Ziehchancen.
+220127	Ausgewählt
+220128	Im Besitz
+220129	Bitte triff eine Auswahl.
+220130	Benötigte Items
+220131	NEUE STEMPELKARTE
+220132	WAHL
+220133	CHANCE
+220134	Ausgewählt
+220135	Diese Ausrüstung ist bereits einem anderen Feld zugewiesen.\\nStattdessen diesem Feld zuweisen?
+220136	Bestätigen
+220139	Lv. 90
+220140	Wunschliste
+220141	Hervorgehoben
+220142	Wählbar
+220143	Bearbeiten
+220144	Wunschlisten-Einstellungen
+220145	Hervorgehoben
+220146	Wählbar
+220147	Zurücksetzen
+220148	Festlegen
+220149	Waffen zur Wunschliste hinzugefügt
+220150	Wählbare Wunschlisten-Plätze erweitert
+220151	Endet: {1}\\n{0}
+220152	Stempel-Herausforderung
+220153	> ÜBERSPRINGEN
+220154	Max. Vorschau
+220155	Seite {0}
+220156	Seite EX
+220157	*Alle Seiten nach Seite {0} sind EX.
+220158	*Alle folgenden Seiten sind EX.
+220159	*Auf Lv. 90 und Overboost-Stufe 10.
+220160	Übersicht
+220161	Feldbelohnungen tauschen
+220162	STEMPELKARTE
+220163	Fortschr.
+220164	Karte
+220165	Feld
+220166	Details
+220167	Bestätigen
+220168	Festlegen
+220169	Hervorgehoben
+220170	Details/Chancen
+220171	* Das gewählte Item kann später geändert werden.
+220172	Stempelkarten-Einstellungen
+220173	Die Stempelkarte enthält WAHL-Felder. \nOhne Änderungen ziehen?
+220174	Aktuell
+220175	Karte:{0} Feld:{1}
+220176	Ändern
+220177	Ziehen
+220178	Enthaltene ★5
+220179	Wunschlisten-Details
+220180	Ziehbelohnungen abholen
+220181	Ziehbelohnungen abholen
+220182	* Das gewählte Item kann später geändert werden.
+220183	Hervorgehoben
+220184	Nicht wählbar, da es eine hervorgehobene Waffe ist.
+220185	Besitzstatus
+220186	Ziehen
+220187	{0}\\n{1}-mal ausführen?
+220188	Bestätigen
+220189	Wunschliste bestätigen
+220190	Dies ist eine neue Ziehung.\\nBitte lege eine Wunschliste fest.
+220191	Festlegen
+220200	Stufe
+220201	Bonus
+220202	Stufe {0}
+220203	Stufe <command_size=H2>{0}</size>
+220204	Stufe <command_size=H2>{0}</size> <command_color=common_02><command_size=min>(Runde</color></size> <command_size=H2>{1}</size><command_color=common_02><command_size=min>/{2})</size></color>
+220205	<command_color=Common_03>Stufe</color> {0}
+220206	<command_color=Common_03>Stufe</color> {0} (Runde {1}/{2})
+220207	Stufenbonus
+220208	Das Spiel wird derzeit gewartet und kann nicht gespielt werden.\\nBitte versuche es nach der Wartung erneut.
+220209	*Die gewählte Waffe erscheint auf Platz 10.
+220210	*Die festgelegte Waffe erscheint auf Platz 10.
+220211	Stufendetails
+220212	<sprite=\"tmp_icon\" index=785>{0}\\n(nur rote Kristalle)
+220213	<sprite=\"tmp_icon\" index=783>{0}
+220214	*Der Inhalt dieser Seite wiederholt sich.
+220217	- Tickets werden sofort verbraucht, Ziehungen können danach nicht abgebrochen werden.\\n- Erhaltene Items werden sofort dem Inventar hinzugefügt,\\nalles über der Inventargrenze geht in die Geschenkbox.
+220221	- Stempel gibt es nur durch „10 Ziehungen“.
+220222	Item-Auswahl
+220223	Wähle die gewünschten Items.
+220224	Limit Break
+220225	Limit-Break-Ziehung\\nExklusive neue Ausrüstung!
+220226	Stempelkarten-Belohnungen
+220227	Stempelkarten-Belohnungen wurden nicht festgelegt.\\nBitte lege sie für diese Ziehung fest.
+220228	Festlegen
+220229	Belohnungsauswahl
+220230	Wähle eine Belohnung.
+220231	*Die Belohnung kann später geändert werden.
+220232	Ultimative Waffe
+220233	Täglich zurückgesetzt um {0}
+220234	Gratis-Ziehung erhalten
+220235	Rücksetzzeit
+220236	Voraussetzung
+220237	Werbung ansehen
+220238	Werbung ansehen und x{0} ziehen?
+220239	Bestätigen
+220240	- Werbung wird aus passenden Kategorien gewählt. Falls dir Inhalte unangemessen erscheinen, wende dich bitte an den Support.\\nWir prüfen und entfernen unpassende Inhalte.
+220241	Belohnung konnte nicht erhalten werden.\\nDu kehrst zum Ziehbildschirm zurück.
+220242	Keine Videos verfügbar.
+220243	Werbung wird geladen ...\nBei schlechter Verbindung oder hoher Auslastung\nkann das Laden dauern oder fehlschlagen.
+220244	*Das Laden der Werbung kann dauern.
+220245	Bereits festgelegt
+220246	Nicht festgelegt
+220247	Ziehbelohnungen
+220248	Belohnungen erhalten.
+220249	*Items über der Inventargrenze werden in die Geschenkbox geschickt.
+220250	Umwandlung
+220251	Erwartet
+220252	Vorher
+220253	Nachher
+220254	Belohnungen
+220255	*Zieh- und Erhalt-Animationen werden übersprungen.
+220256	11–100 ziehen
+220258	Hervorgehobene Waffen
+220259	Verfügbare Waffen
+220260	Ausrüstung
+220261	Andere Waffen

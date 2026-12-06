@@ -1,0 +1,16 @@
+## 
+2040,100,Narr,Bravo! Welch prächtige Vorstellung!,bottom
+2150,150,Narr,Nie sah ich einen Schwertkämpfer\nmit solcher Anmut und Kunst tanzen!,bottom
+2325,130,Narr,Die Göttin muss ihm einen Funken\nIhrer Stärke gewährt haben.,bottom
+2470,140,Narr,Vielleicht erfüllt sich sein Traum，\nein Held zu werden，doch noch.,bottom
+2630,50,Narr,Nun denn...,bottom
+2705,95,Narr,Seid gegrüßt，edler Alphreid.,bottom
+2845,165,Narr,Wenngleich ich nur ein bescheidener Narr bin，\nbesitze ich doch Talent zur Weissagung.,bottom
+3035,140,Narr,Was immer Ihr zu wissen wünscht，enthülle ich gern.,bottom
+3200,100,Narr,Was ist die Zukunft，wenn nicht die Frucht vergangener Entscheidungen?,bottom
+3310,145,Narr,Jede eine Weggabelung. \nNiemand kann das Ende jedes Pfades erahnen.,bottom
+3505,175,Narr,Und doch haben alle Geschichten，die mit einer zufälligen\nBegegnung beginnen，dasselbe Ende:,bottom
+3695,45,Narr,einen tränenreichen Abschied.,bottom
+3840,70,Narr,Nun，genug von meinem Geschwätz.,bottom
+3920,65,Narr,Es ist Zeit，die Bühne neu zu bereiten!,bottom
+4125,125,Varvados,Erzittert vor dem Brüllen des mächtigen Drachen!,bottom

@@ -1,0 +1,45 @@
+## dc_OP
+570,45,Yuffie,Los，beeilt euch!,bottom
+620,54,Yuffie,Und lasst diesmal niemanden fallen!,bottom
+675,30,Yuffie,Bericht!,bottom
+708,82,Rettungssoldat,Evakuierung abgeschlossen! Alle Verletzten\nsind in den Transportern!,bottom
+791,79,Yuffie,Okay，nichts wie weg hier!,bottom
+920,110,Yuffie,Bleibt wachsam，bis ihr aus der\nroten Zone raus seid.,bottom
+1165,75,Yuffie,Wir sind hier fertig. Und du?,bottom
+1385,40,Vincent,Erledigt.,bottom
+1435,105,Vincent,Aber Yuffie，überprüf bitte die\nMako-Kanone.,bottom
+1565,55,Yuffie,Aber wir haben doch schon...,bottom
+1690,45,Yuffie,Was!? Was zum...!?,bottom
+1745,40,Vincent,Wie ich dachte.,bottom
+1795,75,Yuffie,Moment，Moment!,bottom
+1871,24,Yuffie,Das ist verrückt!,bottom
+1910,70,Yuffie,Da oben kann unmöglich jemand sein!\nNein!,bottom
+1981,101,Vincent,Yuffie，triff dich mit Cloud und den\nanderen.,bottom
+2092,68,Vincent,Sieht so aus，als hätte ich noch zu tun.,bottom
+2185,40,Yuffie,Hey! Whoa!,bottom
+2300,50,Yuffie,Vincent...,bottom
+2367,130,Yuffie,Komm da raus! Ich hab ein ganz\nmieses Gefühl!,bottom
+4077,48,Yuffie,Vincent!,bottom
+4240,50,Yuffie,Ungh...,bottom
+4745,215,,Drei Jahre später,center
+5848,37,Vincent,So...,bottom
+5995,35,Vincent,Wir sehen uns wieder...,bottom
+6097,53,Vincent,...Lucrecia.,bottom
+6620,50,Lucrecia,Es tut mir so leid...,bottom
+6818,30,Vincent,Warum?,bottom
+6935,130,Vincent,Ich bin derjenige，der sich entschuldigen sollte.,bottom
+7090,140,,\nNachricht von Reeve: Einladung an Vincent zu\neinem Wiederaufbaufest in Kalm.\n,bottom
+7231,49,Nachrichtensprecher,Vor 3 Wochen brach unser Team nach Midgar auf.,bottom
+7281,129,Nachrichtensprecher,Doch der Verbleib der Gruppe ist\nweiterhin unbekannt.,bottom
+7420,52,Nachrichtensprecher,Was ist dort unten wirklich passiert?,bottom
+7473,117,Nachrichtensprecher,<size=26pix>Heute Abend zeigen wir erstmals die\nletzte Übertragung，bevor der Kontakt\nabbrach.</size>,bottom
+0,0,,"Seit 3 Wochen vermisst" "Die Wahrheit enthüllt"\n"38 Mitarbeiter verschwunden",bottom
+7618,132,Reporter,<size=26pix>Seit 3 Jahren ist diese Tür\nversiegelt. Doch dieses Siegel wird\ngleich gebrochen.</size>,bottom
+0,0,,"Aufnahmen aus den unterirdischen\nEbenen des Shinra-Gebäudes",bottom
+7760,184,Reporter,<size=26pix>Über diesen Ort tief unter dem Shinra-Gebäude\ngibt es keine Aufzeichnungen—ein weiteres\nkürzlich enthülltes Geheimnis der Firma.</size>,bottom
+7945,169,Reporter,<size=26pix>Ermittlungsberichten zufolge gibt es\nBeweise，dass einst Tausende Menschen\nhierher gebracht wurden.</size>,bottom
+8115,164,Reporter,<size=26pix>Wenn die Gerüchte über Menschenversuche\nder Shinra Company stimmen，dann könnten\nsie hier durchgeführt worden sein.</size>,bottom
+8280,120,Reporter,Für diese Exklusivaufnahmen arbeiten wir\nmit einer Freiwilligenorganisation zusammen...,bottom
+8401,82,Reporter,Moment，ich glaube，ich sehe etwas...,bottom
+12180,90,Vincent,Was geht hier vor...?,bottom
+12730,40,???,Gefunden.,bottom

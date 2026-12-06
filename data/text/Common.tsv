@@ -1,0 +1,529 @@
+100001	OK
+100002	Abbrechen
+100003	Ja
+100004	Nein
+100005	Schließen
+100006	Geschichte
+100010	Waffen
+100048	Materia
+100107	Items
+100110	Shop
+100119	Info
+100170	Party
+100213	Info
+100308	Details
+100340	Items
+100401	Events
+100406	Dungeons
+100631	Highwind
+100647	OK
+100701	Memoria
+100007	Verstärkungsquests
+100008	Criterion-Dungeon
+100011	Synthese
+100012	Krisen-Dungeon
+100013	Dungeon-Rangliste
+100014	Login-Bonus
+100015	Erhalten am
+100017	Aufsteigend
+100018	Absteigend
+100019	Lv. {0}
+100020	Zu liefernde Items
+100021	Kaufen
+100022	{0} + {1} Pkt.
+100033	{0} weitere
+100037	Lv. {0}/{1}
+100038	Leer
+100039	Umschalten
+100040	Kopieren
+100041	Einfügen
+100042	Bereit
+100043	Rückkehr
+100044	Nicht im Besitz
+100047	Formation
+100052	Accessoire
+100053	Bestätigen
+100054	Erkunde mindestens {1}% von {0}
+100055	Füge {0} deiner Party hinzu
+100056	Erhalte {0}
+100057	Schließe {0} ab
+100058	Freigeschaltet bei {0}
+100059	Freigeschaltet, wenn alle erfüllt sind
+100060	Freigeschaltet, wenn eins erfüllt ist
+100061	Spieler-Lv. {0}
+100062	Freigeschaltet, wenn {0} abgeschlossen ist
+100072	{0} Lv. {1}
+100073	Materia-Rezept: {0}
+100074	{0} benötigt Lv. {1} oder höher
+100075	An
+100076	Aus
+100078	Seltenheit
+100079	Weiter
+100081	Menü
+100083	{0} Pkt.
+100084	HAUPT {0}
+100085	NEBEN {0}
+100086	EXTRA
+100087	Auswählen
+100088	Kampagnendetails
+100089	EC-Pass-Details
+100090	Jetzt aktiv
+100091	dd.MM.yyyy, HH:mm:ss
+100092	dd.MM.yyyy, HH:mm
+100093	dd.MM.yyyy
+100094	dd.MM.yyyy HH:mm:ss
+100095	dd.MM.yyyy HH:mm
+100096	dd.MM.yyyy HH:mm
+100097	dd.MM., HH:mm
+100098	HH:mm:ss
+100099	HH:mm
+100100	Die Download-Geschwindigkeit hängt von deiner Internetverbindung ab.
+100103	Gesamt-Charakterlevel: {0}
+100104	{0} Seltenheit {1}
+100105	{0} Lv. {1}
+100106	Beschwörungen
+100109	Event-Übersicht
+100111	Ziehung
+100113	Profil
+100114	Freunde
+100115	Hilfe
+100116	Offizieller X-Account
+100117	Anprobieren
+100118	<color=#89D9FF>{0}</color> anprobieren
+100120	Mitwirkende
+100121	Kompletter Download
+100123	Bestätigen
+100128	Level
+100129	KP
+100130	HEIL
+100131	PANG
+100132	MANG
+100133	PVER
+100134	MVER
+100138	Elemente
+100140	Siegel
+100141	Im Besitz
+100142	R-Fähigkeiten
+100147	R-Fähigkeitspunkte
+100150	Unterbrochene Speicherdaten wurden verworfen.
+100151	Speicherdaten wurden verworfen.
+100152	Fehler beim Fortsetzen des Kampfes
+100153	Kampf kann nicht fortgesetzt werden.
+100154	Dungeon-Kampf fortsetzen
+100155	Laufende Daten fortsetzen?
+100156	Unterbrochenen Dungeon-Kampf fortsetzen?\\n*Bei Abbruch geht der Dungeon-Fortschritt verloren.
+100157	Fortsetzen
+100158	Abbrechen
+100160	SR
+100161	SSR
+100163	Noch {0} Sek.
+100164	Noch {0} Min.
+100165	Noch {0} Std.
+100166	Noch {0} T.
+100168	Home
+100169	Verstärken
+100171	Solo-Party
+100172	Arsenal
+100173	Tauschen
+100177	Standard
+100180	Mitteilungen
+100182	Koop-Kampf fortsetzen
+100183	Ein Koop-Kampf ist im Gange.\\nKampf wird fortgesetzt.
+100184	Freigeschaltet ab Spieler-Lv. {0}
+100193	Das Spiel wird gerade gewartet.\\nBitte versuche es nach Ende der Wartung erneut.
+100195	Tutorial überspringen
+100196	Sek.
+100197	Min.
+100198	Std.
+100199	Tag
+100200	Wo.
+100202	Funktionen
+100203	Sonstiges
+100204	Anfragen
+100205	Daten verknüpfen
+100206	Titelbildschirm
+100208	Kristalle kaufen
+100210	Netzwerkfehler
+100211	Titel
+100212	Erneut versuchen
+100214	Ablauf:
+100215	Wartung
+100216	Endet: {0}
+100217	Beginnt {0}
+100220	Vorschau
+100221	Inhalt
+100222	Folgende Items sind abgelaufen.
+100223	Shop
+100224	Neuigkeiten
+100229	Nutzungsbedingungen
+100230	Datenschutzerklärung
+100231	Spielernamen registrieren
+100232	Bitte gib deinen Namen ein.
+100233	*Max. {0} Zeichen
+100234	Registrieren
+100236	Lizenz
+100238	Dieses Konto wurde wegen eines Verstoßes\\ngegen die Nutzungsbedingungen gesperrt.
+100240	Später
+100241	Jetzt versuchen
+100243	Kampfinfo
+100244	Bosse
+100247	Erstbelohnung
+100248	Noch {0} T.
+100249	Noch {0} Std.
+100250	Noch {0} Min.
+100251	Schwäche
+100252	Resistenz
+100253	Weitere Infos
+100254	Noch {0} Sek.
+100256	*Blaue Kristalle werden zuerst verbraucht.
+100257	*Nicht genug Kristalle.
+100258	Noch x{0}
+100260	Dungeon-Schlüssel
+100261	{1} Seltenheit {0} oder höher
+100262	{1} Lv. {0} oder höher
+100266	Hauptwaffe
+100268	Nebenwaffen
+100269	LB/Beschwörungen
+100270	Freischalten
+100271	Ausrüstung
+100273	Krit.-Rate
+100274	Krit.-Schaden
+100276	Stärke
+100277	ATB
+100281	Lv. {0}
+100282	Liste
+100283	Du musst einen Namen eingeben.
+100284	Nicht genug Gil.
+100287	Kann nicht weiter aufgefüllt werden, da das Limit überschritten würde.\\n*Wird jeden {0} um {1} zurückgesetzt.
+100290	Inventar
+100291	Erweitern
+100294	Anfragen
+100295	Feedback/Wünsche
+100296	Daten/Konten verknüpfen
+100297	Technischer Support
+100298	Funktionen
+100299	SQUARE ENIX-Konto
+100300	Abrechnung
+100301	Antworten auf Anfragen
+100302	Erhalten
+100303	Nicht erhalten
+100304	Achtung:
+100306	Datenschutzerklärung zustimmen
+100309	Materia-Details
+100311	Charakterdetails
+100313	Item-Details
+100314	ID:
+100315	App-Version:
+100316	OS-Version:
+100317	Bestätigen
+100318	Unbegrenzt
+100319	Registrierungsfehler
+100320	Ich stimme dem oben Genannten zu.
+100321	Start
+100322	Abholen
+100324	Bereit
+100325	Weiter
+100326	Alle
+100327	Gesamt
+100328	Max. Stärke
+100329	Login
+100330	vor {0} Std.
+100331	*{0} Buchstaben/Ziffern (halbe Breite).
+100332	Suchen
+100334	Dieser Kampf wurde noch nicht abgeschlossen.
+100335	vor {0} Min.
+100338	Kein Spieler mit passender ID gefunden.
+100339	vor {0} T.
+100342	Zurück zum Anfang
+100345	Blauer Kristall
+100348	Lv.
+100349	R-Fähigkeit
+100350	Spieler-Lv.
+100351	Verbindung fehlgeschlagen.\\nErneut versuchen?
+100352	Lv. {1} {0}
+100353	Highwind-Teile gesamt Lv. {0}
+100354	Highwind-Kampf abschließen: {0}
+100355	{0} {1}-mal abschließen
+100356	{0}-mal Items in der Highwind sammeln
+100358	Start
+100361	Ausrüstungsdetails
+100365	Dauer
+100366	*Werte bei Seltenheit <sprite=\"tmp_icon\" index=195>, Lv. 1
+100367	Koop-Medaillen
+100369	Freunde einladen
+100370	Empf.
+100371	Koop-Max.-Stärke
+100372	Spieler
+100375	Fähigkeiten
+100376	Nebenwerte
+100384	Empfohlen
+100391	Nur 1-mal
+100392	WEITER
+100393	GESCHAFFT
+100394	KOMPLETT
+100395	Abschlussbelohnungen
+100396	EC-Pass
+100397	Benötigte Stärke: {0}\n
+100398	Gilt für:
+100399	Endet:
+100400	Kampagnen
+100402	Charakter-EP
+100403	Geschenkbox
+100407	Verstärkungsquests
+100408	{0} abgeschlossen
+100413	Registrieren
+100415	Löschen
+100416	Keine Versuche mehr.
+100417	Nicht genug Materialien.
+100418	Nicht genug Gil.
+100419	Zurück
+100420	Bonus
+100428	Inventar erweitern
+100429	Kosten
+100430	Wegwerfen
+100432	Bitte gib einen Geschenkcode ein.
+100436	Download-Fehler
+100437	Inhalte können wegen zu wenig Speicherplatz nicht heruntergeladen werden.
+100438	Im Besitz
+100441	Schließen
+100442	*Download-Größe: {0}
+100447	Du kehrst zum Home-Bildschirm zurück.\\nFortfahren?
+100448	Unbegrenzt
+100449	Gesamte Download-Größe: {0}
+100450	Download
+100451	Spieldaten sind aktuell.
+100453	NEU
+100454	Bestätigen
+100456	Kompletten Download starten?
+100457	Download starten?
+100458	Daten vor diesem Kampf herunterladen?
+100459	Daten vor diesem Dungeon herunterladen?
+100460	Daten vor dieser Story-Quest herunterladen?
+100461	Lv.
+100462	Erweitern
+100463	Koop-Belohnungen abholen
+100464	*Bei vollem Inventar gehen Belohnungen in die Geschenkbox.
+100465	{0} verbrauchen, um {1} aufzufüllen
+100466	Heute verfügbar:
+100468	Kristalle
+100469	*Wird jeden {0} um {1} aufgefüllt.
+100470	Ausdauer-Boosts auffüllen?
+100471	Auffüllen verwenden?
+100472	Fehlercode: {0}
+100475	Wird heruntergeladen...
+100476	Solo-Inhalte: {0}
+100477	Koop-Inhalte: {0}
+100478	Folgende Belohnungen wurden erhalten.
+100479	Download
+100480	Es werden ca. {0} Daten heruntergeladen.\\n*Die Datenmenge kann sehr groß sein,\\nwir empfehlen eine WLAN-Verbindung.
+100482	Normal
+100483	Schwer
+100484	Sehr schwer
+100486	Rangliste
+100487	Noch {0} T.
+100488	Story: {0}
+100491	Versiegelter Turm der Cetra
+100492	Tippe auf Download, um mit dem\\nHerunterladen der Spieldaten zu beginnen.
+100494	Kampagnen-/EC-Pass-Details
+100495	Profilteile
+100496	Folgende Profilteile wurden gesammelt.
+100497	Rote Kristalle/Blaue Kristalle
+100498	Alle
+100499	Tägliche Auffüllungen:
+100500	(Max.)
+100501	C-Fähigkeiten
+100502	NEUER KAMPF
+100503	NEUER DUNGEON
+100507	Unterbrochene Speicherdaten werden verworfen.\\nFortfahren?
+100508	Bestätigen
+100509	Unterbrochene Speicherdaten verwerfen
+100510	Abgelaufene Items
+100511	- Kristalle werden beim Kauf sofort verbraucht, der Kauf kann danach nicht storniert werden.\n- Gekaufte Items landen sofort im Inventar.\n- Bei vollem Inventar gehen Items in die Geschenkbox.
+100512	- Die Zahlungsart hängt von deiner Plattform ab.\\n- Zahlungen können nicht erstattet werden.\\n- Gekaufte Items landen sofort im Inventar.\\n- Du kannst bis zu 200.000 Rote Kristalle besitzen.\\n- Gekaufte Items außer Roten Kristallen gehen bei vollem Inventar in die Geschenkbox.
+100513	- Die Zahlungsart hängt von deiner Plattform ab.\\n- Zahlungen können nicht erstattet werden.\\n- Die Effekte des Passes gelten sofort nach dem Kauf.\\n- Für manche Vorteile musst du im Spiel weiterkommen und Funktionen freischalten.\\n- Du kannst bis zu 200.000 Rote Kristalle besitzen.\\n- Gekaufte Items außer Roten Kristallen gehen bei vollem Inventar in die Geschenkbox.
+100514	- Kristalle werden beim Kauf sofort verbraucht, der Kauf kann danach nicht storniert werden.\n- Items werden bei der Ziehung sofort erhalten.\n- Bei vollem Inventar gehen Items in die Geschenkbox.
+100515	- Die Zahlungsart hängt von deiner Plattform ab.\n- Zahlungen können nicht erstattet werden.\n- Bei vollem Inventar gehen Belohnungen in die Geschenkbox.\n- Mit der Premium-Jagd erhältst du alle Belohnungen bis zu deinem aktuellen Erkundungs-Lv.
+100516	- Verfügbar bis {0}.
+100517	- Kristalle werden beim Kauf sofort verbraucht, der Kauf kann danach nicht storniert werden.\n- Käufe werden sofort wirksam.
+100518	S-Fähigkeiten
+100519	Unterbrochene Speicherdaten fortsetzen
+100520	Belohnungen
+100521	Charakterinfo
+100522	L-Fähigkeit
+100523	Beschwörungsquests
+100524	Tutorial
+100525	Du wirst nun zum Tutorial für {0} weitergeleitet.
+100526	Beginnen
+100527	Charakter-Stream
+100528	Beschwörungs-Stream
+100529	Kampfturm
+100530	Materia aufwerten
+100531	Synthese
+100532	Limit Breaks erhalten
+100533	*Du musst einen Namen eingeben.
+100534	- Kristalle werden beim Kauf sofort verbraucht, der Kauf kann danach nicht storniert werden.\n- Gekaufte Items landen sofort im Inventar,\nalles über der Inventarkapazität geht in die Geschenkbox.
+100535	- Kristalle werden beim Kauf sofort verbraucht, der Kauf kann danach nicht storniert werden.\n- Käufe werden sofort wirksam.
+100536	Freigeschaltet
+100537	Bestätigen
+100538	Hinzufügen
+100539	Ausrüstung erhalten
+100540	Charakter
+100541	Belohnungen werden in die Geschenkbox gesendet.
+100542	Aktiv
+100543	EC-Pass abgelaufen
+100544	Der folgende EC-Pass ist abgelaufen.
+100545	TIPPEN
+100546	SCHLIESSEN
+100548	Der unterbrochene Kampf ist abgelaufen.
+100549	{0}-Tage
+100550	Effekt
+100551	Inhalt
+100552	Kann nicht gekauft werden, solange der Effekt aktiv ist.
+100553	EC-Pass-Belohnungen abholen
+100554	Gratis-Aktualisierungen:
+100555	Spieldaten
+100556	Konto löschen
+100557	*<color=#d9dA59>Spieldaten zurücksetzen</color>, um ein neues Spiel zu beginnen (im Titelmenü möglich).
+100558	*Wenn du die <color=#d9dA59>Daten nicht verknüpfst</color>, kannst du nicht zu deinen bisherigen Spieldaten zurückkehren.
+100559	Werte der Leih-Ausrüstung werden angezeigt.
+100560	CBT-Bedingungen
+100561	Belohnungsdetails
+100562	(Max)
+100563	Nebenwaffen
+100564	Versuch es morgen wieder!
+100565	Wartungsarbeiten.
+100566	- Verfügbar bis {0}.
+100567	EC-Pass kaufen
+100568	*Nicht genug Rote Kristalle.
+100570	Sonntag
+100571	Montag
+100572	Dienstag
+100573	Mittwoch
+100574	Donnerstag
+100575	Freitag
+100576	Samstag
+100577	bestimmte Bedingungen erfüllt
+100578	Bitte auswählen.
+100580	Der Zeitraum ist abgelaufen.
+100581	Geschenkcodes
+100582	Geschenkcodes
+100583	Ein gültiger Geschenkcode ist erforderlich.
+100584	Geschenkcode-Belohnungen
+100585	Folgende Belohnungen wurden erhalten.
+100586	*Mehrere ungültige Geschenkcodes eingegeben.\\nBitte warte eine Weile, bevor du es erneut versuchst.
+100587	Bitte warte eine Weile, bevor du es erneut versuchst.
+100589	Event: {0}
+100590	Solo-Kampf
+100591	Koop-Kampf
+100592	Verbleibende Kaufzeit für {0}: {1}
+100593	{0} Tag(e)
+100594	{0} Std.
+100595	{0} Min.
+100596	Zahlung nicht bestätigt
+100597	Für ein oder mehrere Items wurde die Zahlung noch nicht abgeschlossen, oder die Items wurden nach der Zahlung noch nicht abgeholt.\\nNeue Items können erst gekauft werden, wenn die Zahlung abgeschlossen oder der Kauf storniert ist.\\n(Mit Roten Kristallen oder Gil kann weiterhin gekauft werden.)
+100598	*Gekaufte Items können durch Rückkehr\\nzum Titelbildschirm abgeholt werden.
+100599	Schließen
+100600	Titelbildschirm
+100601	Kauffehler
+100602	Für ein oder mehrere Items wurde die Zahlung noch nicht abgeschlossen, oder die Items wurden nach der Zahlung noch nicht abgeholt.\\nNeue Items können erst gekauft werden, wenn die Zahlung abgeschlossen oder der Kauf storniert ist.\\n(Mit Roten Kristallen oder Gil kann weiterhin gekauft werden.)
+100603	*Gekaufte Items können durch Rückkehr\\nzum Titelbildschirm abgeholt werden.
+100604	Schließen
+100605	Titelbildschirm
+100606	- Bei nicht sofortigen Zahlungen (z. B. im Laden) können neue Items erst gekauft werden, wenn die Transaktion abgeschlossen oder storniert ist. (Mit Roten Kristallen oder Gil kann weiterhin gekauft werden.)
+100607	Das Event ist beendet. Unterbrochene Daten wurden verworfen.
+100608	Kauffehler
+100609	Es gibt noch nicht abgeholte Items./nGekaufte Items können durch Rückkehr zum Titelbildschirm abgeholt werden.
+100611	Schließen
+100612	Titelbildschirm
+100613	Gilden-Lv. {0}
+100614	Gildenkampf {0} {1}-mal abgeschlossen
+100615	Gildenbonus {0} bei Lv. {1}
+100616	einer Gilde beigetreten
+100617	Ausdauer-Pass
+100618	Aktiv
+100632	Sammel-Item erhalten: {0}
+100636	Zurücksetzen
+100637	Bestätigen
+100638	U-C-Fähigkeit
+100639	Ladung:
+100642	Das Jenseits
+100643	Lokaler Datensparer
+100644	Lokaler Datensparer
+100645	Kampf- oder Dungeon-Daten, auf die eine\\ngewisse Zeit nicht zugegriffen wurde,\\nwerden gelöscht, um Speicher zu sparen.\\n\\nDiese Funktion wird {0}.
+100648	Spieldaten verringern, indem Kampf- oder Dungeon-Daten\\ngelöscht werden, die länger nicht genutzt wurden?
+100649	*Die Daten werden beim Aufruf des jeweiligen Kampfes/Dungeons erneut heruntergeladen.\\n*Das Löschen kann je nach Gerät etwas dauern.\\n*Der Kampf- und Dungeon-Fortschritt bleibt erhalten.
+100651	Bestätigen
+100652	Spieldaten verringert
+100653	Daten wurden gelöscht und Spieldaten verringert.\\nRückkehr zum Titelbildschirm.
+100654	Gelöscht:
+100655	{0} GB
+100656	Keine löschbaren Daten vorhanden.
+100658	Freischaltung ab {0}
+100659	Geschenkcode eingeben
+100666	O-Fähigkeit
+100672	Empfohlene Siegel
+100673	Schadens-Siegel
+100674	Waffenumwandlung
+100675	Du besitzt diese Waffe bereits.\nAuf höheres Level, höhere Seltenheit und Overboost aktualisieren?
+100676	*Waffen mit niedrigem Overboost werden in Waffenteile umgewandelt.\n*Prägungen bleiben nach der Aktualisierung erhalten.\n*Materialien für Overboost/Verstärkung umgewandelter Waffen werden nicht erstattet.
+100677	Erwartet
+100678	Vorher
+100679	Nachher
+100680	Bestätigen
+100681	Geschenke abholen
+100682	Folgende Geschenke wurden abgeholt.
+100683	Erwartet
+100684	Vorher
+100685	Nachher
+100686	Umwandlung
+100687	Abgeholte Items
+100688	Waffe wurde nicht umgewandelt\nund in die Geschenkbox zurückgelegt.
+100689	Fähigkeits-Upgrade
+100690	Umwandlungsinfo aus-/einblenden
+100691	Ausblenden
+100692	Nein
+100693	Umwandlungsinfo beim Erhalt\nverstärkter Waffen künftig ausblenden?
+100694	*Du kannst die Umwandlungsinfo unter\nMenü > Einstellungen > Spiel wieder einblenden.
+100697	Boost
+100698	Verbleibend: {0}
+100699	- Die Zahlungsart hängt von deiner Plattform ab.\\n- Zahlungen können nicht erstattet werden.\\n- Die Effekte des Passes gelten sofort nach dem Kauf.\\n- Für manche Vorteile musst du im Spiel weiterkommen und Funktionen freischalten.\\n- Du kannst bis zu {0} Koop-Medaillen besitzen.\\n- Über den SOLDAT-Pass erhaltene Koop-Medaillen verfallen, wenn sie die Kapazität überschreiten.\\n- Du kannst bis zu 200.000 Rote Kristalle besitzen.\\n- Gekaufte Items außer Roten Kristallen gehen bei vollem Inventar in die Geschenkbox.
+100700	M-Fähigkeiten
+100702	Charakter\n{0} freigeschaltet.
+100703	- Waffen und Items für {0} können auch ohne Freischaltung des Charakters erhalten werden.\n- {0} kann durch {1} freigeschaltet werden.
+100704	Ausrüstung für gesperrten Charakter
+100705	{0}: {1}\n\nNach Freischaltung des Charakters kannst du die Ausrüstung als Hauptausrüstung verwenden.\n*In Gildenkämpfen kannst du Ausrüstung nicht freigeschalteter Charaktere als Zusatzausrüstung anlegen.\n\nAusrüstung für {0} findest du unter Items > Ausrüstung.
+100707	Gegner-Fähigkeit erhalten: {0}.
+100708	Umgewandelte Items abholen
+100709	Eine doppelte Gegner-Fähigkeit wurde erhalten\nund in folgende Items umgewandelt:
+100710	Umwandlung doppelter Gegner-Fähigkeit
+100711	Details zur Gegner-Fähigkeit
+100712	E-Fähigkeits-Verstärkungen
+100713	Nicht genug Kristalle.
+100714	Der Verkauf von Premium-Jagden ist beendet.
+100715	Der Verkauf von Erkundungs-Lv. ist beendet.
+100716	Der Verkauf von Roten Kristallen ist beendet.
+100717	Nicht genug Rote Kristalle.
+100718	Abspannfilm
+100720	Hinweis zum Dienstende
+100722	Erstattungszeitraum: {0} bis {1}
+100723	Unbenutzte Rote Kristalle
+100724	Spieler-ID
+100725	Titelbildschirm
+100726	Erstattung beantragen
+100728	Keine unbenutzten Roten Kristalle.
+100729	Das Spiel wird gerade gewartet.\nVielen Dank für deine Geduld.
+100732	Erstattung
+100733	Erstattung
+100293	Die Beantwortung von Anfragen kann einige Zeit dauern. Anfragen zu Spielinhalten wie Strategien und Tipps beantworten wir unter Umständen nicht.\\n\\nWenn du eine Antwort wünschst, stelle bitte sicher, dass du E-Mails von @applibot.co.jp zulässt. \nJe nach Spamfilter-Einstellungen erhältst du sonst möglicherweise keine Antwort.\\n\\nDer Kundensupport ist nur auf Japanisch verfügbar. Wir bitten um Verständnis.
+100305	-Alle Anfragen werden per E-Mail bearbeitet.\n-Da der Kundensupport für dieses Spiel von applibot, inc. übernommen wird, werden alle Anfragen an applibot, inc. gesendet.\n-Bitte sende deine Anfrage erst, nachdem du unsere Datenschutzerklärung gelesen und ihr zugestimmt hast.
+100657	-Spieler-IDs kannst du im Spiel unter Menü > Profil kopieren.\n-Nach erfolgreicher Eingabe wird der Gegenstand in deine Geschenkbox gesendet.\n-Ist die Spieler-ID oder der Geschenkcode falsch, wird das Geschenk nicht vergeben.\n-Verwendete Geschenkcodes können nicht zurückgenommen werden. Bitte prüfe deine ID, bevor du den Code einlöst.\n-Geschenke werden eventuell nicht sofort zugestellt; bitte rechne mit einer angemessenen Bearbeitungszeit.\n-Für Geschenkcodes gilt das von Square Enix angegebene Ablaufdatum.\n-Gegenstände in der Geschenkbox müssen bis zu dem von Square Enix angegebenen Datum abgeholt werden.\n-Ein Geschenkcode kann pro Konto nur einmal verwendet werden.\n-Wird Betrug festgestellt, kann das betreffende Konto gesperrt werden.
+100660	- Mit dem Kauf einer virtuellen Währung erwirbst du eine Lizenz für diese virtuelle Währung.\nDie vollständigen Nutzungsbedingungen findest du unter\n【NUTZUNGSBEDINGUNGEN (Menü > Sonstiges/Info > Nutzungsbedingungen)】.
+100662	- Mit dem Kauf einer virtuellen Währung erwirbst du eine Lizenz für diese virtuelle Währung.\nDie vollständigen Nutzungsbedingungen findest du unter\n【NUTZUNGSBEDINGUNGEN (Menü > Sonstiges/Info > Nutzungsbedingungen)】.
+100663	- Mit dem Kauf virtueller Gegenstände erwirbst du eine Lizenz für diese virtuellen Gegenstände.\nDie vollständigen Nutzungsbedingungen findest du unter\n【NUTZUNGSBEDINGUNGEN (Menü > Sonstiges/Info > Nutzungsbedingungen)】.
+100665	- Mit dem Kauf virtueller Gegenstände erwirbst du eine Lizenz für diese virtuellen Gegenstände.\nDie vollständigen Nutzungsbedingungen findest du unter\n【NUTZUNGSBEDINGUNGEN (Menü > Sonstiges/Info > Nutzungsbedingungen)】.
+100719	Dies ist eine Nachricht des\\nFINAL FANTASY VII EVER CRISIS-Teams.\\n\\n\nDas Spiel wird derzeit gewartet.\\nNach Ende der Wartung nehmen wir Anfragen zur Erstattung nicht verwendeter roter Kristalle entgegen.\\nVielen Dank für deine Geduld.
+100721	Der Dienst von FINAL FANTASY VII EVER CRISIS wurde am {0} eingestellt.\n\nWir danken dir herzlich fürs Spielen und deine Unterstützung.\nUm eine Erstattung nicht verwendeter roter Kristalle zu beantragen, wähle „Erstattung beantragen“.
+100727	Der Dienst von FINAL FANTASY VII EVER CRISIS wurde am 7. Oktober 2026 eingestellt.\n\nWir danken dir herzlich fürs Spielen und deine Unterstützung.
+100730	Der Dienst von FINAL FANTASY VII EVER CRISIS wurde am {0} eingestellt.\n\nWir danken dir herzlich fürs Spielen und deine Unterstützung.\n\nAb {1} nehmen wir Anfragen zur Erstattung nicht verwendeter Spielwährung (rote Kristalle) entgegen. Vielen Dank für deine Geduld.
+100731	Der Dienst von FINAL FANTASY VII EVER CRISIS wurde am {0} eingestellt.\n\nWir danken dir herzlich fürs Spielen und deine Unterstützung.\nUm eine Erstattung nicht verwendeter roter Kristalle zu beantragen, wähle „Erstattung beantragen“.\n\n*Erstattungen sind nur für Nutzer mit Wohnsitz in Taiwan möglich.
+100734	Da der Dienst von FINAL FANTASY VII EVER CRISIS eingestellt wird, erstatten wir Besitzern nicht verwendete rote Kristalle. Um eine Erstattung zu beantragen, wähle „Erstattung beantragen“.\n\n*Erstattungen sind nur für Nutzer mit Wohnsitz in Taiwan möglich.

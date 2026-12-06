@@ -1,0 +1,37 @@
+## 1-1
+16,153,,Unsere Geschichte beginnt in der Stadt Midgard，\nweltberühmt für ihre Bildung.,center
+184,145,,<size=26pix>Du wurdest kürzlich der Midgard\nSeventh High School zugeteilt—kurz\nSeventh High genannt—</size>,center
+345,154,,um dort eine Woche als Lehrkraft im Praktikum zu arbeiten.,center
+514,175,,<size=26pix>Du betrittst das unbekannte\nSchulgelände und machst dich nervös\nauf den Weg zum Lehrerzimmer.</size>,center
+800,145,Barret,Da ist ja unsere neue Praktikumslehrkraft!\nIch hab mich schon gefragt，wann du auftauchst.,bottom
+960,150,Barret,Ich bin Barret，dein Betreuer.\nFreut mich!,bottom
+1125,150,Barret,Nicht jeden Tag haben wir eine Lehrkraft im\nPraktikum，die nicht von unserer Schule kommt.,bottom
+1295,185,Barret,Wetten，du hast dir die Schule wegen mir ausgesucht!\nHahaha! War nur Spaß.,bottom
+1495,150,Barret,<size=26pix>Nur damit du's weißt，das hier ist nicht\nder leichteste Arbeitsplatz，aber denk ja\nnicht dran，uns im Stich zu lassen，klar?</size>,bottom
+1660,155,Barret,Keine Sorge，ich bin bei jedem Schritt\nan deiner Seite! Versprochen!,bottom
+1830,155,Barret,Was，hast du schon Zweifel?\nHahaha! Ich sag doch，war nur Spaß.,bottom
+1995,160,Barret,Jedenfalls，ab in den Unterricht!,bottom
+2285,150,Barret,Also gut，ihr habt die Glocke gehört!\nSetzt euch und seid ruhig!,bottom
+2455,150,Barret,<size=26pix>Bevor wir anfangen，möchte ich euch\nunsere neue Praktikumslehrkraft vorstellen，\ndie diese Woche bei uns ist.</size>,bottom
+2625,150,Barret,Ich will von euch allen bestes\nBenehmen sehen，verstanden!?,bottom
+2790,150,Barret,Tifa，ich zähle darauf，\ndass du hilfst.,bottom
+2955,145,Tifa,Natürlich.,bottom
+3115,155,Tifa,Freut mich sehr.\nIch bin Tifa，die Klassensprecherin.,bottom
+3290,145,Tifa,Sag einfach Bescheid，wenn du\nHilfe brauchst.,bottom
+3455,145,,Du grüßt Tifa zurück.,bottom
+3615,165,Barret,<size=26pix>Tifa ist eine unserer besten Schülerinnen.\nEhrlich gesagt bist du besser dran，wenn du\nalle Fragen gleich ihr stellst.</size>,bottom
+3790,145,Tifa,Du kannst nicht all deine Pflichten\nauf mich abwälzen，weißt du.,bottom
+3955,160,Barret,Cloud! Nimm deinen Stachelkopf vom Tisch\nund pass auf!,bottom
+4285,145,Barret,Echt jetzt? Hier respektiert mich keiner...,bottom
+4445,160,Barret,Egal. Also gut，fangen wir an.\nSchlagt eure Bücher auf bei...,bottom
+4675,150,Zack,Puh! Gerade noch rechtzeitig!,bottom
+4845,140,Barret,Zack!!!,bottom
+5000,160,Barret,Du bist zu spät! Beweg deinen Hintern\nauf deinen Platz!,bottom
+5175,155,Zack,<size=26pix>Ugh，ich hab vergessen，dass Herr B\nheute Unterricht hat. Mir klingeln danach\nbestimmt die Ohren...</size>,bottom
+5345,160,Barret,Hä? Was hast du gesagt!?,bottom
+5520,145,Zack,Äh，mir ist grad was eingefallen，das ich erledigen muss!\nBis dann，Herr B!,bottom
+5685,165,Barret,Hey! Wo willst du hin!?,bottom
+5865,145,Barret,Kannst du kurz übernehmen?,bottom
+6052,73,Barret, Ich such den Bengel und\nschleif ihn zurück!,bottom
+6165,145,,Beide stürmen aus dem Raum.,bottom
+6325,175,,Dir bleibt keine Wahl，also gibst du dein Bestes，\num deine erste Stunde allein zu leiten.,bottom

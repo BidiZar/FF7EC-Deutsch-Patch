@@ -1,0 +1,19 @@
+## 4-1a
+5,145,Aerith,...Was geht dich das an?,bottom
+165,165,Aerith,Ich bin ja nicht hergekommen，um zu lauschen\noder so!,bottom
+435,150,Aerith,Ich wollte nur die Blumen sehen，aber dann\nkamt ihr und habt angefangen zu reden.,bottom
+600,160,,Du erinnerst dich an Zacks und Aeriths Gespräch\nund lächelst.,bottom
+775,145,Aerith,Was grinst du so?,bottom
+935,160,Aerith,Ich hab Zack versprochen，diese Seite von mir\nnicht mehr zu verstecken，okay?,bottom
+1110,150,Aerith,Jedenfalls，Cloud，ich will mit dir reden.,bottom
+1275,140,Cloud,Mit mir...?,bottom
+1430,150,Aerith,Mit der Praktikumslehrkraft hab ich mich ausgesprochen，\naber nicht mit dir.,bottom
+1595,155,Aerith,Triff mich morgen auf dem Dach!\nWir haben noch eine Rechnung offen.,bottom
+1765,165,Cloud,Was? Du willst gegen mich kämpfen?,bottom
+1965,160,Aerith,<size=26pix>Ich hab den Titel Schläger Second Class.\nWenn du First willst，musst du\nerst an mir vorbei.</size>,bottom
+2140,160,Aerith,Ich hab auch Zack eingeladen，damit ich dich\nvor deinem Idol besiegen kann.,bottom
+2435,155,,Während du mit Cloud gehst，erzählst du ihm，\ndass Tifa will，dass er mit dem Kämpfen aufhört.,bottom
+2605,150,Cloud,Aber wenn Zack da ist，muss ich hin.,bottom
+2770,160,Cloud,Ich muss mich vor ihm beweisen.,bottom
+3025,150,Cloud,...Tut mir leid，dass ich geschwänzt hab.,bottom
+3190,165,Cloud,Aber ich glaube，ich hab's jetzt raus.\nUnd morgen gewinne ich den Kampf!,bottom

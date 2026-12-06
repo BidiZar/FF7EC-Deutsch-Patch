@@ -1,0 +1,7 @@
+## END2
+20,150,,Vorsichtig reiten sie durch den Sumpf und halten Ausschau\nnach dem furchterregenden Monster，das dort haust.,center
+190,140,,Plötzlich entdeckt Cloud einen Schatten—,center
+375,38,Cloud,Da drüben!,bottom
+516,34,Cloud,Das ist Sephiroth.,bottom
+580,30,Tifa,Was!?,bottom
+756,20,Cloud,Kommt.,bottom

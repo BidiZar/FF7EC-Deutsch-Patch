@@ -1,0 +1,9 @@
+## fs2 エンディング
+60,210,Bachman,Endlich bin ich hier...\nMal sehen，ob ich herausfinde...,bottom
+290,50,Bachman,...was sie wirklich sind.,bottom
+370,160,Bachman,Ich habe...eine Theorie...,bottom
+560,145,Bachman,Damals...was wir......Geister nannten...,bottom
+735,130,Bachman,Dieser Wille......der......im Schwert schlief.,bottom
+910,110,Bachman,Die ganze Zeit......war es......wahrscheinlich...,bottom
+1060,65,Bachman,Jeno...va...,bottom
+1145,77,Bachman,Wieder...vereinigung...,bottom

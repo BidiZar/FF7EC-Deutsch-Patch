@@ -1,0 +1,31 @@
+## 3-4
+5,140,Handlanger E,D-das gibt's nicht...,bottom
+160,160,Handlanger C,Jetzt versteh ich，warum er den First-Class-Titel hat...,bottom
+360,150,Aerith,Schön，dass du dich mal nicht zurückgehalten hast.,bottom
+525,145,Zack,Weil ich mir keine Niederlage leisten konnte.,bottom
+685,150,Zack,Also dann.\nWette ist Wette，oder?,bottom
+850,160,Zack,Aerith，du musst aufhören，so zu tun，\nals wärst du knallhart oder so,bottom
+1065,155,Aerith,Dazu kannst du mich nicht zwingen，\nweil ich nicht so tue!,bottom
+1235,150,Zack,Dir ist es peinlich，dass du\nBlumen züchtest，stimmt's?,bottom
+1400,155,Zack,Steh doch einfach dazu，\nwie sehr du sie liebst.,bottom
+1570,145,Aerith,Natürlich ist mir das peinlich.\nDas ist ein schlechtes Vorbild für mein Team.,bottom
+1730,170,Zack,<size=26pix>Dafür ist es wohl schon zu spät.\nJeder an der Seventh High weiß，\nwie sehr du Blumen liebst，Aerith.</size>,bottom
+2055,150,Aerith,Was...?,bottom
+2220,155,Aerith,Jeder weiß es...?\nAber wie...?,bottom
+2390,145,Handlanger E,...Sorry，Chefin.,bottom
+2550,145,Handlanger C,Wir konnten die Gerüchte\nnicht aufhalten.,bottom
+2710,155,Handlanger E & C,Wir haben geschwiegen und gehofft，dass du's nie erfährst!,bottom
+2880,140,Aerith,Nein...,bottom
+3035,145,Zack,Also bringt es nichts mehr，es zu verstecken.,bottom
+3195,175,Zack,<size=26pix>Alle wollen die echte Aerith kennenlernen—\ndie，die sich so liebevoll\num ihre Blumen kümmert.</size>,bottom
+3405,150,Aerith,Und was ist mit dir?,bottom
+3570,150,Aerith,Hast du das Kämpfen nicht satt?,bottom
+3735,140,Zack,Ja... Irgendwie schon.,bottom
+3890,160,Barret,Da seid ihr ja!,bottom
+4095,185,Barret,Zurück in den Unterricht! Sofort!,bottom
+4295,150,Barret,Und wenn ihr schon schwänzen müsst，\ndann spielt wenigstens Baseball!,bottom
+4460,160,Zack,Baseball...?,bottom
+4690,165,Zack,<size=26pix>Wenn ich's mir recht überlege，hat die\nShinra-Akademie doch das beste Team，oder?\n...Dann ist es beschlossen!</size>,bottom
+4870,200,Barret,Zack!!!\nKomm sofort zurück!,bottom
+5135,155,,<size=26pix>Zack rast davon，als hätte ihn ein Geistesblitz\ngetroffen，und lässt dich und Aerith\nauf dem Dach zurück...</size>,bottom
+5340,150,,...und endlich hast du die Gelegenheit，\ndich bei Aerith zu entschuldigen.,bottom

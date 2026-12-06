@@ -1,0 +1,12 @@
+## END2コラボ①
+20,130,,Endlich erreichen sie den Reaktor.,center
+170,165,,Der Soldat und Tifa warten draußen，\nwährend Sephiroth und Cloud die Anlage betreten.,center
+355,180,,Als Sephiroth seine Umgebung mustert，\nverhärtet sich seine Miene und er zieht sein Schwert.,center
+659,30,Cloud,Was machst du da!?,bottom
+746,130,Sephiroth,Diese Kapseln wurden für die\nHerstellung künstlicher Materia gebaut.,bottom
+938,252,Sephiroth,Doch Hojo machte daraus Brutkästen─Käfige\nfür Tiere─durchtränkt mit Mako.,bottom
+1220,75,Sephiroth,Alles，um eine neue Art von Monster zu erschaffen.,bottom
+1464,191,Sephiroth,Aber er blieb nicht bei Tieren...oh nein.\nEs gab andere Versuchsobjekte.,bottom
+1768,30,Sephiroth,Sieh hin.,bottom
+2171,55,Sephiroth,Der Name meiner Mutter war Jenova.,bottom
+2395,97,Sephiroth,Bin ich überhaupt...ein Mensch?,bottom

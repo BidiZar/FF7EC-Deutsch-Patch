@@ -1,0 +1,52 @@
+## FF7AC_1
+30,100,,Vor 2 Wochen,center
+180,50,Elena,Tseng!,bottom
+240,30,Elena,Sieh dir das an.,bottom
+285,40,Tseng,Hm?,bottom
+340,40,Tseng,Volltreffer.,bottom
+730,40,Elena,Reno，beeil dich!,bottom
+850,30,Elena,Reno!,bottom
+890,60,Reno,Wer zum Teufel ist das?!,bottom
+1050,30,,,bottom
+1090,30,Reno,Elena!,bottom
+1440,30,Elena,Tseng!,bottom
+1850,100,???,Glaub nicht，dass ihr sie lange\nvor uns verstecken könnt.,bottom
+2700,50,Marlene,Der Lebensstrom. ,bottom
+2785,265,Marlene,So nennen wir den Fluss des Lebens，der unseren Planeten umkreist\nund der Welt und allem darin Leben schenkt.,bottom
+3100,220,Marlene,Die Shinra Electric Power Company fand einen Weg，\nden Lebensstrom als Energiequelle zu nutzen.,bottom
+3320,175,Marlene,Dank Shinras Energie\nkonnten wir sehr bequem leben. ,bottom
+3510,230,Marlene,Aber nahmen wir damit nicht dem Planeten das Leben?\nDas dachten viele Leute.,bottom
+3780,210,Marlene,Shinra setzte seine Macht ein，um jeden aufzuhalten，\nder ihnen in die Quere kam.,bottom
+4010,170,Marlene,Shinra hatte eine besondere Kriegertruppe namens „SOLDAT“.,bottom
+4200,190,Marlene,Jedenfalls gab es einen SOLDATEN namens Sephiroth，\nder besser war als alle anderen. ,bottom
+4400,240,Marlene,Aber als er von den schrecklichen Experimenten erfuhr，\ndie ihn erschaffen hatten，begann er Shinra zu hassen. ,bottom
+4640,170,Marlene,Und mit der Zeit begann er，alles zu hassen.,bottom
+4830,70,Marlene,Es gab viele Kämpfe.,bottom
+4970,100,Marlene,Mit jedem Kampf gab es mehr Traurigkeit. ,bottom
+5095,175,Marlene,Auch jemand，den ich liebe，kehrte in den Lebensstrom zurück.,bottom
+5340,120,Marlene,Und dann...kam er. Der auserwählte Tag. ,bottom
+5470,153,Marlene,Am Ende musste der Planet selbst\ndie Kämpfe für immer beenden. ,bottom
+5668,132,Marlene,Der Planet setzte den Lebensstrom als Waffe ein，,bottom
+5830,80,Marlene,und als er aus der Erde hervorbrach，,bottom
+5925,200,Marlene,wurden alle Kämpfe，alle Gier und Traurigkeit\n--alles weggespült.,bottom
+6240,129,Marlene,Traurigkeit war der Preis，um es enden zu sehen.,bottom
+6370,95,Marlene,Es ist zwei Jahre her，dass sie mir das erzählt haben.,bottom
+8050,50,Marlene,Aber...,bottom
+8111,159,Marlene,es sieht so aus，als wäre der Planet viel wütender，als wir dachten.,bottom
+8360,70,Marlene,Sie nennen es Geostigma.,bottom
+8540,110,Denzel,Und，Marlene? Wie sieht's aus?,bottom
+8920,60,Tifa,Reno hat angerufen. Er ist in Healen. ,bottom
+8990,50,Tifa,Er sagt，er hat Arbeit für dich.,bottom
+9050,70,Tifa,Cloud...wie geht es dir?,bottom
+9147,48,Telefonstimme,Sie haben keine weiteren Nachrich--,bottom
+9520,110,Yazoo,Hey，Kadaj? Wohnt da der große Bruder?,bottom
+9660,40,Kadaj,Ja.,bottom
+9715,65,Yazoo,Glaubst du，er freut sich，uns zu sehen?,bottom
+9795,25,Kadaj,Keine Chance.,bottom
+9821,49,Loz,Wein nicht，Yazoo.,bottom
+9900,60,Yazoo,Aber Mutter ist bei ihm?,bottom
+10010,55,Kadaj,Vielleicht nicht.,bottom
+10080,40,Yazoo,Wein nicht，Loz.,bottom
+10315,65,Kadaj,Wartet，er kommt.,bottom
+11232,48,Loz,Wo ist Mutter?,bottom
+11420,50,Yazoo,Wir wissen，dass du sie versteckt hast，Bruder.,bottom

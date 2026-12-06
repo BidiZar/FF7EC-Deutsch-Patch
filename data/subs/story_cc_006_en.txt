@@ -1,0 +1,34 @@
+## cc エアリスの回想～エンディング
+40,170,,<i>Hal-looo!</i>\n<i>Keine Sorge.</i>,bottom
+211,208,,<size=26pix><i>Genau! Willst du's hören?</i>\n<i>Aber überhaupt nicht gruselig!</i>\n<i>Arbeitskram?</i></size>,bottom
+420,130,,<i>Sehe ich dich wieder?</i>,bottom
+620,130,Aerith,Ich bin hier.,bottom
+7080,80,Cloud,Zack...,bottom
+7650,250,Zack,Für uns...beide...,bottom
+8030,220,Cloud,Uns...beide?,bottom
+8350,250,Zack,Genau...du wirst...,bottom
+8770,140,Cloud,Ich werde...?,bottom
+9170,90,Zack,Leben.,bottom
+9470,90,Zack,Du wirst...,bottom
+9660,140,Zack,...mein lebendes Vermächtnis sein.,bottom
+11300,120,Zack,Meine Ehre，meine Träume...,bottom
+11985,100,Zack,Sie gehören jetzt dir.,bottom
+13050,320,Cloud,Ich bin dein...lebendes Vermächtnis...,bottom
+16890,120,Zack,Umarme deine Träume.,bottom
+17110,150,Zack,Wenn du ein Held sein willst...,bottom
+17350,150,Zack,...musst du Träume haben.,bottom
+17600,120,Cloud,Danke.,bottom
+18000,120,Cloud,Ich werde es nicht vergessen.,bottom
+19255,100,Cloud,Gute Nacht...,bottom
+19770,100,Cloud,Zack.,bottom
+20980,90,Zack,Dieses Mädchen...,bottom
+21090,285,Zack,Sie sagte，der Himmel mache ihr Angst.,bottom
+21730,220,Zack,Aber da oben muss es sich so gut anfühlen.,bottom
+22290,120,Zack,Diese Flügel...,bottom
+22525,120,Zack,Die will ich auch.,bottom
+23820,250,Zack,Es fühlt sich...gut an.,bottom
+24730,210,Zack,Wenn du Aerith siehst，grüß sie von mir.,bottom
+25780,70,Zack,Hey...,bottom
+25890,225,Zack,Würdest du sagen，ich bin ein Held geworden?,bottom
+31430,80,Cloud,Mein Name ist Cloud.,bottom
+31560,170,Cloud,SOLDAT First Class.,bottom

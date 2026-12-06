@@ -1,0 +1,17 @@
+## FSエンディング
+730,110,Pressesprecher,Du bist wirklich unser Held.\nDas muss ich allen erzählen.,bottom
+1740,80,Sephiroth,Was willst du tun?,bottom
+1880,140,Rosen,Ich... Ich will...,bottom
+2139,241,Rosen,Wenn ich wirklich als Einzige übrig bin，dann töte mich，\ndamit ich bei den anderen sein kann.,bottom
+2469,61,Sephiroth,Komm mit uns.,bottom
+2623,114,Rosen,In deiner Welt gibt es\nkeinen Platz für mich.,bottom
+2745,130,Sephiroth,Dann finden wir einen，so wie ich.\nIch helfe dir.,bottom
+2900,79,Rosen,Ich... schaffe das nicht.,bottom
+2995,110,Sephiroth,Rosen，bitte.\nWenn nicht für dich，dann für sie.,bottom
+3110,177,Sephiroth,Sie sind zu gutherzig für ihr eigenes Wohl.\nEines Tages wird sie das umbringen.,bottom
+3577,63,Rosen,Tu es einfach.,bottom
+3662,208,Rosen,Sonst werden alle sterben.\nUnd ich bin nicht die，die du retten willst，oder?,bottom
+3896,48,Sephiroth,......,bottom
+3985,200,Rosen,Wessen Leben ist dir wichtig?\nDu musst dich entscheiden.,bottom
+4792,50,Glenn,Was machst du da!?,bottom
+4879,100,Glenn,Sephiroth，tu das nicht...!,bottom

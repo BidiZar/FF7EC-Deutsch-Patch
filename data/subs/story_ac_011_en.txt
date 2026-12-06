@@ -1,0 +1,6 @@
+## FF7AC_11
+1235,95,Sephiroth,Ohh? Woher hast du diese Kraft?,bottom
+1345,50,Cloud,Das verrate ich dir nicht!,bottom
+2450,80,Sephiroth,Mir ist ein wunderbares Geschenk für dich eingefallen.,bottom
+2745,55,Sephiroth,Soll ich dir Verzweiflung schenken?,bottom
+3110,115,Sephiroth,Auf die Knie! Ich will，dass du um Vergebung flehst.,bottom

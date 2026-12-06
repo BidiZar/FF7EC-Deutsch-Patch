@@ -1,0 +1,11 @@
+## fs2 回想：セフィロスとローゼン
+115,61,Sephiroth,Komm mit uns.,bottom
+269,114,Rosen,In deiner Welt gibt es\nkeinen Platz für mich.,bottom
+391,130,Sephiroth,Dann finden wir einen，so wie ich.\nIch helfe dir.,bottom
+546,79,Rosen,Ich... schaffe das nicht.,bottom
+641,110,Sephiroth,Rosen，bitte.\nWenn nicht für dich，dann für sie.,bottom
+756,177,Sephiroth,Sie sind zu gutherzig für ihr eigenes Wohl.\nEines Tages wird sie das umbringen.,bottom
+1223,63,Rosen,Tu es einfach.,bottom
+1308,208,Rosen,Sonst werden alle sterben.\nUnd ich bin nicht die，die du retten willst，oder?,bottom
+1542,48,Sephiroth,......,bottom
+1640,170,Rosen,Wessen Leben ist dir wichtig?\nDu musst dich entscheiden.,bottom

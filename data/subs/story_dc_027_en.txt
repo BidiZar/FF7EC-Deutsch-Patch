@@ -1,0 +1,5 @@
+## dc_倒れるルクレツィア
+905,70,Vincent,Das war meine Sünde.,center
+980,85,Vincent,Und dies...,center
+1070,65,Vincent,dies...,center
+1140,80,Vincent,ist meine Strafe.,center

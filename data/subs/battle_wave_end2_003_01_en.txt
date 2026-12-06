@@ -1,0 +1,10 @@
+## END2
+20,150,,Sie trotzen einem Sturm，während sie den Mt. Nibel\nerklimmen und zum Reaktor ziehen.,center
+190,160,,Gerade als sie sich der Schluchtbrücke nähern—,center
+613,45,Cloud,Tifa! Alles okay!?,bottom
+685,35,Tifa,Nicht wirklich!,bottom
+1040,40,Cloud,Was machst du─,bottom
+2285,40,Sicherheitsmann,Hilfe!,bottom
+3291,69,Sephiroth,Sein Schicksal liegt nicht mehr in unserer Hand.,bottom
+3484,44,Sephiroth,Kennst du den Weg?,bottom
+3611,28,Tifa,Ja.,bottom

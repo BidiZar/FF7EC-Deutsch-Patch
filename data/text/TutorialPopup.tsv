@@ -1,0 +1,529 @@
+970000209130102	Wähle das Panzerschwert.
+970000202300101	Waffenmedaillen-Werkstatt
+970000202300102	Werkstatt seltene Waffenmedaillen
+970000202300103	Overboost+ entfernen
+970000205000101	Beschwörungs-Streams
+970000206000101	Ziehungen
+970000206000102	Stempelkarten
+970000207000101	Koop-Kämpfe
+970000217000101	Krisen-Dungeons
+970000217100101	Krisen-Dungeons
+970000217100103	Dungeon-Schlüssel
+970000217300101	Trance-Fähigkeiten
+970000218000101	Beschwörungsquests
+970000219000101	Tägliche Quests
+970000219100101	Tägliche Quests
+970000220000101	Story-Quests
+970000220100101	Charakterquests
+970000223100101	Die Geschichte danach
+970000224000101	Gilden
+970000224300105	Zusatzausrüstung
+970000225000101	Die Highwind
+970000225200101	Luftschiff verstärken
+970000225400101	Highwind-Sammlung
+970000233000101	Gegnerfähigkeiten
+970000235000103	Gesamtpunkte
+970003000000091	Provozieren
+970003000000111	Aufgeladen
+970003000000171	Todesurteil
+970003000000181	Schadens-Siegel
+970003000000221	KETTENLEISTE
+970003200000031	Statusveränderung: Schwächung
+970003200000041	Statusveränderung: Stopp
+970003200000051	Statusveränderung: Fähigkeitssperre
+970000203100101	Materia synthetisieren
+970003000000021	Pyramide
+970003000000041	Einäschern
+970000100200101	Du kannst die ATB-Leiste verbrauchen, um Fähigkeiten einzusetzen.
+970000100300101	Wenn deine KP niedrig sind, stelle sie mit Cura wieder her.
+970000100400101	Du kannst einen Limit-Break einsetzen,\nwenn die Limit-Leiste voll ist.
+970000100600101	Verbündete in deiner Gruppe kämpfen automatisch.\nLimit-Breaks musst du jedoch selbst auslösen.
+970000100600201	Der Guard Hound ist ein lästiger Gegner, der unaufhörlich angreift.\nWähle ihn als Ziel, damit sich deine Angriffe auf ihn konzentrieren.
+970000100620101	Manche Gegner haben Schwächen.\nSentries sind anfällig für Blitz und Feuer. Greife sie mit passenden Fähigkeiten an.
+970000100620201	Schwächen und Resistenzen unterscheiden sich je nach Gegner.\nSetze die jeweils passenden Fähigkeiten ein, um zu siegen.
+970000101100101	Der Scorpion Sentinel bereitet einen mächtigen Angriff vor.
+970000101100201	Der Scorpion Sentinel wird gleich einen mächtigen Angriff einsetzen.
+970000101100301	Du kannst jetzt die Kommandohaltung nutzen und\nzwischen zwei Arten von Befehlen wechseln.
+970000101100401	Nutze die Kommandohaltung, um dich gegen den Angriff zu wappnen.\nDie Verteidigungshaltung eignet sich für defensive Aktionen.
+970000101100501	Wechsle jetzt in die Angriffshaltung, um offensiv vorzugehen\nund Vorteile wie erhöhte Stärke zu erhalten.
+970000101100601	Der Gegner hat die Stream-Phase Schutzwall aktiviert.\nSolange sie anhält, sind Angriffe auf den Scorpion Sentinel weniger effektiv.
+970000101100701	Wenn diese Siegel erscheinen, zerstöre sie und bringe die Zahl\nlinks auf 0, um die Phase zu unterbrechen und den Gegner kampfunfähig zu machen.
+970000101100801	Siegel lassen sich mit Angriffs-Fähigkeiten zerstören.\nIn der Angriffshaltung kannst du mehr Siegel zerstören.
+970000101100901	Wechsle zur Angriffshaltung.
+970000101101001	Zerstöre Siegel mit Fähigkeiten.\nWenn du Siegel gleicher Form anvisierst, kannst du mehr davon zerstören.
+970000101101101	Der nächste Angriff zerstört die übrigen Siegel.\nVersuche es mit einer Fähigkeit.
+970000101101102	Du hast alle Siegel zerstört und den Gegner unterbrochen.\nEr ist jetzt kampfunfähig.
+970000101101103	In diesem Zustand füllt sich die ATB-Leiste schneller.\nNutze die Gelegenheit zum Angriff oder um deine Gruppe zu heilen.
+970000101101201	Wenn mehrere Charaktere gleichzeitig ihren Limit-Break einsetzen,\nsteigt zum Beispiel der verursachte Schaden.
+970000101101202	Löse den Limit-Break des ersten Charakters aus.
+970000101101301	Löse die Limit-Breaks der übrigen Charaktere aus.
+970000101400101	Story-Auswahl
+970000201000101	Gruppenzusammenstellung 1
+970000201000102	Gruppenzusammenstellung 2
+970000201000103	Kampfdetails und Gruppenoptimierung
+970000201100101	Die Ausrüstung eines Charakters beeinflusst seine Stärke und Werte.
+970000201100102	Wechsle die Anzeige, um die jeweiligen Fähigkeiten anzusehen.
+970000201100103	Befehlsfähigkeiten können im Kampf eingesetzt werden,\nwenn eine Hauptwaffe, eine Waffenfähigkeit oder Materia ausgerüstet ist.
+970000201100104	Verstärkungsfähigkeiten wirken passiv, solange passende Waffen\nund Ausrüstung angelegt sind.
+970000201100105	Support-Fähigkeiten wirken sich auf die zugeordnete Materia aus\nund werden von der Hauptwaffe des Charakters bestimmt.
+970000201100106	Weitere Ausrüstungsdetails findest du unter Hilfe.
+970000201100107	Limit-Fähigkeiten können im Kampf eingesetzt werden,\nwenn Limit-Breaks oder Beschwörungsfähigkeiten ausgerüstet sind.
+970000201100108	Du kannst das Aussehen deiner Ausrüstung und Waffen unabhängig\nvon der Einstellung deiner Hauptwaffe ändern.
+970000201300101	Mit angelegter Ausrüstung werden ihr Aussehen\nund ihre Verstärkungsfähigkeit übernommen.
+970000201300102	Wenn du Ausrüstung als Skin festlegst,\nwird nur ihr Aussehen übernommen.
+970000201400101	Beschwörungsfähigkeiten
+970000202000101	Waffen lassen sich mit Materialien verstärken.
+970000202000102	Doppelte Waffen aus Ziehungen findest du im Arsenal.
+970000202000103	Weitere Informationen zum Verstärken findest du unter Hilfe.
+970000202200101	Waffen im Arsenal lassen sich in Items umwandeln,\nmit denen du Waffen aufleveln oder ihre Seltenheit erhöhen kannst.
+970000202200102	Wenn die automatische Umwandlung aktiviert ist,\nwerden Waffen im Arsenal automatisch umgewandelt.
+970000202200103	Die automatische Umwandlung hat keine Nachteile.
+970000203000103	Materia verstärken/verkaufen
+970000203300102	Pro Syntheseplatz kann eine Materia synthetisiert werden.
+970000203300103	Wähle einen Platz.
+970000203300104	Die Materia, die synthetisiert wird, erscheint hier.
+970000203300105	Die Details der Materia werden angezeigt.\nSeltenheit und Unterwerte stehen erst nach Abschluss fest.
+970000203300106	Wähle ein Rezept.
+970000203300107	Versuche, eine Materia zu synthetisieren. (Dabei werden weder Materialien noch Gil verbraucht.)
+970000203300108	Nach einer bestimmten Zeit ist die Synthese abgeschlossen.\nDie Herstellungszeit unterscheidet sich je nach Materia.
+970000203300109	Verwende ein Item, um den Vorgang zu beschleunigen.
+970000203300110	Ein Synthese-Lesezeichen verkürzt die Herstellungszeit um eine Stunde.
+970000203300111	Versuche, ein Synthese-Lesezeichen zu verwenden.\n(Dabei wird kein Lesezeichen verbraucht.)
+970000203300112	Du kannst die Materia jetzt abholen.
+970000203300113	Die Synthese ist abgeschlossen. Seltenheit und Unterwerte\nder Materia stehen jetzt fest.
+970000203300114	Stelle mit Synthese deine Wunsch-Materia her.
+970000203400111	Zusätzliche Synthesematerialien
+970000203500101	Du kannst Materia mit maximalem Lv. verbessern.\n(Eine Materia wurde für dich vorbereitet.)
+970000203500102	Materia lassen sich über „Materia verstärken“ verbessern.
+970000203500103	Zum Verbessern von Materia werden bestimmte Materialien benötigt.
+970000203500104	Versuche, eine Materia zu verbessern. (Dabei werden weder Materialien noch Gil verbraucht.)
+970000203500105	Die Materia wurde zu Cura verbessert.\nBeim Verbessern kann auch ihre Seltenheit steigen.
+970000203600101	Materia verbessern
+970000204000101	Charakterströme
+970000204100101	Charakterentwicklung
+970000204110101	Über Charakterströme kannst du deine Charaktere stärken.\nWir sehen uns Clouds Entwicklung an.
+970000204110102	Zum Freischalten von Knoten brauchst du Charaktererinnerungen.\n(Diesmal werden keine Materialien verbraucht.)
+970000204110103	Charakterströme findest du unter Entwicklung.
+970000204120101	Durch das Freischalten eines Knotens sind die Werte des Charakters gestiegen.
+970000204200101	Limit-Breaks erhalten
+970000204210101	Du kannst jetzt Limit-Breaks erhalten.
+970000204220101	Die Informationen zum gewählten Limit-Break werden angezeigt.
+970000204220102	Limit-Breaks erhältst du, indem du die zugehörigen Limit-Break-Missionen abschließt.
+970000204220103	Schließe alle Freischaltmissionen der jeweiligen Limit-Break-Mission ab,\num den Limit-Break zu erhalten.
+970000205100101	Beschwörungen binden
+970000205100103	Abklingzeiten der Beschwörungsstrom-Missionen
+970000206000105	Ausrüstung erhalten
+970000206010101	Für ausgewählte Ziehungen gibt es Wunschlisten.
+970000206010102	Waffen auf der Wunschliste haben eine höhere Erhaltungswahrscheinlichkeit.\nFüge der Liste Waffen hinzu.
+970000206010103	Die Wunschliste enthält hervorgehobene und auswählbare Waffen der Ziehung.
+970000206010104	Hier kannst du die Belohnungen deiner Stempelkarte ansehen\nund die Belohnungen im Feld SELECT ändern.
+970000206100101	Doppelte Waffen 1
+970000206100102	Doppelte Waffen 2
+970000206200101	Auswahlfelder
+970000207100101	Koop-Kämpfe spielen 1
+970000207100102	Koop-Kämpfe spielen 2
+970000207100103	Koop-Kämpfe spielen 3
+970000207100104	Erhöhen
+970000231000202	Memoria 1
+970000231000203	Memoria 2
+970000231000204	M.-Fähigkeiten (Memoria-Fähigkeiten)
+970000231000301	Memoria verstärken
+970000232000101	Kämpfe überspringen 1
+970000232000102	Kämpfe überspringen 2
+970000232000103	Kämpfe überspringen 3
+970000232010101	Quests zum Überspringen auswählen
+970000233000201	Gegnerfähigkeiten freischalten
+970000233000301	Gegnerfähigkeitsströme
+970000234010101	Zusätzlicher Ausrüstungsplatz freigeschaltet
+970000235000101	Kampfeffekte der Schadensrangliste 1
+970000235000102	Kampfeffekte der Schadensrangliste 2
+970000236000101	Anpassungen 1
+970000236000102	Anpassungen 2
+970000236000201	Anpassungen wechseln
+970000330000101	Rollenstrom 1
+970000330000102	Rollenstrom 2
+970000330000103	Rollenstrom 3
+970000331000101	Überschall-Modus
+970003000000011	Konterangriffe
+970003000000031	Gangwechsel
+970003000000061	Wassermelone
+970003000000071	Groll der Wassermelone
+970003000000081	Siegelabwehr
+970003000000101	Froststarre
+970003000000121	Granitpanzer
+970003000000131	Schleier
+970003000000141	Statusveränderung: Schlaf
+970003000000151	Statusveränderung: Verwirrung
+970003000000161	Abschlussangriffe
+970003000000191	Auslöser-Markierungen
+970003000000211	Unbekannte Abstimmung 1
+970003000000212	Unbekannte Abstimmung 2
+970003000000213	Unbekannte Abstimmung 3
+970003100000011	Kraftleiste: Aufladen
+970003100000021	Kraftleiste: Zündung
+970003100000031	Kraftleiste: Eiszeit
+970003100000041	Kraftleiste: Blitz
+970003100000051	Kraftleiste: Konzentration
+970003100000061	Kraftleiste: Megaflare
+970003100000071	Kraftleiste: Flug
+970003100000081	Kraftleiste: Felsenrüstung
+970003100000091	Kraftleiste: Mako-Aufladung
+970003100000101	Kraftleiste: Mahlstrom
+970003100000111	Kraftleiste: Finsternis
+970003100000121	Kraftleiste: Geschenk
+970003100000131	Kraftleiste: Erdkraft
+970003100000151	Kraftleiste: Versengung
+970003100000161	Kraftleiste: Einfrieren
+970003100000171	Kraftleiste: Ägis
+970003100000181	Kraftleiste: Schokoriegel
+970003100000191	Kraftleiste: Todesruf
+970003100000201	Kraftleiste: Komet
+970003100000211	Kraftleiste: Magieaufladung
+970003100000221	Kraftleiste: Metallhaut
+970003100000231	Kraftleiste: Stabilität
+970003100000241	Kraftleiste: Sturmladung
+970003100000251	Kraftleiste: Moduswechsel
+970003100000261	Kraftleiste: Feuerwerk
+970003100000271	Kraftleiste: Raserei
+970003100000281	Kraftleiste: Megaflare-Aufladung
+970003100000291	Kraftleiste: Wachsende Furcht
+970003100000301	Kraftleiste: Blitzzone
+970003100000311	Kraftleiste: Magitek-Kraft
+970003100000321	Kraftleiste: Zorn
+970003100000331	Kraftleiste: Elektroenergie
+970003100000341	Kraftleiste: Masamune
+970003100000351	Kraftleiste: Laserenergie
+970003100000361	Kraftleiste: Drachenkraft
+970003100000371	Kraftleiste: Zantetsu
+970003100000381	Kraftleiste: D-Link
+970003100000391	Kraftleiste: Nachladen
+970003100000401	Kraftleiste: Zantetsu-Aufladung
+970003100000411	Kraftleiste: Schmiede
+970003100000421	Kraftleiste: Mentorenschaft
+970003100000431	Kraftleiste: Führung
+970003100000441	Kraftleiste: Fluchgesang
+970003100000451	Kraftleiste: Groll
+970003100000461	Kraftleiste: Jenova-Barriere
+970003100000471	Kraftleiste: Dämonische Wand
+970003100000481	Kraftleiste: Magiekraft
+970003100000491	Kraftleiste: Mutation
+970003100000511	Kraftleiste: Schwertbeherrschung
+970003100000521	Kraftleiste: Wächter
+970003100000531	Kraftleiste: Mütterliche Fürsorge
+970003100000541	Kraftleiste: Physischer Schild
+970003100000551	Kraftleiste: Magischer Schild
+970003100000561	Kraftleiste: Läuterung
+970003100000571	Kraftleiste: Göttliche Gabe
+970003100000581	Kraftleiste: Barbarei
+970003100000591	Kraftleiste: Rüstungsfestigkeit
+970003100000601	Kraftleiste: Waffe hält stand
+970003100000611	Kraftleiste: Waffe überdauert
+971000231000102	Um eine Memoria zu erhalten, musst du \u003ccommand_color=common_03\u003eMemoria-Kristalle sammeln\u003c/color\u003e. Du erhältst sie in Kämpfen, bei denen \u003ccommand_color=common_03\u003eMemoria-Kristalle erhältlich\u003c/color\u003e angezeigt wird.\n\u003ccommand_color=common_02\u003e*Zufälliger Beutefund nach einem abgeschlossenen Kampf.\u003c/color\u003e
+971000231000103	Unten links auf dem Eventbildschirm siehst du die \u003ccommand_color=common_03\u003ebenötigte Anzahl an Memoria-Kristallen\u003c/color\u003e sowie die \u003ccommand_color=common_03\u003eAnzahl deiner Kristalle\u003c/color\u003e. Sobald du genügend Kristalle hast, wird die Memoria \u003ccommand_color=common_03\u003eautomatisch erhalten\u003c/color\u003e.
+971000231000201	Der \u003ccommand_color=common_03\u003eMemoria-Platz\u003c/color\u003e wurde freigeschaltet. Erhaltene Memoria kannst du im Gruppenbildschirm ausrüsten.
+971000231000202	Rüste eine Memoria \u003ccommand_color=common_03\u003ein deiner Gruppe aus\u003c/color\u003e, um alle Gruppenmitglieder zu stärken. Memoria verleihen der gesamten Gruppe stärkende \u003ccommand_color=common_03\u003eWerte\u003c/color\u003e und \u003ccommand_color=common_03\u003eM.-Fähigkeiten\u003c/color\u003e.\n\u003ccommand_color=common_02\u003e*In Koop-Kämpfen wirkt Memoria nur auf deinen Charakter.\u003c/color\u003e
+971000231000203	Wenn du mit ausgerüsteter Memoria einen Kampf abschließt, erhält sie EP. Steigt ihr Level, werden ihre \u003ccommand_color=common_03\u003eWerte und M.-Fähigkeiten\u003c/color\u003e verstärkt.\n\u003ccommand_color=common_02\u003e*Manche Kämpfe gewähren keine Memoria-EP.\u003c/color\u003e
+971000231000204	\u003ccommand_color=common_03\u003eM.-Fähigkeiten\u003c/color\u003e stärken die \u003ccommand_color=common_03\u003egesamte Gruppe\u003c/color\u003e. Ihr Level richtet sich nach der Gesamtpunktzahl (Pkt.). Je höher das Level einer M.-Fähigkeit, desto stärker ihr Effekt.
+971000231000301	Beim Verstärken von Memoria nutzt du \u003ccommand_color=common_03\u003eMemoria-Verstärkungsmaterialien\u003c/color\u003e, um ihre Werte zu verbessern.\n\u003ccommand_color=common_02\u003e*Ausgerüstete Memoria kannst du auch durch Kämpfe und Memoria-EP verstärken.\u003c/color\u003e\n\u003ccommand_color=common_02\u003e*Duplikate beeinflussen Memoria nicht. Seltenheitserhöhungen und Overboosts gibt es nicht.\u003c/color\u003e
+971000232000101	Du kannst in bestimmten Quests jetzt \u003ccommand_color=common_03\u003eKämpfe überspringen\u003c/color\u003e. Auf diesem Bildschirm findest du eine \u003ccommand_color=common_03\u003eListe der Quests, in denen das möglich ist\u003c/color\u003e.
+971000232000102	Kämpfe lassen sich in Premium-, Tages- und Eventquests mit einem Kampf pro Tag überspringen. In Premium- und Tagesquests ist das \u003ccommand_color=common_03\u003emöglich, sobald du sie mit Rang S abgeschlossen hast\u003c/color\u003e.
+971000232000103	Ein übersprungener Kampf zählt als \u003ccommand_color=common_03\u003emit Rang S abgeschlossen\u003c/color\u003e. Außerdem werden \u003ccommand_color=common_03\u003eEP gleichmäßig auf alle Charaktere und Memoria verteilt\u003c/color\u003e. Der \u003ccommand_color=common_03\u003eEvent-Bonus-Effekt\u003c/color\u003e wird \u003ccommand_color=common_03\u003eautomatisch optimal ausgewählt\u003c/color\u003e.
+971000232010101	Du kannst bestimmte Premiumquests auf dem Bildschirm zum Überspringen registrieren. Aktiviere das \u003ccommand_color=common_03\u003eKästchen der jeweiligen Quest\u003c/color\u003e, damit sie dort erscheint. So erreichst du deine \u003ccommand_color=common_03\u003eLieblingsquests\u003c/color\u003e schnell über den \u003ccommand_color=common_03\u003eBildschirm zum Überspringen\u003c/color\u003e.
+971000233000101	\u003ccommand_color=common_03\u003eGegnerfähigkeiten\u003c/color\u003e sind neue Limit-Fähigkeiten, die du statt eines Limit-Breaks oder einer Beschwörungsfähigkeit ausrüsten kannst. Rüste sie im Gruppenbildschirm aus.\n\u003ccommand_color=common_02\u003e*Die abgebildete Gegnerfähigkeit kann von den im Spiel erhältlichen Fähigkeiten abweichen.\u003c/color\u003e
+971000233000201	\u003ccommand_color=common_03\u003eGegnerfähigkeiten\u003c/color\u003e wurden freigeschaltet. Du kannst sie über die \u003ccommand_color=common_03\u003eGegnerfähigkeitsströme\u003c/color\u003e verstärken.
+971000233000301	Wenn du eine Gegnerfähigkeit erhältst, wird ihr Gegnerfähigkeitsstrom freigeschaltet.\n\nDort kannst du \u003ccommand_color=common_03\u003eKnoten freischalten\u003c/color\u003e, um verschiedene Werte zu verbessern.\n\u003ccommand_color=common_02\u003e*Zum Freischalten der Knoten brauchst du Gegnerfähigkeitserinnerungen.\u003c/color\u003e\n\u003ccommand_color=common_02\u003e*Die abgebildete Gegnerfähigkeit kann von den im Spiel erhältlichen Fähigkeiten abweichen.\u003c/color\u003e
+971000234000101	Für Befehlsfähigkeiten gibt es jetzt die Schaltfläche „Effekt anwenden“.\nMit ihr kannst du \u003ccommand_color=common_03\u003edie Effekte von Befehlsfähigkeiten auf Ausrüstung ein- und ausschalten\u003c/color\u003e. So wechselst du zu den Befehlsfähigkeiten deiner Materia.
+971000234010101	Der \u003ccommand_color=common_03\u003ePlatz für Zusatzausrüstung\u003c/color\u003e wurde freigeschaltet.\nZusatzausrüstung übernimmt ihre Verstärkungsfähigkeiten. Welche Zusatzausrüstung angelegt werden kann, hängt vom Charakter ab.
+971000235000101	In der \u003ccommand_color=common_03\u003eSchadensrangliste\u003c/color\u003e kannst du vor einer Quest \u003ccommand_color=common_03\u003eKampfeffekte\u003c/color\u003e festlegen. Diese \u003ccommand_color=common_03\u003eKampfeffekte\u003c/color\u003e stärken deine Verbündeten zu Kampfbeginn.\n\u003ccommand_color=common_02\u003e*Anders als bei der Kampfrangliste gibt es keine Stufen oder Boni für Kampfeffekte.\u003c/color\u003e
+971000235000102	Jeder Kampfeffekt der Schadensrangliste hat \u003ccommand_color=common_03\u003eKosten\u003c/color\u003e. Die Summe darf das \u003ccommand_color=common_03\u003eKostenlimit\u003c/color\u003e nicht überschreiten. Das \u003ccommand_color=common_03\u003eKostenlimit\u003c/color\u003e steigt mit deinem Fortschritt im Event.
+971000235000103	In der \u003ccommand_color=common_03\u003eSchadensrangliste\u003c/color\u003e erhältst du anhand deines Kampfergebnisses \u003ccommand_color=common_03\u003eGesamtpunkte für das Event\u003c/color\u003e. Vor dem Kampf kannst du den \u003ccommand_color=common_03\u003ePunktebonus\u003c/color\u003e aktivieren, um \u003ccommand_color=common_03\u003emehr Gesamtpunkte zu erhalten\u003c/color\u003e.\n\u003ccommand_color=common_02\u003e*Der Punktebonus ist nur begrenzt oft verfügbar.\u003c/color\u003e
+971000236000101	\u003ccommand_color=common_03\u003eAnpassung\u003c/color\u003e ist eine besondere Verstärkung für bestimmte Waffen. Mit Items kannst du diese Waffen weiter verbessern.\n\nDie verfügbaren Anpassungen und Effekte unterscheiden sich je nach Waffe.
+971000236000102	Für angepasste Waffen kannst du durch den Einsatz von Items weitere Anpassungen freischalten und zwischen ihnen wechseln.\n\n\u003ccommand_color=common_02\u003e*Der Wechsel zwischen freigeschalteten Anpassungen kostet keine Items.\u003c/color\u003e
+971000236000201	Über „Anpassung wechseln“ kannst du die \u003ccommand_color=common_03\u003eAnpassungen\u003c/color\u003e deiner ausgerüsteten Waffen gesammelt ändern.\n\n\u003ccommand_color=common_02\u003e*Gesperrte Anpassungen können nicht ausgewählt werden.\u003c/color\u003e
+970000208200301	Dungeon-Sofortitems
+970000216000101	Der Kampfturm
+970000223000101	Zusätzliche Abschnitte
+970000216100203	Kämpfe dich im Versiegelten Turm der Cetra\\nmit gewonnenen Kämpfen bis nach unten.
+970000218100101	Beschwörungsquest-Belohnungen
+970000226000101	Ultimative Waffen 1
+970000231000102	Memoria erhalten 1
+970000226100101	Plätze für ultimative Waffen freigeschaltet
+970000231000101	Memoria
+970000209130104	Du kannst auswählen, welche Items du verwenden möchtest.
+970000229000102	Freie Herausforderung 2
+970000207100105	Belohnungen für die erste Spielersuche 1
+970000231000201	Memoria-Platz freigeschaltet
+970000230000102	Eskalationsherausforderung 2
+970000213200101	Chocobo-Expeditionen 1
+970000230000101	Eskalationsherausforderung 1
+970000213200102	Chocobo-Expeditionen 2
+970000212100101	Arten von Verstärkungsquests
+970000225300101	Luftschiffkämpfe
+970000210000101	Du kannst zwischen zwei Modi wechseln: \\nStory-Gruppe und freie Gruppe.
+970000226200101	Ultimative Waffen verstärken
+970000209140101	Beim Verstärken einer Waffe steigen ihre Werte;\\naußerdem werden Fähigkeiten freigeschaltet und verstärkt.
+970000209140102	Sieh dir jetzt den Missionsführer an.
+970000216100206	Probiere es aus.
+970000221000103	Wähle ein Hintergrundbild aus.
+970000227100101	Prägungen 1
+970000227100102	Prägungen 2
+970000214000101	Ausdauer-Boost
+970000215000101	Inventar-Items
+970000217400101	Mit steigendem Crisis-Level\\nwerden die Gegner stärker.
+970000209100101	Auf dem Startbildschirm findest du den Missionsführer.\\nEr zeigt dir deine nächste Aufgabe.
+970000224300104	Gildenkampf 4
+970000224300103	Gildenkampf 3
+970000224300101	Gildenkampf 1
+970000219200102	Wähle die Belohnungen aus, die du erhalten möchtest.
+970000210000103	Bonusbelohnungen erhältst du nur\\nim Story-Gruppenmodus.
+970000209110101	Sieh dir nach der Ziehung den Missionsführer an.
+970000207200101	Belohnungen für die erste Spielersuche 2
+970000227100103	Waffen neu prägen
+970000224100102	Nutze die Gildensuche, um eine Gilde zu finden, die zu deinem Spielstil passt.
+970000226000103	Ultimative Waffen 3
+970000224100101	Mit Kristallen kannst du eine eigene Gilde gründen.
+970000229000103	Freie Herausforderung 3
+970000222000102	Premium-Jagd-Belohnungen erhältst du,\\nindem du zusätzliche Routen kaufst.
+970000213000101	Mehr über die Chocobo-Farm
+970000208200101	Kämpfe in Criterion-Dungeons
+970000227000101	Prägungen freigeschaltet
+970000208100101	Dungeon-Erkundung
+970000224300106	Übungskämpfe
+970000209130103	Waffen lassen sich mit Materialien verstärken.
+970000209110102	Hole deine Belohnung für die erledigte Aufgabe ab.
+970000219200103	Eine Belohnung aus deiner Auswahl wird zufällig bestimmt.
+970000216100205	Im Kampfturm gibt es außerdem Kampfeffekte,\\ndie deine Gruppe im Kampf beeinflussen.
+970000224300102	Gildenkampf 2
+970000216100208	Versuche jetzt mit deiner Gruppe einen Kampf.
+970000216100201	Den Kampfturm findest du unter Einzelinhalte.
+970000217200101	In Crisis-Dungeons erhältst du\\nTrance-Fähigkeiten mit unterschiedlichen Effekten.
+970000217200102	Nutze diese Fähigkeiten, um die optimale Gruppe zusammenzustellen.
+970000226000102	Ultimative Waffen 2
+970000231000103	Memoria erhalten 2
+970000217100102	Materia-Rezepte
+970000229100101	Punkteangriff
+970000209150101	Der Missionsführer zeigt dir dein nächstes Ziel.\\nWenn du nicht weißt, was zu tun ist, wirf einen Blick hinein.
+970000222000101	Wenn du dein Erkundungslevel erhöhst, erhältst du Belohnungen.
+970000229000101	Freie Herausforderung 1
+970000209100103	Führe eine Ziehung durch.
+970000228000102	Maximalschadens-Herausforderung 2
+970000208000101	Mehr über Criterion-Dungeons
+970000228000101	Maximalschadens-Herausforderung 1
+970000210000102	Im Modus „Freie Gruppe“ kannst du \\nCharaktere deiner Wahl einsetzen.
+970000221000104	Du kannst dein Hintergrundbild ändern.
+970000209130101	Versuche jetzt, eine Waffe zu verstärken.
+970000216100204	Hier siehst du empfohlene Siegel,\\nElemente, Stärke und Belohnungen.
+970000219200101	Lege Belohnungen fest.
+970000216100207	Die Funktion „Empfohlene Gruppe“ stellt\nautomatisch die optimale Gruppe für die Stufe zusammen.
+970000212000101	Mehr über Verstärkungsquests
+970000213210102	Tippe auf Expedition, wähle dann ein Ziel und ein Team\nfür eine neue Expedition.
+970000224200101	Gildenmissionen bringen Gilden-EP und Bonuspunkte.
+970000224200102	Gildenmitglieder erhalten Gilden-EP und Bonuspunkte.
+970000224200103	Gildenmedaillen erhältst du durch Gildenaktivitäten.\nTausche Medaillen und Items im Austausch ein.
+970000224200104	Gildennachrichten erscheinen unter Ankündigungen und\nkönnen vom Gildenleiter oder den Stellvertretern bearbeitet werden.
+970000224200105	Im Gildenmenü findest du die Mitgliederliste und verschiedene Erfolge.
+970000224200106	Gildenleiter und Stellvertreter können Gildenname,\nEmblem, Hintergrundbild und Suchkriterien ändern.
+970000224200107	Gildenboni sind Effekte, die automatisch allen Gildenmitgliedern gewährt werden.
+970000224200108	Gildenleiter und Stellvertreter können mit Gildenbonuspunkten Boni freischalten und verstärken.
+970000224200109	Im Chat kannst du mit anderen Gildenmitgliedern kommunizieren\nund Koop-Kampfeinladungen erhalten.
+970000224200110	Im Chatfenster kannst du den Gildenchat ansehen,\naber keine Nachrichten senden oder Koop-Einladungen erhalten.
+970000225100201	Items können abgeholt werden. Hole sie ab und sieh dir deine Belohnungen an.
+970000301000101	Der Auto-Kampf ist jetzt verfügbar.\nDu kannst zwischen Auto- und manuellem Kampf wählen.
+970000301000102	SEMI: Setzt Befehlsfähigkeiten ein, wenn die ATB-Leiste voll ist.\nAUTO: Führt alle Aktionen aus. *Auto-Einstellungen für Limit-Fähigkeiten lassen sich ändern.
+970000301000103	Der Schnellmodus ist jetzt verfügbar.\nDamit kannst du die Kampfgeschwindigkeit ändern.
+970000301010101	Du kannst jetzt den gesteuerten Charakter wechseln,\nindem du die Anzeige eines anderen Charakters antippst.
+970003000000214	Sephiroth (Original)
+970003100000621	Kraftleiste: Unbeugsame Waffe
+970003100000631	Kraftleiste: Waffen-Wiederbelebung
+970003100000641	Kraftleiste: Waffenkette
+970003100000651	Kraftleiste: Dunkler Ansturm
+970000209120101	Deine nächste Aufgabe wird angezeigt. 
+970000221000105	Wähle \"Der Reihe nach\", um die gewählten Hintergründe nacheinander anzuzeigen.
+970000234000101	Schaltfläche \"Effekt anwenden\" für C-Fähigkeiten 
+970003100000661	Kraftleiste: Obsessive Explosion
+970003100000671	Kraftleiste: Makellos
+970003200000011	Statusveränderung: Furcht
+970003200000021	Statusveränderung: Schmerz, Qual
+971000101400101	In der Story-Auswahl kannst du aus verschiedenen Geschichten der FINAL FANTASY VII-Compilation wählen.
+971000201000101	Eine Gruppe besteht aus <command_color=common_03>bis zu 3 Charakteren.</color> Tippe, um Charaktere oder Ausrüstung zu wechseln.\n \n<command_color=common_02>*Der Gruppenanführer ist der Charakter, den du zu Kampfbeginn steuerst.</color>
+971000201000102	Du kannst <command_color=common_03>die Details eines Kampfes vorab prüfen</color>. Tippe auf <command_color=common_03>Empfohlene Aufstellung</color>, um automatisch eine optimale Gruppe für diesen Kampf zu erstellen.
+971000201000103	Die <command_color=common_03>Stärke</color> eines Charakters ergibt sich aus seinen Attributen und seiner Ausrüstung, die <command_color=common_03>Gesamtstärke</color> einer Gruppe aus der Summe der Stärke aller Charaktere. Jeder Kampf hat einen Wert für die <command_color=common_03>empfohlene Stärke</color>, der seinen Schwierigkeitsgrad angibt.\n<command_color=common_02>*Die empfohlene Stärke wird nur vor dem Kampf angezeigt.</color>
+971000201400101	Wenn du eine Beschwörung bindest, kannst du ihre Fähigkeit <command_color=common_03>anstelle eines Limit Breaks</color> ausrüsten.\n\n<command_color=common_02>*Jede Beschwörungsfähigkeit kann nur von einem Mitglied deiner Gruppe ausgerüstet werden.</color>
+971000202300101	In der Waffenmedaillen-Werkstatt können Waffenteile in <command_color=common_03>Waffenmedaillen</color> umgewandelt werden, die du dann beim Tausch einsetzen kannst.
+971000202300102	In der Werkstatt für seltene Waffenmedaillen kannst du Waffenteile von <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198>-Waffen in <command_color=common_03>seltene Waffenmedaillen</color> umwandeln. Diese Funktion ist nur für Waffen aus Ziehungen verfügbar. Seltene Waffenmedaillen können beim Tausch gegen verschiedene Gegenstände eingetauscht werden.
+971000202300103	Mit <command_color=common_03>Overboost+ entfernen</color> kannst du den \"+\"-Wert von Overboost+-Waffen entfernen und in eine entsprechende Menge Waffenteile umwandeln. Diese Funktion ist nur für Waffen aus Ziehungen verfügbar. Waffen, die mit <command_color=common_03>charakterspezifischen Waffenteilen</color> overboostet wurden, liefern weiterhin <command_color=common_03>Waffenteile für die entsprechende Waffe</color>.
+971000203000101	Materia kann mit <command_color=common_03>Materialien und anderer Materia</color> verstärkt werden. Du kannst auch Materia verkaufen, die du nicht mehr brauchst.
+971000203100101	Die <command_color=common_03>Synthese</color> wurde freigeschaltet. Du kannst jetzt über Verstärken <command_color=common_03>Materia synthetisieren</color>.
+971000203400111	<command_color=common_03>Zusätzliche Materialien</color> können jetzt bei der Synthese verwendet werden. Eine bestimmte Menge an Materialien beeinflusst das Ergebnis der Materia.\n \n<command_color=common_02>*Welche zusätzlichen Materialien verwendet werden können, hängt vom Materia-Typ ab.</color>
+971000203600101	<command_color=common_03>Materia aufwerten</color> wurde freigeschaltet. Über Materia verstärken kannst du <command_color=common_03>Materia weiter verstärken</color>.
+971000204000101	<command_color=common_03>Charakter-Streams</color> wurden freigeschaltet. Du kannst <command_color=common_03>die Werte der Charaktere steigern</color> sowie <command_color=common_03>ihre Limit Breaks erlernen und verstärken</color>.\n \nCharakter-Streams erreichst du über Entwicklung.
+971000204100101	<command_color=common_03>Das Freischalten von Knoten im Charakter-Stream erhöht den auf dem Knoten angezeigten Wert.</color>\n \n<command_color=common_02>*Zum Freischalten von Knoten werden charakterspezifische Erinnerungen oder allgemeine Teile benötigt.</color>
+971000204200101	Neue Limit Breaks können jetzt über <command_color=common_03>Charakter-Streams</color> erlernt werden.
+971000205000101	<command_color=common_03>Beschwörungs-Streams</color> wurden freigeschaltet. \nDu erreichst sie über das Entwicklungsmenü.\n\nDu kannst Beschwörungen binden, um ihre Fähigkeiten zu erlernen und zu verstärken.\nSieh dir die Beschwörungs-Streams an, um mehr zu erfahren.
+971000205100101	<command_color=common_03>Wenn du die Paktmissionen</color> einer Beschwörung abschließt, kannst du diese Beschwörung binden und eine ihrer Fähigkeiten als <command_color=common_03>L-Fähigkeit anstelle eines Limit Breaks</color> ausrüsten.\n  \n<command_color=common_02>*Details zu Paktmissionen findest du in der Liste der Stream-Missionen.</color>
+971000205100103	Beim Starten oder Wechseln von Missionen wird ein <command_color=common_03>Abklingtimer</color> ausgelöst. <command_color=common_03>Bis der Timer abgelaufen ist, musst du warten, bevor du Missionen beginnen oder wechseln kannst.</color>\n<command_color=common_02>*Der Abklingtimer gilt für alle Beschwörungen gemeinsam.\n*Beim ersten Wechsel einer Mission wird der Abklingtimer nicht ausgelöst.</color>
+971000206000101	Auf dem <command_color=common_03>Ziehungsbildschirm</color> kannst du verschiedene Ziehungen mit <command_color=common_03>blauen Kristallen</color>, <command_color=common_03>roten Kristallen</color> und <command_color=common_03>Tickets</color> durchführen. Manche Ziehungen sind <command_color=common_03>kostenlos</color>.
+971000206000102	Bei <command_color=common_03>einem Teil der Ziehungen</color> bringt eine <command_color=common_03>10er-Ziehung</color> einen oder mehrere Stempel für deine <command_color=common_03>Stempelkarte</color>.\nSobald ein Feld gestempelt ist, erhältst du die Belohnung dieses Feldes.\n<command_color=common_02>*Stempelkarten kannst du in den Stempelkarten-Details ansehen.</color>
+971000206000105	<command_color=common_03>Ausrüstung</color> gibt es über Stempelkarten. Ausrüstung ändert dein Aussehen und teilt die Effekte ihrer R-Fähigkeiten (Verstärkungsfähigkeiten).
+971000206100101	Wenn du <command_color=common_03>eine doppelte Waffe höherer Seltenheit</color> erhältst, <command_color=common_03>steigt die Seltenheit deiner aktuellen Waffe</color> auf die der neuen Waffe.
+971000206100102	<command_color=common_03>Die doppelte Waffe</color> wird dann ins <command_color=common_03>Arsenal</color> geschickt.\n  \nWar sie von <command_color=common_03>höherer Seltenheit</color> als die gehaltene, <command_color=common_03>sinkt ihre Seltenheit auf die der gehaltenen Waffe.</color>
+971000206200101	Stempelkarten haben <command_color=common_03>\"Auswahl\"-Felder</color>, auf denen du eine von mehreren Belohnungen wählen kannst.\n \n<command_color=common_02>*Wurde die Belohnung eines \"Auswahl\"-Feldes noch nicht erhalten, kannst du sie in den Stempelkarten-Details ändern.</color>
+971000207000101	<command_color=common_03>Koop-Kämpfe</color> wurden freigeschaltet. <command_color=common_03>Tu dich mit anderen Spielern zusammen</color>, um gegen Gegner zu kämpfen.\n \nKoop-Kämpfe erreichst du über Koop-Inhalte.
+971000207100101	Um an einem Koop-Kampf teilzunehmen, kannst du <command_color=common_03>über Koop beitreten nach anderen Spielern suchen</color> oder <command_color=common_03>per Einladung oder Raum-ID-Suche der Lobby eines anderen Spielers beitreten.</color>
+971000207100102	Es gibt zwei Wege, Gruppenmitglieder zu finden.\n \n<command_color=common_03>In privaten Matches kannst du Freunde einladen,</color> während <command_color=common_03>zufällige Matches dich automatisch mit anderen Spielern zusammenbringen</color>, die am selben Kampf teilnehmen möchten.
+971000207100103	Um an <command_color=common_03>zufälligen Matches</color> teilzunehmen, muss deine Stärke die in den Stage-Infos angezeigte <command_color=common_03>erforderliche Stärke</color> erreichen.\n \n<command_color=common_02>*Ausdauer wird erst nach deinem ersten Sieg verbraucht.</color>
+971000207100104	In Koop-Kämpfen kannst du Verbündete mit der Spezialfähigkeit <command_color=common_03>Leben</color> <command_color=common_03>wiederbeleben.</color>\n \n<command_color=common_02>*Jeder Verbündete kann nur einmal wiederbelebt werden.</color>
+971000207100105	Wenn du dich zum ersten Mal mit einem Spieler zusammentust, erhältst du nach dem Kampf eine <command_color=common_03>Belohnung für das erste Match</color>.
+971000207200101	Die Belohnung hängt von der Anzahl der zusammengebrachten Spieler ab.\n<command_color=common_03> 1-30 Spieler: Blauer Kristall x100\n31-50 Spieler: Blauer Kristall x50\n51-200 Spieler: Blauer Kristall x10\nAb 201 Spieler: Koop-Medaillen</color>
+971000208000101	<command_color=common_03>Criterion-Dungeons</color> wurden freigeschaltet.\nDu erreichst sie über Solo-Inhalte.\nMit dieser Funktion kannst du <command_color=common_03>Dungeons aus der Story</color> erneut erkunden.\nSchließe den Dungeon für Belohnungen ab und erfülle dungeonspezifische Missionen für zusätzliche Belohnungen.\n
+971000208100101	In <command_color=common_03>Criterion-Dungeons</color> kannst du Dungeons aus der Story erneut besuchen, um sie weiter zu erkunden oder Kämpfe zu bestreiten.\n \n<command_color=common_02>*Abgeschlossene Missionen bringen zusätzliche Belohnungen.</color>
+971000208200101	Das Berühren eines Symbols löst einen Bosskampf aus. \nNicht nur <command_color=common_03>werden KP nach den Kämpfen nicht wiederhergestellt, erlittener Schaden senkt auch deine max. KP.</color>\nEingesetzte U-C-Fähigkeiten werden nicht zurückgesetzt.
+971000208200301	Dungeon-Sofortgegenstände können <command_color=common_03>nur im jeweiligen Dungeon verwendet werden.</color>\nDu erreichst sie <command_color=common_03>über das Taschensymbol</color> oben rechts.
+971000212000101	<command_color=common_03>Verstärkungsquests</color> wurden freigeschaltet. Diese Quests bringen viele EP und die Materialien, die du zum <command_color=common_03>Verstärken von Charakteren und Ausrüstung</color> brauchst. \n \nVerstärkungsquests erreichst du über Solo-Inhalte.
+971000212100101	In jeder Quest erhältst du <command_color=common_03>EP, Verstärkungsmaterialien und Synthesematerialien</color>.\n \n<command_color=common_02>*Für diese Quests wird <sprite=\"tmp_icon\" index=782>(Ausdauer) benötigt.</color>
+971000213000101	Die <command_color=common_03>Chocobo-Farm</color> wurde freigeschaltet. Hier kannst du <command_color=common_03>Chocobos kaufen</color> oder auf <command_color=common_03>Expeditionen</color> gehen.\n \nDie Chocobo-Farm erreichst du über Chocobos.
+971000213200101	Bei <command_color=common_03>Chocobo-Expeditionen</color> <command_color=common_03>entdeckst du nach einer bestimmten Zeit Gegenstände</color>. Zeit und Gegenstände hängen von den Fähigkeiten des Chocobos ab. Charaktere auf Expedition <command_color=common_03>erhalten EP</color>.
+971000213200102	Jedes Expeditionsgebiet hat eine <command_color=common_03>Geländeeignung</color>, und <command_color=common_03>nur Chocobos mit passender Geländeeignung</color> können entsandt werden. \nTippe auf einen Chocobo und halte gedrückt, um seine Geländeeignung zu sehen.
+971000214000101	Abgeschlossene Kämpfe können mit <sprite=\"tmp_icon\" index=781>(<command_color=common_03>Ausdauer-Boost</color>) erneut bestritten werden. Das bringt <command_color=common_03>anteilige EP und Belohnungen</color> für die in einem einzigen Versuch verbrauchte <sprite=\"tmp_icon\" index=782>(Ausdauer).\n \n<command_color=common_02>*Ausdauer-Boost kann nicht in allen Kämpfen genutzt werden.</color>
+971000215000101	Unter <command_color=common_03>Gegenstände</color> kannst du die Gegenstände in deinem Inventar ansehen.\n  \nÜber \"Erhältlich durch\" kannst du auch <command_color=common_03>direkt zu den Orten springen, an denen es Gegenstände gibt</color>.
+971000216000101	Der <command_color=common_03>Kampfturm</color> wurde freigeschaltet. Wenn du in dieser Funktion vorankommst, erhältst du verschiedene Belohnungen.\n \nDen Turm erreichst du über Solo-Inhalte.
+971000217000101	<command_color=common_03>Krisen-Dungeons</color> wurden freigeschaltet. Diese Dungeons sind schwieriger als Criterion-Dungeons.\n \nKrisen-Dungeons erreichst du über Solo-Inhalte.
+971000217100101	Ziel der <command_color=common_03>Krisen-Dungeons</color> ist es, den Dungeon zu erkunden und <command_color=common_03>eine hohe Punktzahl zu erreichen.</color> Je höher Schwierigkeit und Rang, desto besser die Belohnungen.
+971000217100102	Zu den Belohnungen gehören <command_color=common_03>Rezepte für die Materia-Synthese und <sprite=\"tmp_icon\" index=772>(Krisenmedaillen)</color>. Erschaffe neue Materia, um deine Gruppe zu stärken und noch höhere Punktzahlen zu erreichen.
+971000217100103	Für Krisen-Dungeons werden <sprite=\"tmp_icon\" index=775><command_color=common_03>(Dungeon-Schlüssel)</color> benötigt. Einer wird <command_color=common_03>täglich</color> aufgefüllt, du kannst sie aber auch mit <command_color=common_03>Kristallen</color> erhalten.
+971000217300101	Nach dem Besiegen eines Symbolgegners erhältst du eine <command_color=common_03>Trance-Fähigkeit.</color>\n<command_color=common_02>*Nach dem Besiegen eines Symbolgegners kannst du 1 Trance-Fähigkeit wählen.</color>
+971000218000101	Das Abschließen von <command_color=common_03>Beschwörungsquests</color> schaltet <command_color=common_03>Paktmissionen</color> in den Beschwörungs-Streams frei. Außerdem erhältst du <command_color=common_03>questexklusive Waffen</color> und <command_color=common_03>Erinnerungen</color>, mit denen du Knoten im Beschwörungs-Stream freischaltest.
+971000218100101	In <command_color=common_03>Beschwörungsquests</color> kämpfst du gegen Beschwörungen und erhältst <command_color=common_03>Beschwörungswaffen und Verstärkungsmaterialien für Beschwörungen</color>. Abgeschlossene Beschwörungskämpfe schalten die <command_color=common_03>jeweiligen Beschwörungs-Streams</color> frei.
+971000219000101	<command_color=common_03>Tägliche Quests</color> wurden freigeschaltet. Die Quests bestehen aus <command_color=common_03>Aufträgen</color>, die <command_color=common_03>jeden Tag</color> erneuert werden.\n \nTägliche Quests erreichst du über Solo-Inhalte.
+971000219100101	<command_color=common_03>Tägliche Quests</color> bestehen aus <command_color=common_03>verschiedenen Auftragsarten</color> mit jeweils eigenen Belohnungen. Bei manchen Aufträgen kannst du <command_color=common_03>die Belohnung frei wählen.</color>
+971000220000101	<command_color=common_03>Story-Quests</color> wurden freigeschaltet. Du erreichst sie über Solo-Inhalte.\n \nIn diesen Geschichten <command_color=common_03>erfährst du mehr über die einzelnen Charaktere.</color>
+971000220100101	In <command_color=common_03>Charakterquests</color> erfährst du mehr über die einzelnen Charaktere und <command_color=common_03>erhältst Profilteile</color>.
+971000223000101	In Extra-Abschnitten kannst du gegen <command_color=common_03>eine stärkere Version des Bosses</color> aus diesem Kapitel antreten. Bereite dich gut vor, bevor du diese schweren Kämpfe angehst.\n \n<command_color=common_02>*Extra-Abschnitte haben keinen Einfluss auf den Story-Fortschritt.</color>
+971000223100101	In \"Die Geschichte danach\" kannst du Episoden ansehen, die mit der Story eines beliebigen Kapitels zusammenhängen.\n\n<command_color=common_02>*\"Die Geschichte danach\" hat keinen Einfluss auf den Story-Fortschritt.</color>
+971000224000101	Die <command_color=common_03>Gilden</color>-Funktion wurde freigeschaltet. Als Mitglied einer Gilde kannst du <command_color=common_03>mit anderen Gildenmitgliedern chatten</color> und <command_color=common_03>bestimmte Vorteile erhalten</color>.
+971000224300101	In <command_color=common_03>Gildenkämpfen</color> wird die Gildenrangliste durch <command_color=common_03>die Gesamtpunktzahl jeder Gilde</color> während des Events bestimmt.\n<command_color=common_02>*Die Anzahl der Gildenkämpfe pro Spieler und Tag ist begrenzt.</color>
+971000224300102	Gildenkampf-Bosse haben enorm viele KP, und jeder verursachte Schaden <command_color=common_03>wird in den nächsten Kampf übernommen</color>. \n<command_color=common_03>Schaden anderer Gildenmitglieder</color> wirkt sich ebenfalls auf die KP der Bosse aus.
+971000224300103	Wenn du die KP des Bosses um einen bestimmten Wert senkst, <command_color=common_03>erhältst du einen zusätzlichen Punktebonus</color>. \nBei Kämpfen mit mehreren Bossen bringt es einen Punktebonus, die <command_color=common_03>Gesamt-KP der Bosse um einen bestimmten Wert</color> zu senken. \nDas Besiegen der Bosse in jedem Kampf <command_color=common_03>bringt allen Gildenmitgliedern Belohnungen.</color>\n<command_color=common_02>*Hat ein Kampf mehrere Bosse, müssen alle besiegt werden, um die Belohnung zu erhalten.</color>
+971000224300104	Besiegte Bosse werden <command_color=common_03>zu einer bestimmten Zeit wiederbelebt.</color> Das Besiegen aller Bosse <command_color=common_03>belebt alle Bosse sofort wieder</color>.\n<command_color=common_02>*Die KP unbesiegter Bosse werden bei der Wiederbelebung nicht wiederhergestellt.</color>
+971000224300105	In Gildenkämpfen kann <command_color=common_03>Zusatzausrüstung</color> verwendet werden: Dort kannst du übrige Waffen und Ausrüstung einsetzen, um <command_color=common_03>die Stärke von Fähigkeiten zu erhöhen</color>.\n Diese Waffen und Ausrüstungsteile haben Punkte, und <command_color=common_03>der Effekt steigt mit der Punktesumme</color>.\n(Gilt nicht für ultimative Waffen.)\n<command_color=common_02>*Waffenpunkte hängen von der Waffenverstärkung ab.\n*Die aktuelle Ausrüstung der Charaktere kann nicht als Zusatzausrüstung eingesetzt werden.</color>
+971000224300106	<command_color=common_03>Übungskämpfe</color> bringen weder Punkte noch Belohnungen, ermöglichen es aber, <command_color=common_03>Gildenkämpfe ohne Verbrauch von Versuchen anzugehen</color>.\n<command_color=common_02>*Während der Strategiephase sind nur Übungskämpfe verfügbar.\n*Die KP der Bosse in Übungskämpfen werden nicht unter den Gildenmitgliedern geteilt.</color>
+971000225000101	Die <command_color=common_03>Highwind</color> wurde freigeschaltet und ist über Expeditionen erreichbar. An Bord des Schiffes kannst du <command_color=common_03>Sammelobjekte sammeln</color>, um <command_color=common_03>deine Stärke zu erhöhen</color>.
+971000225100101	Die Highwind bricht zu automatischen Expeditionen auf und <command_color=common_03>ermöglicht es dir, nach einer bestimmten Zeit Gegenstände einzusammeln</color>. Diese Gegenstände können für <command_color=common_03>Luftschiff verstärken</color> verwendet werden, und beim Sammeln entdeckst du vielleicht Gegner, was <command_color=common_03>Luftschiffkämpfe</color> auslöst. Mit <command_color=common_03>Highwind-Boostern</color> kannst du Gegenstände sofort einsammeln.
+971000225200101	Mit Luftschiff verstärken kannst du <command_color=common_03>die Highwind und ihre Teile mit gesammelten Gegenständen verstärken</color>. Dadurch <command_color=common_03>steigen die Sammeleffizienz und die Entdeckungsrate seltener Gegenstände</color>.
+971000225300101	Das Verstärken des Luftschiffs schaltet Luftschiffkämpfe frei, und Siege in diesen Kämpfen bringen <command_color=common_03>Sammelobjekte und seltene Gegenstände</color>.\n<command_color=common_02>*Manche Luftschiffkämpfe sind nur für begrenzte Zeit verfügbar.</color>
+971000225400101	Sammelobjekte haben Effekte, die <command_color=common_03>deine Charaktere stärken</color>, allein dadurch, dass du sie besitzt. <command_color=common_03>Wenn du bestimmte Bedingungen erfüllst, kannst du diese Gegenstände verstärken</color> und ihre Effekte steigern.
+971000226000101	<command_color=common_03>Ultimative Waffen</color> können in eigenen Waffenplätzen ausgerüstet werden.\n<command_color=common_02>*Doppelte ultimative Waffen bringen keine zusätzlichen Verstärkungen.</color>
+971000226000102	Mit ausgerüsteten <command_color=common_03>ultimativen Waffen</color> kannst du im Kampf <command_color=common_03>U-C-Fähigkeiten</color> einsetzen. Diese mächtigen Fähigkeiten <command_color=common_03>verbrauchen keine ATB</color>. U-C-Fähigkeiten werden durch Tippen auf die entsprechenden Symbole entfesselt.
+971000226000103	<command_color=common_03>U-C-Fähigkeiten</color> können nur <command_color=common_03>begrenzt oft</color> eingesetzt werden und müssen sich vor dem Einsatz <command_color=common_03>aufladen</color>.
+971000226100101	<command_color=common_03>Plätze für ultimative Waffen</color> wurden freigeschaltet. Ultimative Waffen kannst du im <command_color=common_03>Charakter</color>-Bildschirm ausrüsten. \nWelche Art ultimativer Waffe ausgerüstet werden kann, hängt vom Charakter ab.
+971000226200101	Ultimative Waffen <command_color=common_03>können weder overboostet noch in ihrer Seltenheit aufgewertet werden</color>, lassen sich aber über die Waffenverstärkung stärken.
+971000227000101	Mit <command_color=common_03>Prägesteinen</color> kannst du normale und ultimative Waffen prägen und ihnen zusätzliche Effekte verleihen. Waffen werden über die <command_color=common_03>Waffenverstärkung</color> geprägt.
+971000227100101	Im Bildschirm der Waffenverstärkung kannst du mit <command_color=common_03>Prägesteinen</color> Waffen <command_color=common_03>prägen</color> und <command_color=common_03>zufällige Effekte verleihen</color>. Chancen und Effektarten hängen von der Art des Prägesteins ab.
+971000227100102	Es können <command_color=common_03>bis zu drei zufällige Effekte</color> gleichzeitig verliehen werden. Waffen können auch <command_color=common_03>neu geprägt</color> werden, um aktuelle Effekte zu überschreiben.
+971000227100103	Beim Neuprägen einer Waffe kannst du über Behalten oder Neu prägen wählen, ob du <command_color=common_03>die aktuellen Effekte behalten oder neue verleihen</color> willst. Wählst du <command_color=common_03>Neu prägen</color>, werden alle aktuellen Effekte <command_color=common_03>überschrieben</color>.
+971000228000101	Ziel dieser Herausforderung ist es, in der vorgegebenen Zeit so viel Schaden wie möglich zu verursachen. Manche Leisten sind zu Kampfbeginn teilweise gefüllt, und für jede Stage werden Höchstpunktzahlen gespeichert.
+971000228000102	Jede Stage hat ihre eigene Rangliste. Die Ranglisten werden nicht zurückgesetzt und spiegeln die Ergebnisse über den gesamten Zeitraum wider.
+971000229000101	In der <command_color=common_03>freien Herausforderung</color> kannst du <command_color=common_03>Kampfeffekte</color> nach Wahl festlegen. Diese Effekte erhöhen das <command_color=common_03>Stage-Level</color>, was <command_color=common_03>Boni auf Kampfpunktzahl und Punkte</color> bringt.
+971000229000102	<command_color=common_03>Kampfeffekte</color> können vor dem Start einer Quest festgelegt werden.
+971000229000103	Art und Stärke der Effekte unterscheiden sich je nach Kampf, also <command_color=common_03>finde die beste Kombination</color> für jede Situation.
+971000229100101	Im <command_color=common_03>Punkteangriff</color> kannst du <command_color=common_03>ohne Rücksicht auf Ausdauer</color> eine hohe Punktzahl anstreben. Wie in der freien Herausforderung kannst du auch Kampfeffekte festlegen.
+971000230000101	Die <command_color=common_03>Eskalations-Herausforderung</color> ist eine Reihe von Quests, die <command_color=common_03>deine Grenzen testet</color>. Je höher die <command_color=common_03>Eskalationsstufe</color>, desto höher die <command_color=common_03>Werte der Gegner</color>. Stell dich der Herausforderung und sieh, wie weit du kommst.
+971000230000102	Wähle eine der <command_color=common_03>freigeschalteten Eskalationsstufen</color>, um deine Herausforderung zu beginnen. Das Abschließen einer Stufe schaltet alle vorherigen Stufen frei. <command_color=common_03>Das Abschließen bestimmter Stufen</color> schaltet <command_color=common_03>noch höhere Stufen</color> frei.
+971000231000101	Während dieses Events kannst du <command_color=common_03>Memoria</color> erhalten. Memoria können einer Gruppe zugewiesen werden, um <command_color=common_03>alle Gruppenmitglieder zu stärken</color>. Sammle und rüste Memoria aus, um dir im Kampf einen Vorteil zu verschaffen.
+971000330000101	Ein neuer Rollen-Stream wurde hinzugefügt.\n\nTippe auf die Schaltfläche unten links im Charakter-Stream, um den Stream zu wechseln.
+971000330000102	In Rollen-Streams kannst du neue <command_color=common_03>Überschall-Fähigkeiten</color> erlernen. Außerdem kannst du <command_color=common_03>Knoten freischalten</color>, um verschiedene Werte zu verbessern.\n <command_color=common_02>*Zum Freischalten von Knoten werden bestimmte Gegenstände benötigt.</color>
+971000330000103	Neue Überschall-Fähigkeiten erhältst du, indem du alle <command_color=common_03>Freischaltmissionen</color> abschließt. Pro Charakter kann <command_color=common_03>jeweils nur eine Mission</color> <command_color=common_03>gleichzeitig</color> angegangen werden.
+971000331000101	Überschall-Fähigkeiten verleihen Charakteren im Kampf vorübergehende Verstärkungen. Die Verstärkungen unterscheiden sich je nach Rolle. Diese Fähigkeiten laden sich mit der Zeit auf und müssen für den Einsatz nicht voll aufgeladen sein.
+971003000000011	Treffer durch Fähigkeiten füllen die <command_color=common_03>Konterleiste</color> eines Gegners, und <command_color=common_03>ist die Leiste voll, kann er einen Gegenangriff entfesseln.</color> Je nach Gegner füllt sich die Konterleiste durch physische oder magische Angriffe.\n<command_color=common_03>Achte auf die angezeigten Symbole, um das zu erkennen.</color>
+971003000000021	Diese Fähigkeit sperrt einen Charakter ein und <command_color=common_03>macht ihn kampfunfähig</color>, <command_color=common_03>sodass er keine Fähigkeiten einsetzen und seine ATB-Leiste nicht füllen kann.</color> Der kampfunfähige Charakter kann nicht durch Fähigkeiten befreit werden und <command_color=common_03>muss warten, bis die Stream-Phase vorbei ist.</color>
+971003000000031	Je mehr Zeit vergeht, <command_color=common_03>desto stärker werden die Angriffe des Gegners</color>.\nWährend der Stream-Phase schaltet er regelmäßig in einen höheren <command_color=common_03>Gang</color> und <command_color=common_03>setzt je nach Gang mächtige Fähigkeiten ein</color>.
+971003000000041	Die <command_color=common_03>Höllenfeuer-Leiste</color> füllt sich mit der Zeit, und ist sie voll, kann der Gegner eine mächtige Fähigkeit entfesseln.\n \nDie <command_color=common_03>Anzahl der verbleibenden Siegel</color> beim Füllen der Leiste bestimmt die Stärke der Fähigkeit. Je <command_color=common_03>weniger</color> Siegel übrig sind, desto <command_color=common_03>schwächer</color> die Fähigkeit.
+971003000000061	Dieser Angriff sperrt einen Charakter ein und <command_color=common_03>macht ihn kampfunfähig</color>, sodass er <command_color=common_03>keine Fähigkeiten einsetzen und seine ATB-Leiste nicht füllen kann</color>. Der kampfunfähige Charakter kann nicht durch Fähigkeiten befreit werden und muss warten, <command_color=common_03>bis die Stream-Phase endet oder er von bestimmten Angriffen getroffen wird</color>.
+971003000000071	Die <command_color=common_03>Wassermelonen-Groll-Leiste</color> füllt sich mit der Zeit, und ist sie voll, kann der Gegner eine mächtige Fähigkeit entfesseln.\n  \nDie <command_color=common_03>Anzahl der verbleibenden Siegel</color> beim Füllen der Leiste bestimmt, welche Fähigkeit er entfesselt. Je <command_color=common_03>weniger</color> Siegel übrig sind, desto <command_color=common_03>stärker</color> die Fähigkeit.
+971003000000081	Siegel von Gegnern in diesem Zustand <command_color=common_03>können nicht zerstört werden</color>. <command_color=common_03>Siegelschutz</color> lässt sich aufheben, indem man <command_color=common_03>alle Siegel der anderen Gegner zerstört</color>.
+971003000000091	Mit dieser Fähigkeit <command_color=common_03>kann man ein bestimmtes Ziel anvisieren</color>. Der Effekt endet, wenn <command_color=common_03>der Ausführende bestimmte Fähigkeiten entfesselt oder besiegt wird</color> oder <command_color=common_03>alle Siegel zerstört sind</color>.
+971003000000101	Dieser Angriff sperrt einen Charakter ein und <command_color=common_03>macht ihn kampfunfähig</color>, sodass er <command_color=common_03>keine Fähigkeiten einsetzen und seine ATB-Leiste nicht füllen kann</color>. Der kampfunfähige Charakter kann nicht durch Fähigkeiten befreit werden und muss warten, <command_color=common_03>bis die Stream-Phase endet oder er von bestimmten Angriffen getroffen wird</color>.
+971003000000111	<command_color=common_03>Schaden durch physische oder magische Fähigkeiten</color> (außer Angriff) am Gegner in diesem Zustand lässt ihn <command_color=common_03>mit Blitz-Angriffen kontern</color>. Das hält an, <command_color=common_03>bis die Stream-Phase vorbei ist</color>.
+971003000000121	Dieser Angriff sperrt einen Charakter ein und <command_color=common_03>macht ihn kampfunfähig</color>, sodass er <command_color=common_03>keine Fähigkeiten einsetzen und seine ATB-Leiste nicht füllen kann</color>. Der kampfunfähige Charakter kann nicht durch Fähigkeiten befreit werden und muss warten, <command_color=common_03>bis die Stream-Phase endet oder er von bestimmten Angriffen getroffen wird</color>.
+971003000000131	Diese Fähigkeit <command_color=common_03>verbirgt die Siegel</color>, die in der Stream-Phase erscheinen. Hülle lässt sich aufheben, indem man <command_color=common_03>ein verborgenes Siegel zerstört</color>.
+971003000000141	Schlaf <command_color=common_03>macht einen Charakter kampfunfähig</color>. Die Statusveränderung endet <command_color=common_03>nach einer bestimmten Zeit oder bei erlittenem Schaden</color>. Unter Schlaf wird erlittener Schaden <command_color=common_03>verdoppelt</color>.
+971003000000151	Setzt ein verwirrter Charakter eine <command_color=common_03>C-Fähigkeit</color> ein, <command_color=common_03>greift er sich möglicherweise selbst an</color>, die ATB-Leiste wird aber trotzdem verbraucht. Die Statusveränderung endet <command_color=common_03>nach einer bestimmten Zeit oder eventuell beim Selbstangriff</color>.
+971003000000161	Manche Gegner entfesseln eine Fähigkeit, <command_color=common_03>wenn ihre KP auf 0 fallen, aber bevor sie besiegt sind</color>.\nErledigt der letzte Angriff eines Gegners deine gesamte Gruppe, <command_color=common_03>verlierst du den Kampf</color>.\n<command_color=common_03>Mit L-Fähigkeiten besiegte Gegner</color> und <command_color=common_03>Gegner, die keine Fähigkeiten einsetzen können</color> (z. B. wenn sie unterbrochen sind oder unter Dunkelheit oder Schweigen leiden), entfesseln keine letzten Angriffe.
+971003000000171	Leidet ein Charakter unter Verhängnis, erscheint ein Zähler über seinem Kopf. Läuft er ab, <command_color=common_03>werden seine KP zwangsweise auf 0 gesenkt</color>. <command_color=common_03>Verhängnis endet</color> beim Übergang zur nächsten Welle oder wenn der Kampf endet.
+971003000000181	Während der Stream-Phase gilt: <command_color=common_03>Setzt du eine Fähigkeit mit einem Siegel ein, das einem Schadenssiegel entspricht, steigt dein Schadensbonus je nach Anzahl der durch diese Fähigkeit zerstörten Siegel</color>. Unterbrichst du einen Gegner, während die Schadensbonus-Erhöhung aktiv ist, <command_color=common_03>verursachst du mehr Schaden, solange der Gegner unterbrochen ist</color>. Die Schadensbonus-Erhöhung und ihre Grenze hängen vom Gegner ab.
+971003000000191	Erreicht die Zeitleiste während der Stream-Phase eine <command_color=common_03>\"Auslöser\"-Markierung</color>, <command_color=common_03>entfesselt der Gegner eine mächtige Fähigkeit</color>. Du kannst diese Fähigkeiten verhindern, indem du die Stream-Phase <command_color=common_03>unterbrichst</color>, bevor sie die Markierung erreicht.
+971003000000211	Der Charakter Sephiroth (Original) besitzt die einzigartige Rolle \"Unbekannt\". Während Überschall aktiv ist, erhält er den Status <command_color=common_03>Schadensimmunität</color>, und <command_color=common_03>alle C-Fähigkeiten können mit ATB 1 eingesetzt werden</color>.\n*Die ATB-Ladezeit ist in der aktuellen Stage verkürzt.\n*Unbekannt-Abstimmung ist verfügbar, sobald sie über den Rollen-Stream freigeschaltet wurde.
+971003000000212	Während die Überschall-Fähigkeit <command_color=common_03>Unbekannt-Abstimmung</color> aktiv ist, <command_color=common_03>leert sich die Überschall-Leiste, wenn eine bestimmte Menge Schaden erlitten wird</color>.\n*Die Leiste leert sich auch mit der Zeit. 
+971003000000213	Erleidet er außerdem durch einen einzigen Angriff enormen Schaden, <command_color=common_03>leert sich die Überschall-Leiste ebenfalls stark</color>.
+971003000000214	Sephiroth (Original) besitzt die einzigartige R-Fähigkeit <command_color=common_03>Aufschub (15 P.) </color>, mit der er nach tödlichem Schaden einmal wiederbelebt werden kann.\n*Diese Fähigkeit wird in der aktuellen Stage nicht ausgelöst.
+971003000000221	<command_color=common_03>Die Kettenleiste füllt sich bei erlittenem Schaden</color>, und das getroffene Ziel gerät in den Status <command_color=common_03>Taumeln</color>, wenn seine Leiste voll ist. Taumelnde Ziele sind <command_color=common_03>vorübergehend kampfunfähig</color> und <command_color=common_03>erleiden in dieser Zeit mehr Schaden</color>.
+971003100000011	Je voller die Kraftleiste des Gegners ist, desto stärker sein <command_color=common_03>ANG</color>.\n \n<command_color=common_03>Schaden</color> am Gegner leert die Leiste. Ist sie völlig geleert, <command_color=common_03>wird der Gegner</color> für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>.
+971003100000021	Die Kraftleiste des Gegners füllt sich, <command_color=common_03>wenn er seine Fähigkeiten einsetzt</color>. Je voller die Leiste ist, desto stärker seine <command_color=common_03>Feuerkraft</color>.\n \nSchaden durch <command_color=common_03>Eis-Fähigkeiten</color> leert die Leiste.
+971003100000031	Die Kraftleiste des Gegners füllt sich, <command_color=common_03>wenn er seine Fähigkeiten einsetzt</color>. Je voller die Leiste ist, desto stärker seine <command_color=common_03>Feuer-Resistenz</color>.\n \nSchaden durch <command_color=common_03>Feuer-Fähigkeiten</color> leert die Leiste. Ist sie völlig geleert, <command_color=common_03>wird der Gegner</color> für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>.
+971003100000041	Je voller die Kraftleiste ist, desto höher wird die <command_color=common_03>Blitz-Stärke</color> des Gegners.\n<command_color=common_03>Schaden am Gegner</color> verringert die Kraftleiste.\nDie Kraftleiste <command_color=common_03>füllt sich mit der Zeit und wenn Gegner Fähigkeiten einsetzen.</color>
+971003100000051	Je voller die Kraftleiste ist, desto höher sein <command_color=common_03>PANG</color>.\n\n<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Je länger die <command_color=common_03>Kette</color> aufeinanderfolgender Angriffe, desto stärker leert sich die Leiste.
+971003100000061	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. \nIst sie völlig geleert, <command_color=common_03>kann der Gegner am Einsatz mächtiger Fähigkeiten gehindert werden.</color>
+971003100000071	<command_color=common_03>Magischer Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, <command_color=common_03>verliert der Gegner seine physische Resistenz</color>, und sein <command_color=common_03>PVER sinkt stark</color>.
+971003100000081	Die Kraftleiste des Gegners füllt sich mit der Zeit und wenn er Fähigkeiten einsetzt. Ist sie voll, verleiht er sich <command_color=common_03>PVER +, MVER + und Wind-Resistenz +</color>. Schaden durch <command_color=common_03>Wind-Fähigkeiten</color> leert die Leiste.
+971003100000091	Die Kraftleiste des Gegners füllt sich <command_color=common_03>mit der Zeit</color>. Je voller sie ist, desto stärker sein <command_color=common_03>MANG</color>. <command_color=common_03>Schaden</color> am Gegner leert die Leiste.
+971003100000101	Sobald die Kraftleiste angezeigt wird, entfesselt der Gegner nach einer bestimmten Zeit <command_color=common_03>Flutwelle</color>. Die Stärke des Angriffs ist umso größer, <command_color=common_03>je voller die Kraftleiste ist</color>. <command_color=common_03>Blitz-Schaden</color> leert die Leiste.
+971003100000111	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>einige seiner Fähigkeiten werden abgebrochen</color>.
+971003100000121	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, setzt der Gegner eine Fähigkeit ein, die <command_color=common_03>ihm und seinen Zielen PANG + verleiht</color>.
+971003100000131	Je voller die Kraftleiste ist, desto höher die <command_color=common_03>Erd-Stärke</color> des Gegners. <command_color=common_03>Wind-Schaden</color> am Gegner leert die Kraftleiste. Je stärker die Leiste geleert wird, <command_color=common_03>desto schwächer die mächtigen Fähigkeiten des Gegners</color>.
+971003100000151	<command_color=common_03>Eis-Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, wird der Gegner für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>, und sein <command_color=common_03>PANG sinkt stark</color>.\n\nDie Leiste leert sich auch, wenn <command_color=common_03>der Gegner bestimmte Fähigkeiten einsetzt</color>.
+971003100000161	<command_color=common_03>Feuer-Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, wird der Gegner für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>, und sein <command_color=common_03>PANG sinkt stark</color>.\n\nDie Leiste leert sich auch, wenn <command_color=common_03>der Gegner bestimmte Fähigkeiten einsetzt</color>.
+971003100000171	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. <command_color=common_03>Wind-Schaden</color> leert sie noch stärker. Ist sie völlig geleert, wird der Gegner für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>.
+971003100000181	<command_color=common_03>Physischer Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, <command_color=common_03>sinken PVER und MVER des Gegners stark</color>.
+971003100000191	<command_color=common_03>Alle Charaktere bis auf einen sind kampfunfähig</color>, bis der Gegner eine mächtige Fähigkeit entfesselt. Die Charaktere können keine <command_color=common_03>Heilfähigkeiten</color> einsetzen, und die ATB-Leiste <command_color=common_03>füllt sich schneller</color>. <command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, <command_color=common_03>sinkt die Stärke der mächtigen Fähigkeit des Gegners</color>.
+971003100000201	Wurde die Kraftleiste eine bestimmte Zeit angezeigt oder ist sie voll, leitet der Gegner <command_color=common_03>Kosmische Beschwörung</color> ein. Kurz darauf entfesselt er eine mächtige Fähigkeit, <command_color=common_03>deren Stärke davon abhängt, wie voll die Kraftleiste</color> beim Einleiten der Kosmischen Beschwörung war. Die Kraftleiste füllt sich mit der Zeit und kann durch Schaden am Gegner geleert werden.
+971003100000211	Die Kraftleiste des Gegners füllt sich mit der Zeit und <command_color=common_03>kann durch bestimmte Fähigkeiten noch weiter gefüllt werden</color>. Ist sie voll, entfesselt der Gegner <command_color=common_03>eine extrem aufgeladene, mächtige Flare</color>. Die Leiste kann durch Schaden am Gegner geleert werden.
+971003100000221	Die Kraftleiste kann durch <command_color=common_03>Treffer</color> geleert werden. Ist sie völlig geleert, wird der Gegner für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>, und seine <command_color=common_03>Resistenz gegen physischen und magischen Schaden sinkt stark</color>.
+971003100000231	<command_color=common_03>Magischer Schaden</color> am Gegner leert seine Kraftleiste. Ist sie völlig geleert, <command_color=common_03>sinken PVER und MVER stark</color>. In bestimmten Situationen gibt es <command_color=common_03>zusätzliche Belohnungen</color>.
+971003100000241	Je voller die Kraftleiste des Gegners ist, desto stärker sein <command_color=common_03>PANG</color>. <command_color=common_03>Wind-Schaden</color> am Gegner leert die Leiste. Ist sie völlig geleert, wird der Gegner für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>.
+971003100000251	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, <command_color=common_03>verwandelt er sich in einen physisch oder magisch verstärkten Zustand</color>, je nachdem, wie viel <command_color=common_03>physischen oder magischen Schaden er bei aktiver Kraftleiste erlitten hat</color>.
+971003100000261	Je voller die Kraftleiste ist, desto höher die <command_color=common_03>Feuer-Stärke</color> des Gegners. Die Leiste kann durch <command_color=common_03>Schaden mit Eis-Fähigkeiten</color> geleert werden. Je stärker die Leiste geleert wird, <command_color=common_03>desto schwächer die mächtigen Fähigkeiten des Gegners</color>.
+971003100000271	Die Kraftleiste des Gegners füllt sich <command_color=common_03>mit der Zeit</color>. <command_color=common_03>Schaden</color> am Gegner leert die Leiste. Ist sie völlig geleert, <command_color=common_03>wird der Gegner</color> für eine bestimmte Zeit <command_color=common_03>kampfunfähig</color>, und <command_color=common_03>PVER und MVER sinken stark</color>.
+971003100000281	Je voller die Kraftleiste ist, desto höher <command_color=common_03>PVER</color> und <command_color=common_03>MVER</color> des Gegners. Bei aktiver Kraftleiste hat er außerdem eine <command_color=common_03>starke Resistenz gegen elementare Angriffe</color>. <command_color=common_03>Nicht-elementarer Schaden</color> leert die Leiste, und je weniger sie beim Verschwinden gefüllt ist, <command_color=common_03>desto stärker die folgende mächtige Fähigkeit und ihre Effekte</color>.
+971003100000291	Die Kraftleiste des Gegners füllt sich <command_color=common_03>mit der Zeit</color>, und ist sie voll, wird die Fähigkeit <command_color=common_03>Furchterregende Feier</color> entfesselt. <command_color=common_03>Schaden</color> am Gegner leert die Leiste.
+971003100000301	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>einige seiner Fähigkeiten werden abgebrochen</color>.
+971003100000311	Bei aktiver Kraftleiste <command_color=common_03>ändern sich die Elementarschwächen des Gegners</color>. Schaden, <command_color=common_03>der seine Schwächen ausnutzt</color>, leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und seine Elementarschwächen <command_color=common_03>ändern sich nicht mehr</color>.
+971003100000321	Je voller die Kraftleiste ist, desto höher der <command_color=common_03>MANG</color> des Gegners. <command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Je stärker die Leiste geleert wird, <command_color=common_03>desto schwächer die mächtigen Fähigkeiten des Gegners</color>.
+971003100000331	Die Kraftleiste füllt sich <command_color=common_03>mit der Zeit</color>, und je voller sie ist, desto höher der <command_color=common_03>MANG</color> des Gegners. <command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste.
+971003100000341	Je voller die Kraftleiste ist, desto höher der <command_color=common_03>PANG</color> des Gegners. <command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Je stärker die Leiste geleert wird, <command_color=common_03>desto schwächer die mächtigen Fähigkeiten des Gegners</color>.
+971003100000351	Je voller die Kraftleiste ist, desto höher der <command_color=common_03>MANG</color> des Gegners. <command_color=common_03>Feuer-Schaden</color> am Gegner leert die Kraftleiste. Je stärker die Leiste geleert wird, <command_color=common_03>desto schwächer die mächtigen Fähigkeiten des Gegners</color>.
+971003100000361	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>PVER und MVER sinken stark</color>.
+971003100000371	Die Kraftleiste des Gegners füllt sich mit der Zeit, kann aber durch <command_color=common_03>Erd-Schaden</color> geleert werden. Wurde die Leiste eine bestimmte Zeit angezeigt, <command_color=common_03>entfesselt der Gegner eine mächtige Fähigkeit</color>. <command_color=common_03>Verhindere</color> das, indem du die Leiste völlig leerst.
+971003100000381	Bei aktiver Kraftleiste liegt <command_color=common_03>Provokation</color> auf dem Gegner. <command_color=common_03>Schaden</color> am Gegner leert die Leiste, und eine leere Leiste hebt <command_color=common_03>Provokation</color> auf.
+971003100000391	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>einige seiner Fähigkeiten werden abgebrochen</color>.
+971003100000401	Die Kraftleiste füllt sich jedes Mal, wenn der Gegner bestimmte Fähigkeiten einsetzt, kann aber durch <command_color=common_03>Erd-Schaden</color> geleert werden. Ist sie voll, <command_color=common_03>entfesselt der Gegner eine mächtige Fähigkeit</color>.
+971003100000411	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>einige seiner Fähigkeiten werden abgebrochen</color>.
+971003100000421	<command_color=common_03>Wind-Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>er verliert seine physische und magische Resistenz</color>.
+971003100000431	<command_color=common_03>Wind-Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird die Gegnerin <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>einige ihrer Fähigkeiten werden abgebrochen</color>.
+971003100000441	Je voller die Kraftleiste ist, desto höher der <command_color=common_03>PANG</color> des Gegners. <command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Je stärker die Leiste geleert wird, <command_color=common_03>desto schwächer die mächtigen Fähigkeiten des Gegners</color>.\n
+971003100000451	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, <command_color=common_03>werden einige Fähigkeiten des Gegners abgebrochen</color>.
+971003100000461	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>einige seiner Fähigkeiten werden abgebrochen</color>.
+971003100000471	Die Kraftleiste des Gegners füllt sich mit der Zeit und wenn er Fähigkeiten einsetzt. Ist sie voll, entfesselt er die Fähigkeit <command_color=common_03>Letzte Zuckungen</color>. <command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste.
+971003100000481	Die Kraftleiste des Gegners füllt sich mit der Zeit. Erreicht sie einen bestimmten Stand, entfesselt er die Fähigkeit <command_color=common_03>Blitzsturm</color>, wodurch sich die Leiste leert. Die Leiste kann auch durch <command_color=common_03>Schaden</color> am Gegner geleert werden.
+971003100000491	<command_color=common_03>Erd-Schaden</color> am Gegner leert die Kraftleiste. Ist sie völlig geleert, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>PVER und MVER sinken stark</color>.
+971003100000511	<command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und <command_color=common_03>einige seiner Fähigkeiten werden abgebrochen</color>.
+971003100000521	Bei aktiver Kraftleiste liegt <command_color=common_03>Provokation</color> auf dem Gegner. Je voller die Kraftleiste ist, desto höher <command_color=common_03>PVER</color> und <command_color=common_03>MVER</color> des Gegners. <command_color=common_03>Schaden</color> am Gegner leert die Kraftleiste. Ist sie leer, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, und der <command_color=common_03>Provokationseffekt wird aufgehoben</color>.
+971003100000531	Die Kraftleiste kann durch <command_color=common_03>Treffer</color> geleert werden. Ist sie völlig geleert, wird der Gegner <command_color=common_03>vorübergehend kampfunfähig</color>, <command_color=common_03>seine Resistenz-Buffs gegen physischen und magischen Schaden werden entfernt</color>, und <command_color=common_03>seine VER sinkt stark</color>.
+971003100000541	<command_color=common_03>Schaden</color> leert die Kraftleiste des Gegners. Fällt sie auf 0, <command_color=common_03>wird der Gegner vorübergehend kampfunfähig</color>, und <command_color=common_03>seine erhöhte physische Resistenz sowie seine Resistenz gegen PVER-Senkung werden entfernt</color>.
+971003100000551	<command_color=common_03>Schaden</color> leert die Kraftleiste des Gegners. Fällt sie auf 0, <command_color=common_03>wird der Gegner vorübergehend kampfunfähig</color>, und <command_color=common_03>seine erhöhte magische Resistenz sowie seine Resistenz gegen MVER-Senkung werden entfernt</color>.
+971003100000561	Die Kraftleiste des Gegners füllt sich <command_color=common_03>mit der Zeit und wenn er bestimmte Fähigkeiten einsetzt</color>. <command_color=common_03>Schaden</color> leert die Leiste. <command_color=common_03>Der Einsatz bestimmter Fähigkeiten</color> hängt vom Füllstand der Leiste ab.
+971003100000571	<command_color=common_03>Schaden</color> leert die Kraftleiste des Gegners. Wurde die Leiste eine bestimmte Zeit angezeigt, <command_color=common_03>entfesselt der Gegner eine mächtige Fähigkeit</color>. <command_color=common_03>Verhindere</color> das, indem du die Leiste völlig leerst.
+971003100000581	<command_color=common_03>Wind-Schaden</color> leert die Kraftleiste des Gegners. Fällt sie auf 0, <command_color=common_03>wird der Gegner vorübergehend kampfunfähig</color>, und <command_color=common_03>sein erhöhter PANG wird aufgehoben</color>.
+971003100000591	<command_color=common_03>Wind-Schaden</color> leert die Kraftleiste des Gegners. Fällt sie auf 0, <command_color=common_03>wird der Gegner vorübergehend kampfunfähig</color>, und <command_color=common_03>seine physische und magische Resistenz werden entfernt, wodurch seine VER sinkt</color>. Außerdem <command_color=common_03>werden die Limitleisten aller Gruppenmitglieder vollständig gefüllt</color>.
+971003100000601	<command_color=common_03>Schaden</color> leert die Kraftleiste des Gegners. <command_color=common_03>Die Siegelresistenz des Gegners ist erhöht</color>, solange die Kraftleiste angezeigt wird. Fällt sie auf 0, <command_color=common_03>wird der Gegner vorübergehend kampfunfähig</color>, und <command_color=common_03>seine Siegelresistenz sinkt</color>.
+971003100000611	Die Kraftleiste des Gegners füllt sich, wenn er bestimmte Fähigkeiten einsetzt. Je voller sie ist, desto höher sein <command_color=common_03>MANG</color>. <command_color=common_03>Schaden</color> am Gegner leert die Leiste.
+971003100000621	<command_color=common_03>Schaden</color> leert die Kraftleiste des Gegners. <command_color=common_03>Die Siegelresistenz des Gegners</color> hängt vom Füllstand der Kraftleiste ab – <command_color=common_03>ist die Leiste hoch, ist die Siegelresistenz hoch</color>; <command_color=common_03>ist die Leiste niedrig, ist die Siegelresistenz niedrig</color>.
+971003100000631	<command_color=common_03>Schaden</color> leert die Kraftleiste des Gegners. <command_color=common_03>Die Siegelresistenz des Gegners</color> hängt vom Füllstand der Kraftleiste ab – <command_color=common_03>ist die Leiste hoch, ist die Siegelresistenz hoch</color>; <command_color=common_03>ist die Leiste niedrig, ist die Siegelresistenz niedrig</color>. Fällt die Leiste jedoch unter einen bestimmten Wert, <command_color=common_03>wird sie stark wiederhergestellt</color>. 
+971003100000641	Die Kraftleiste des Gegners füllt sich <command_color=common_03>mit der Zeit</color>. <command_color=common_03>Schaden</color> leert die Leiste. <command_color=common_03>Der Einsatz bestimmter Fähigkeiten</color> hängt vom Füllstand der Leiste ab.
+971003100000651	Die Kraftleiste des Gegners füllt sich <command_color=common_03>mit der Zeit</color>. <command_color=common_03>Schaden</color> leert die Kraftleiste des Gegners. <command_color=common_03>Wie oft der Gegner Fähigkeiten entfesselt</color>, hängt vom Füllstand der Kraftleiste ab.
+971003100000661	Je voller die Kraftleiste des Gegners ist, desto stärker sein <command_color=common_03>MANG</color>. Die Kraftleiste füllt sich <command_color=common_03>mit der Zeit</color>. <command_color=common_03>Schaden</color> am Gegner leert die Leiste.
+971003100000671	Je voller die Kraftleiste des Gegners ist, desto stärker <command_color=common_03>PANG</color>, <command_color=common_03>PVER</color> und <command_color=common_03>MVER</color>. Die Kraftleiste füllt sich <command_color=common_03>mit der Zeit und wenn er bestimmte Fähigkeiten einsetzt</color>. Ist sie voll, wird eine <command_color=common_03>mächtige Fähigkeit</color> entfesselt. <command_color=common_03>Bestimmte Fähigkeiten des Gegners werden abgebrochen</color>, wenn die Leiste auf 0 fällt. <command_color=common_03>Schaden</color> am Gegner leert die Leiste.
+971003200000011	Je nach Anzahl der Charaktere unter <command_color=common_03>Furcht</color> <command_color=common_03>steigt die Befehlsleiste in der Angriffshaltung langsamer</color>. Solange der Zustand anhält, <command_color=common_03>sind die Vorteile der Angriffshaltung</color>, die Schaden und Anzahl zerstörter Siegel erhöhen, <command_color=common_03>inaktiv</color>. Furcht endet, <command_color=common_03>wenn die Befehlsleiste</color> in der Angriffshaltung voll ist.
+971003200000021	Unter Schmerz <command_color=common_03>erleidest du Schaden, wenn du C-Fähigkeiten einsetzt</color>. Wirst du erneut mit Schmerz belegt, <command_color=common_03>wird Schmerz durch Qual ersetzt</color>. Unter Qual <command_color=common_03>erleidest du noch mehr Schaden</color> beim Einsatz von C-Fähigkeiten. Beide Zustände enden, <command_color=common_03>wenn der betroffene Charakter vollständig geheilt wird</color>. 
+971003200000031	Unter Schwächung <command_color=common_03>sind die Modifikatoren für Werte-Debuff-Stufen erhöht</color>, wodurch ihre Stärke stark steigt.
+971003200000041	Ein Ziel unter Stopp wird <command_color=common_03>kampfunfähig</color>.\nBei Gegnern hält die Zeit auch bei Aktionen wie der Stream-Phase an. Die Wirkungsdauer verkürzt sich <command_color=common_03>bei jedem erneuten Einsatz auf dasselbe Ziel</color>.\nBetroffene Charaktere können außerdem keine Fähigkeiten einsetzen und ihre ATB-Leiste nicht füllen.
+971003200000051	Das Ziel <command_color=common_03>kann außer C-Fähigkeiten keine Fähigkeiten einsetzen</color>. Auch in diesem Zustand füllt sich die <command_color=common_03>Limitleiste</color> beim Einsatz von C-Fähigkeiten.  <command_color=common_03>Überschall- und U-C-Fähigkeiten</color> laden sich weiterhin mit der Zeit auf.

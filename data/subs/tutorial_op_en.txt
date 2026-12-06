@@ -1,0 +1,15 @@
+## チュートリアル
+#0,0,,
+#30,30,,
+#40,60,,
+#100,50,,
+#25,45,,
+#0,0,,
+#0,0,,
+#0,0,,
+#0,0,,
+115,145,,Der Lebensstrom ist die Essenz des Planeten.
+280,240,,Ein wogender Fluss aus Erinnerungen，Wissen und Gefühlen.
+540,135,,Wie sie zusammenfinden und auseinandertreiben，
+700,120,,nimmt eine Geschichte Gestalt an—
+850,210,,Eine nie dagewesene Erzählung. Eine andere Möglichkeit.

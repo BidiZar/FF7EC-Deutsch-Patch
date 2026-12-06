@@ -1,0 +1,537 @@
+400001	Statusveränderung: Gift
+400002	Statusveränderung: Sedierung
+400003	Statusveränderung: Schweigen
+400004	Statusveränderung: Dunkelheit
+400005	Statusveränderung: Betäubung
+400006	Statusveränderung: Erschöpfung
+400007	Statusveränderung: Nebel
+400008	PANG +
+400009	PVER +
+400010	MANG +
+400011	MVER +
+400012	PANG -
+400013	PVER -
+400014	MANG -
+400015	MVER -
+400025	GIFT-RES +{0}%
+400026	SEDIERUNG-RES +{0}%
+400027	SCHWEIGEN-RES +{0}%
+400028	DUNKELHEIT-RES +{0}%
+400029	BETÄUBUNG-RES +{0}%
+400030	ERSCHÖPFUNG-RES +{0}%
+400031	NEBEL-RES +{0}%
+400071	Feuer-Resistenz +
+400072	Feuer-Resistenz -
+400073	Eis-Resistenz +
+400074	Eis-Resistenz -
+400075	Blitz-Resistenz +
+400076	Blitz-Resistenz -
+400077	Erde-Resistenz +
+400078	Erde-Resistenz -
+400079	Wasser-Resistenz +
+400080	Wasser-Resistenz -
+400081	Wind-Resistenz +
+400082	Wind-Resistenz -
+400083	Licht-Resistenz +
+400084	Licht-Resistenz -
+400085	Dunkel-Resistenz +
+400086	Dunkel-Resistenz -
+400094	Feuer-Schaden +
+400095	Feuer-Schaden -
+400096	Eis-Schaden +
+400097	Eis-Schaden -
+400098	Blitz-Schaden +
+400099	Blitz-Schaden -
+400100	Erde-Schaden +
+400101	Erde-Schaden -
+400102	Wasser-Schaden +
+400103	Wasser-Schaden -
+400104	Wind-Schaden +
+400105	Wind-Schaden -
+400106	Licht-Schaden +
+400107	Licht-Schaden -
+400108	Dunkel-Schaden +
+400109	Dunkel-Schaden -
+419084	Krit.-Resistenz +
+419085	Krit.-Resistenz -
+419086	Krit.-Stärke-Resistenz +
+419087	Krit.-Stärke-Resistenz -
+419088	Phys.-Resistenz +
+419089	Phys.-Resistenz -
+419090	Mag.-Resistenz +
+419091	Mag.-Resistenz -
+419092	PANG-Senkung-Resistenz +
+419093	PANG-Senkung-Resistenz -
+419094	MANG-Senkung-Resistenz +
+419095	MANG-Senkung-Resistenz -
+419096	PVER-Senkung-Resistenz +
+419097	PVER-Senkung-Resistenz -
+419098	MVER-Senkung-Resistenz +
+419099	MVER-Senkung-Resistenz -
+419100	Gift-Resistenz +
+419101	Gift-Resistenz -
+419102	Sedierung-Resistenz +
+419103	Sedierung-Resistenz -
+419104	Schweigen-Resistenz +
+419105	Schweigen-Resistenz -
+419106	Dunkelheit-Resistenz +
+419107	Dunkelheit-Resistenz -
+419108	Betäubung-Resistenz +
+419109	Betäubung-Resistenz -
+419110	Erschöpfung-Resistenz +
+419111	Erschöpfung-Resistenz -
+419112	Nebel-Resistenz +
+419113	Nebel-Resistenz -
+419114	Feuer-Stärke +
+419115	Feuer-Stärke -
+419116	Eis-Stärke +
+419117	Eis-Stärke -
+419118	Blitz-Stärke +
+419119	Blitz-Stärke -
+419120	Erde-Stärke +
+419121	Erde-Stärke -
+419122	Wasser-Stärke +
+419123	Wasser-Stärke -
+419124	Wind-Stärke +
+419125	Wind-Stärke -
+419126	Licht-Stärke +
+419127	Licht-Stärke -
+419128	Dunkel-Stärke +
+419129	Dunkel-Stärke -
+419144	Statusveränderung: Schlaf
+419145	Statusveränderung: Verwirrung
+419146	SCHLAF-RES +{0}%
+419147	VERWIRRUNG-RES +{0}%
+419148	Schlaf-Resistenz +
+419149	Schlaf-Resistenz -
+419150	Verwirrung-Resistenz +
+419151	Verwirrung-Resistenz -
+419172	Statusveränderung: Heilblock
+419174	Heilblock-Resistenz +
+419175	Heilblock-Resistenz -
+419178	Statusveränderung: Gemach
+419180	Gemach-Resistenz +
+419181	Gemach-Resistenz -
+419187	Statusveränderung: Furcht
+419188	Furcht-Resistenz +
+419189	Furcht-Resistenz -
+419202	Statusveränderung: Toxin
+419203	Toxin-Resistenz +
+419204	Toxin-Resistenz -
+419206	Statusveränderung: Schmerz
+419207	Schmerz-Resistenz +
+419208	Schmerz-Resistenz -
+419209	Statusveränderung: Qual
+419210	Qual-Resistenz +
+419211	Qual-Resistenz -
+419219	Statusveränderung: Schwächung
+419220	Schwächung-Resistenz +
+419221	Schwächung-Resistenz -
+419222	Phys.-Resistenz +
+419223	Mag.-Resistenz +
+419224	Statusveränderung: Stopp
+419225	Stopp-Resistenz +
+419226	Stopp-Resistenz -
+419232	Statusveränderung: Feuer-Schwäche
+419233	Feuer-Schwäche-Resistenz +
+419234	Feuer-Schwäche-Resistenz -
+419235	Statusveränderung: Eis-Schwäche
+419236	Statusveränderung: Blitz-Schwäche
+419237	Statusveränderung: Erde-Schwäche
+419238	Statusveränderung: Wasser-Schwäche
+419239	Statusveränderung: Wind-Schwäche
+419241	Statusveränderung: Licht-Schwäche
+419242	Statusveränderung: Dunkel-Schwäche
+419243	Eis-Schwäche-Resistenz +
+419244	Blitz-Schwäche-Resistenz +
+419245	Erde-Schwäche-Resistenz +
+419246	Wasser-Schwäche-Resistenz +
+419247	Wind-Schwäche-Resistenz +
+419248	Licht-Schwäche-Resistenz +
+419249	Dunkel-Schwäche-Resistenz +
+419250	Eis-Schwäche-Resistenz -
+419251	Blitz-Schwäche-Resistenz -
+419252	Erde-Schwäche-Resistenz -
+419253	Wasser-Schwäche-Resistenz -
+419254	Wind-Schwäche-Resistenz -
+419255	Licht-Schwäche-Resistenz -
+419256	Dunkel-Schwäche-Resistenz -
+419269	Statusveränderung: Fähigkeitssperre
+419270	Fähigkeitssperre-Resistenz +
+419271	Fähigkeitssperre-Resistenz -
+419289	Statusveränderung: [Einzel: erl. Phys.-Schaden +]
+419290	Statusveränderung: [Alle: erl. Phys.-Schaden +]
+419291	Statusveränderung: [Einzel: erl. Mag.-Schaden +]
+419292	Statusveränderung: [Alle: erl. Mag.-Schaden +]
+419293	Statusveränderung: [Einzel: erl. Feuer-Schaden +]
+419294	Statusveränderung: [Alle: erl. Feuer-Schaden +]
+419295	Statusveränderung: [Einzel: erl. Eis-Schaden +]
+419296	Statusveränderung: [Alle: erl. Eis-Schaden +]
+419297	Statusveränderung: [Einzel: erl. Blitz-Schaden +]
+419298	Statusveränderung: [Alle: erl. Blitz-Schaden +]
+419299	Statusveränderung: [Einzel: erl. Erde-Schaden +]
+419300	Statusveränderung: [Alle: erl. Erde-Schaden +]
+419301	Statusveränderung: [Einzel: erl. Wasser-Schaden +]
+419302	Statusveränderung: [Alle: erl. Wasser-Schaden +]
+419303	Statusveränderung: [Einzel: erl. Wind-Schaden +]
+419304	Statusveränderung: [Alle: erl. Wind-Schaden +]
+419305	Resistenz gg. [Einzel: erl. Phys.-Schaden +] +
+419306	Resistenz gg. [Alle: erl. Phys.-Schaden +] +
+419307	Resistenz gg. [Einzel: erl. Mag.-Schaden +] +
+419308	Resistenz gg. [Alle: erl. Mag.-Schaden +] +
+419309	Resistenz gg. [Einzel: erl. Feuer-Schaden +] +
+419310	Resistenz gg. [Alle: erl. Feuer-Schaden +] +
+419311	Resistenz gg. [Einzel: erl. Eis-Schaden +] +
+419312	Resistenz gg. [Alle: erl. Eis-Schaden +] +
+419313	Resistenz gg. [Einzel: erl. Blitz-Schaden +] +
+419314	Resistenz gg. [Alle: erl. Blitz-Schaden +] +
+419315	Resistenz gg. [Einzel: erl. Erde-Schaden +] +
+419316	Resistenz gg. [Alle: erl. Erde-Schaden +] +
+419317	Resistenz gg. [Einzel: erl. Wasser-Schaden +] +
+419318	Resistenz gg. [Alle: erl. Wasser-Schaden +] +
+419319	Resistenz gg. [Einzel: erl. Wind-Schaden +] +
+419320	Resistenz gg. [Alle: erl. Wind-Schaden +] +
+419321	Resistenz gg. [Einzel: erl. Phys.-Schaden +] -
+419322	Resistenz gg. [Alle: erl. Phys.-Schaden +] -
+419323	Resistenz gg. [Einzel: erl. Mag.-Schaden +] -
+419324	Resistenz gg. [Alle: erl. Mag.-Schaden +] -
+419325	Resistenz gg. [Einzel: erl. Feuer-Schaden +] -
+419326	Resistenz gg. [Alle: erl. Feuer-Schaden +] -
+419327	Resistenz gg. [Einzel: erl. Eis-Schaden +] -
+419328	Resistenz gg. [Alle: erl. Eis-Schaden +] -
+419329	Resistenz gg. [Einzel: erl. Blitz-Schaden +] -
+419330	Resistenz gg. [Alle: erl. Blitz-Schaden +] -
+419331	Resistenz gg. [Einzel: erl. Erde-Schaden +] -
+419332	Resistenz gg. [Alle: erl. Erde-Schaden +] -
+419333	Resistenz gg. [Einzel: erl. Wasser-Schaden +] -
+419334	Resistenz gg. [Alle: erl. Wasser-Schaden +] -
+419335	Resistenz gg. [Einzel: erl. Wind-Schaden +] -
+419336	Resistenz gg. [Alle: erl. Wind-Schaden +] -
+419337	<sprite=\"tmp_icon\" index=71> Siegel-Resistenz +
+419338	<sprite=\"tmp_icon\" index=69> Siegel-Resistenz +
+419339	<sprite=\"tmp_icon\" index=67> Siegel-Resistenz +
+419340	<sprite=\"tmp_icon\" index=65> Siegel-Resistenz +
+419341	<sprite=\"tmp_icon\" index=73> Siegel-Resistenz +
+419342	<sprite=\"tmp_icon\" index=71> Siegel-Resistenz -
+419343	<sprite=\"tmp_icon\" index=69> Siegel-Resistenz -
+419344	<sprite=\"tmp_icon\" index=67> Siegel-Resistenz -
+419345	<sprite=\"tmp_icon\" index=65> Siegel-Resistenz -
+419346	<sprite=\"tmp_icon\" index=73> Siegel-Resistenz -
+419358	Statusveränderung: Starre
+419359	Starre-Resistenz +
+419360	Starre-Resistenz -
+400016	KP +{0}%
+400017	PANG +{0}%
+400018	MANG +{0}%
+400019	PVER +{0}%
+400020	MVER +{0}%
+400021	HEILKRAFT +{0}%
+400022	KRIT.-RATE +{0}%
+400023	KRIT.-SCHADEN +{0}%
+400024	SKILL-LEISTE +{0}%
+400032	ATB-TEMPO +{0}%
+400033	Möchtest du fortfahren?
+400034	Ziel existiert nicht.
+400035	Angriffsbonus
+400036	Verteidigungsbonus
+400037	Break-Bonus
+400038	Verbleibende Fortsetzungen:
+400039	{0} beschwören
+400040	Resist.:
+400041	Spezialeffekt:
+400042	Konter
+400043	Barriere
+400044	Anvisieren
+400045	Außer Gefecht
+400050	*Nicht genug Kristalle.
+400051	Aufgeben
+400052	Erneut versuchen
+400053	Schließen
+400054	Wird abgebrochen...\\nBitte warte auf die anderen Spieler.
+400055	Angriff
+400056	Verteidigung
+400057	{0} hat „Fortsetzen“ gewählt.
+400058	Siegelzerstörung x2
+400059	Alle Fähigkeiten zerstören Siegel
+400060	Siegelzerstörung x3
+400061	Phys. Verteidigung +100%
+400062	Mag. Verteidigung +100%
+400063	Heilkraft +100%
+400064	Ausgebrannt
+400065	Überhitzt
+400067	Geblockt
+400068	Widerstanden
+400069	Kritisch
+400070	Schwäche
+400087	Fortsetzen
+400088	Unterbrochen
+400089	Schnell
+400090	Sek.
+400091	Wiederholen
+400092	Kette
+400093	Wähle einen Charakter als Ziel.
+410001	Kampfergebnis
+410002	Tippen zum Fortfahren
+410003	Spielerrang
+410004	Ausdauer aufgefüllt
+410005	Punkte
+410006	Punktedetails
+410007	Level
+410008	Bis Lv.-Aufstieg: {0}
+410010	Keine Belohnungen.
+410011	Kampfbericht
+410012	Kampfpunkte
+410013	Dungeon-Punkte
+411001	Kampfabschluss-Bonus
+411002	Mit Limit Break/Beschwörung beendet
+411003	Overkill-Schaden
+411004	Schwäche ausgenutzt\n
+411005	Siegel zerstört
+411006	ATB verbraucht
+411007	Gesamte Kampfzeit
+411008	Erlittener Schaden gesamt
+411009	Mal K.O.
+411010	Max. Schaden pro Treffer
+411011	Gesamtpunkte
+411012	Punktedetails
+411013	Technikbonus
+411014	Ausdauer-Boost-Effekt
+411015	3x Beute
+411016	5x Beute
+411017	3x EP
+411018	5x EP
+411019	Angewendet
+411020	Gesamtschaden
+411021	Punktebonus
+412002	Nicht genug Mitspieler gefunden
+412003	Zurück zum Anfang
+412004	Erneut suchen
+412005	Folgen
+412006	Warte auf andere Mitglieder...
+412007	{0} möchte zur Lobby zurückkehren.\\nGehst du mit?
+412008	Nicht genug Mitspieler gefunden
+412009	Zurück zur Lobby
+413003	Erneut versuchen?
+413004	Ausdauer
+413005	Nicht genug Ausdauer.
+414001	Aktualisieren
+414002	Dungeon-spezifisches Item erhalten.\\n*Verschwindet nach Abschluss dieses Dungeons.
+415001	Kampf überspringen
+415002	Diesen Kampf überspringen?\\n*Es gibt keine Belohnungen.
+415003	Normale Belohnung
+415004	Zusätzliche Belohnung
+415005	Abo-Belohnung
+415006	Bis Lv.-Aufstieg: 0
+415007	Gesamtschaden
+415008	Max. Schaden pro Treffer
+415009	Overkill-Schaden
+415010	Siegel zerstört
+415011	Schwäche ausgenutzt\n
+415012	Geheilte KP gesamt
+415013	Entfernte Statusveränderungen
+415014	Verbrauchtes ATB gesamt
+415015	Eingesetzte L-Fähigkeiten
+415016	Max. ausgelöste Limit-Kombo
+415017	Kommando-Haltung genutzt gesamt
+415018	Max. Lv. der Kommando-Haltung erreicht
+415019	Verliehene Buffs
+415020	Entfernte Buffs
+415021	Zugefügte Debuffs
+415022	Entfernte Debuffs
+415023	Zugefügte Statusveränderungen
+415024	Ass
+415025	Zermalmer
+415026	Zertrümmerer
+415027	Zerstörer
+415028	Volltreffer
+415029	Heiler
+415030	Sanitäter
+415031	Berserker
+415032	Fantasista
+415033	Kampfgefährte
+415034	Allrounder
+415035	Kommandant
+415036	Cheerleader
+415037	Störenfried
+415038	Eisernes Herz
+415039	Intellektueller
+415040	Trickser
+416001	Das Ziel wurde bereits wiederbelebt.
+416002	Wiederbeleben nicht möglich, da das Ziel nicht K.O. ist.
+419001	Hallo!
+419002	Freut mich!
+419003	Ich gebe mein Bestes!
+419004	Los geht's!
+419005	Moment mal
+419006	Ausrüstung ändern
+419007	Bereit?
+419008	Danke!
+419009	Super!
+419010	Angreifen!
+419011	Verteidigen!
+419012	Hilfe!
+419013	Limit Break!
+419014	Moment mal
+419015	Ich belebe wieder!
+419016	Danke!
+419017	Gute Arbeit heute!
+419018	Noch einmal!
+419019	Ein Fehler ist aufgetreten, der Kampf kann nicht fortgesetzt werden.\\nRückkehr zum Titelbildschirm.
+419020	Anfang
+419021	Koop
+419022	Empf. Gegner\n
+419023	EC-Pass
+419024	Gesamtpunkte
+419025	Punkte
+419026	Details
+419027	Erfolge
+419028	Bewertung
+419029	EP
+419030	Belohnungen
+419031	Zeit abgelaufen
+419032	Du hast den Kampf verloren, da die\nFortsetzungszeit überschritten wurde.
+419033	Zeit abgelaufen.
+419034	Koop-Kampf verloren
+419035	Der Koop-Kampf wurde verloren.\\nRückkehr zum Titel.
+419036	Fortsetzen
+419037	Möchtest du fortsetzen und {0} x{1} verbrauchen?
+419038	Übrig:
+419039	Verbleibende Kampfzeit:
+419040	Fortsetzen nicht möglich.
+419041	Möchtest du fortfahren?
+419042	Stärken / Schwächen
+419043	L-Fähigkeit
+419044	Kampfergebnis
+419047	Welle {0}/{1}
+419049	Unverwundbar
+419050	Dauerhafter Buff
+419051	Heilung
+419052	Gangwechsel
+419053	Überhitzt
+419054	Resistenzwechsel
+419055	Sammeln
+419056	GAME OVER
+419057	ZEIT ABGELAUFEN
+419058	Min.
+419059	Max.
+419061	Auto-Kampf aktiv\\n*Wegen Inaktivität wurde auf Auto umgeschaltet.
+419062	Tippen zum Zurückkehren
+419063	Erneut versuchen
+419064	Mit derselben Party erneut versuchen?
+419065	Zurück
+419066	Bestätigen
+419067	*Du gibst in {0} Sek. automatisch auf.
+419068	Limit Break
+419069	Beschwörungsfähigkeit
+419070	Limit-Kombo
+419071	x<size={0}>{1:F2}</size> Bonus
+419072	Gesamtschaden
+419073	Ausdauer-Boost-Belohnungen
+419074	Belohnungen für {0}
+419075	Lass uns nun eine neue Reise beginnen, Cloud.
+419076	Danke fürs Warten!
+419079	Netzwerkfehler
+419080	Gangwechsel
+419081	Du
+419082	1. Match
+419083	*Du gibst in {0} Sek. automatisch auf.
+419130	Regena
+419131	HEIL +
+419132	HEIL -
+419133	Buff/Debuff
+419134	Hinweise
+419135	- Kristalle werden beim Kauf sofort verbraucht, der Kauf kann danach nicht storniert werden.
+419136	Spieler-Lv.
+419137	C-Fähigkeit
+419138	Fortsetzen nicht möglich, da das Zeitlimit überschritten wurde
+419139	*Fortsetzen wegen zu wenig Kristallen nicht möglich.
+419140	*Fortsetzen mit weniger als {0} Sek. Restzeit nicht möglich.
+419142	Bonus
+419143	 ENDE 
+419152	Bonuskampf freigeschaltet!
+419153	Gildenkraft aktiviert!
+419154	Gildenkraft-Rang erhöht!
+419155	Boss-Info
+419156	Lv.
+419157	Verbleibende KP
+419159	Gildenmitglieder
+419160	Punktebonus
+419161	Verursachter Schaden
+419162	GESCHAFFT
+419163	Ein Teil der Gildenkampf-Energie wurde erstattet,\\nda die erwartete Punktzahl nicht erreicht wurde.
+419164	Die Zielgegner wurden besiegt.\\nDu kehrst zum Gildenkampf-Bildschirm zurück.
+419165	Der Teilnahmezeitraum für den Ranglistenkampf ist vorbei.
+419166	PUNKTE
+419167	GUT
+419168	EXZELLENT
+419169	EPISCH
+419170	SCHADEN
+419176	Verursachter Schaden gesamt
+419177	Details
+419182	Hast
+419183	Todesurteil
+419184	Zusatzbonus
+419185	Aufgeladen
+419186	Provozieren
+419190	Gesamtpunkte
+419191	Benötigte Punkte für Belohnung
+419192	Tagesbonus: +{0} Pkt.
+419193	Stufen-Lv.
+419194	Gesamt-Pkt.
+419196	Pkt.
+419197	Benötigte Punkte für Belohnung
+419198	Aktiver Effekt: Furcht
+419199	Erhaltene Belohnung
+419200	Alle Belohnungen wurden erhalten.
+419201	Stufenlevel: {0}
+419205	Effektdetails
+419212	Kampfeffekte
+419213	Schleier
+419214	Übersicht
+419215	Du
+419216	Gildenmitglieder
+419217	NEUER REKORD
+419218	Aufschub
+419227	KP-Zuwachs
+419228	Schwäche ausnutzen
+419229	{0}-Fähigkeiten verstärken
+419230	Krit.-Rate verstärken
+419231	Heilfähigkeiten verstärken
+419258	Level festlegen
+419259	Eskalationslevel festlegen
+419260	Wähle ein Eskalationslevel.
+419261	Eskalations-Herausforderung: {0} Lv. {1}
+419262	Details
+419263	ESKALATIONS-HERAUSFORDERUNG\nLV {0} GESCHAFFT
+419264	ESKALATIONS-HERAUSFORDERUNG GESCHAFFT
+419265	Bestätigen
+419266	Schadensbonus +
+419268	Gilde
+419272	*Bei vollem Inventar gehen Belohnungen in die Geschenkbox.
+419273	{0}-Schadensbonus
+419274	Suche nach Kristallen...
+419275	Keine Kristalle gefunden
+419276	Kristalle entdeckt
+419277	Memoria erhalten
+419278	{0}-Waffenboost
+419279	GEGNER-FÄHIGKEIT
+419280	LIMIT BREAK
+419281	BESCHWÖRUNGSFÄHIGKEIT
+419282	LIMIT-KOMBO
+419283	GESAMTSCHADEN
+419284	KETTENLEISTE
+419285	BREAK
+419286	Belohnung – Gegner-Fähigkeit
+419287	Gegner-Fähigkeit: {0}
+419288	Punkte
+419347	Stufenbonus
+419356	Gesamtkostenlimit
+419357	{0}-ATB-Spareffekt
+419361	Beleben
+419362	LB Ultimate
+419363	LB-Verstärkung
+400046	Kontererklärung
+400047	Barriereerklärung
+400048	Zielerfassung
+400049	Deaktivierung
+419141	<size={0}>B{1}</size>

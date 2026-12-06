@@ -1,0 +1,182 @@
+421001	: KP
+421002	: PANG
+421003	: MANG
+421004	: PVER
+421005	: MVER
+421006	: HEIL
+421007	: Krit.-Stärke
+421008	: Feuer-Resistenz
+421009	: Eis-Resistenz
+421010	: Blitz-Resistenz
+421011	: Erde-Resistenz
+421012	: Wasser-Resistenz
+421013	: Wind-Resistenz
+421014	: PANG-Boost zu Wellenbeginn
+421015	: MANG-Boost zu Wellenbeginn
+421016	: PVER-Boost zu Wellenbeginn
+421017	: MVER-Boost zu Wellenbeginn
+421018	: Feuer-Resistenz-Boost zu Wellenbeginn
+421019	: Eis-Resistenz-Boost zu Wellenbeginn
+421020	: Blitz-Resistenz-Boost zu Wellenbeginn
+421021	: Erde-Resistenz-Boost zu Wellenbeginn
+421022	: Wasser-Resistenz-Boost zu Wellenbeginn
+421023	: Wind-Resistenz-Boost zu Wellenbeginn
+421024	Max. PANG-Boost/-Senkung erhöht
+421025	Max. MANG-Boost/-Senkung erhöht
+421026	Max. PVER-Boost/-Senkung erhöht
+421027	Max. MVER-Boost/-Senkung erhöht
+421028	Max. Feuer-Resistenz-Boost/-Senkung erhöht
+421029	Max. Eis-Resistenz-Boost/-Senkung erhöht
+421030	Max. Blitz-Resistenz-Boost/-Senkung erhöht
+421031	Max. Erde-Resistenz-Boost/-Senkung erhöht
+421032	Max. Wasser-Resistenz-Boost/-Senkung erhöht
+421033	Max. Wind-Resistenz-Boost/-Senkung erhöht
+421034	: Limit-Leiste-Boost
+421035	: Beschwörungsleiste-Boost
+421036	: Erlittener Schwächenschaden
+421037	: Erlittener Schaden ohne Schwäche
+421038	: Fähigkeitsstärke
+421039	: Waffen-Befehlsfähigkeitsstärke
+421040	: Materia-Befehlsfähigkeitsstärke
+421041	: Fähigkeitsheilung
+421042	: Heilung durch Waffen-Befehlsfähigkeiten
+421043	: Heilung durch Materia-Befehlsfähigkeiten
+421044	Befehlsleiste leert sich schneller
+421045	Zerstörung passender Siegel verstärkt
+421046	: Befehlsfähigkeitskosten
+421047	: Kosten physischer Befehlsfähigkeiten
+421048	: Kosten magischer Befehlsfähigkeiten
+421049	: Kosten von Waffenfähigkeiten
+421050	: Kosten physischer Waffenfähigkeiten
+421051	: Kosten magischer Waffenfähigkeiten
+421052	: Kosten von Materia-Fähigkeiten
+421053	: Kosten physischer Materia-Fähigkeiten
+421054	: Kosten magischer Materia-Fähigkeiten
+421055	: Limit-/Beschwörungsfähigkeitsstärke
+421056	: Limit-/Beschwörungsfähigkeitsheilung
+421057	: Limit-Fähigkeitsstärke
+421058	: Limit-Fähigkeitsheilung
+421059	: Beschwörungsfähigkeitsstärke
+421060	: Beschwörungsfähigkeitsheilung
+421061	Punktebonus
+421062	: Mit Befehlsfähigkeiten zerstörte Siegel
+421063	: Statusveränderung zu Wellenbeginn
+421064	: Mit Waffen-Befehlsfähigkeiten zerstörte Siegel
+421065	: Mit Materia-Fähigkeiten zerstörte Siegel
+421066	: Feuer-Schadens-Boost zu Wellenbeginn
+421067	: Eis-Schadens-Boost zu Wellenbeginn
+421068	: Blitz-Schadens-Boost zu Wellenbeginn
+421069	: Erde-Schadens-Boost zu Wellenbeginn
+421070	: Wasser-Schadens-Boost zu Wellenbeginn
+421071	: Wind-Schadens-Boost zu Wellenbeginn
+421072	: Licht-Schadens-Boost zu Wellenbeginn
+421073	: Dunkel-Schadens-Boost zu Wellenbeginn
+421074	: Feuer-Stärke
+421075	: Eis-Stärke
+421076	: Blitz-Stärke
+421077	: Erde-Stärke
+421078	: Wasser-Stärke
+421079	: Wind-Stärke
+421080	: Licht-Stärke
+421081	: Dunkel-Stärke
+421083	: Resistenz gegen PVER-Senkung
+421084	: Resistenz gegen MANG-Senkung
+421085	: Resistenz gegen MVER-Senkung
+421086	: Limit-Leiste zu Wellenbeginn
+421087	: Beschwörungsleiste zu Wellenbeginn
+421088	: Limit-/Beschwörungsleisten zu Wellenbeginn
+421089	: Limit-Leiste zu Kampfbeginn
+421090	: Beschwörungsleiste zu Kampfbeginn
+421091	: Limit-/Beschwörungsleisten zu Kampfbeginn
+421092	: ATB-Leiste zu Wellenbeginn
+421093	: ATB-Leiste zu Kampfbeginn
+421094	: Angriffsstufen-Boost für andere
+421095	: Angriffsstufen-Senkung für andere
+421096	: Verteidigungsstufen-Boost für andere
+421097	: Verteidigungsstufen-Senkung für andere
+421098	: Elementarstärken-Boost für andere
+421099	: Elementarstärken-Senkung für andere
+421100	: Elementarresistenz-Boost für andere
+421101	: Elementarresistenz-Senkung für andere
+421102	: Kraftleisten-Entzug
+421103	: Dauer von Statusveränderungen bei anderen
+421104	: Dauer von positiven Effekten bei anderen
+421105	: Dauer von negativen Effekten bei anderen
+421106	: PANG und MANG
+421107	: PVER und MVER
+421108	: Füllrate der Befehlsleiste
+421109	: Leerungsrate der Befehlsleiste
+421110	: Statusveränderung zu Kampfbeginn
+421111	: PANG-Boost zu Kampfbeginn
+421112	: MANG-Boost zu Kampfbeginn
+421113	: PVER-Boost zu Kampfbeginn
+421114	: MVER-Boost zu Kampfbeginn
+421115	: Feuer-Resistenz-Boost zu Kampfbeginn
+421116	: Eis-Resistenz-Boost zu Kampfbeginn
+421117	: Blitz-Resistenz-Boost zu Kampfbeginn
+421118	: Erde-Resistenz-Boost zu Kampfbeginn
+421119	: Wasser-Resistenz-Boost zu Kampfbeginn
+421120	: Wind-Resistenz-Boost zu Kampfbeginn
+421121	: Feuer-Schadens-Boost zu Kampfbeginn
+421122	: Eis-Schadens-Boost zu Kampfbeginn
+421123	: Blitz-Schadens-Boost zu Kampfbeginn
+421124	: Erde-Schadens-Boost zu Kampfbeginn
+421125	: Wasser-Schadens-Boost zu Kampfbeginn
+421126	: Wind-Schadens-Boost zu Kampfbeginn
+421127	: Licht-Schadens-Boost zu Kampfbeginn
+421128	: Dunkel-Schadens-Boost zu Kampfbeginn
+421129	Max. KP-Senkung durch Schaden
+421130	: Füllrate der ATB-Leiste
+421131	: Heilung zu Wellenbeginn
+421132	: Schaden zu Wellenbeginn
+421133	: Heilung zu Kampfbeginn
+421134	: Schaden zu Kampfbeginn
+421135	: Elementarstärke
+421136	: Krit.-Rate
+421137	: Max. ATB-Boost
+421138	: Überschall-Leiste zu Wellenbeginn
+421139	: Überschall-Leiste zu Kampfbeginn
+421140	: Gegnerfähigkeitsstärke
+421141	: Gegnerfähigkeitsheilung
+421142	: Gegnerfähigkeitsleisten-Boost
+421143	: Gegnerfähigkeitsleiste zu Wellenbeginn
+421144	: Gegnerfähigkeitsleiste zu Kampfbeginn
+421145	: Limit-Fähigkeitsstärke
+421146	: Limit-Fähigkeitsheilung
+421147	: Limit-Break-Stärke
+421148	: Limit-Break-Heilung
+421149	: Limit-/Beschwörungs-/Gegnerfähigkeitsleisten zu Wellenbeginn
+421150	: Limit-/Beschwörungs-/Gegnerfähigkeitsleisten zu Kampfbeginn
+421151	: Schleierstärke
+421152	: Physische/magische Resistenzstärke
+421153	: KP-Zuwachsstärke
+421154	: Schwächenausnutzungsstärke
+421155	: Verstärkungsstärke
+421156	: Schadensbonus-Stärke
+421157	: Waffenboost-Stärke
+421158	: Ladezeit des Überschall-Modus
+421159	: Angriffs-Boosts/-Senkungen für andere
+421160	: Elementarstärken-Boosts/-Senkungen für andere
+421161	: Angriffs- und Elementarstärken-Boosts für andere
+421162	: Angriffs- und Elementarstärken-Senkungen für andere
+421163	: Angriffs- und Elementarstärken-Boosts/-Senkungen für andere
+421164	: Verteidigungs-Boosts/-Senkungen für andere
+421165	: Elementarresistenz-Boosts/-Senkungen für andere
+421166	: Verteidigungs- und Elementarresistenz-Boosts für andere
+421167	: Verteidigungs- und Elementarresistenz-Senkungen für andere
+421168	: Verteidigungs- und Elementarresistenz-Boosts/-Senkungen für andere
+421169	: Schwächenausnutzungs- und Waffenboost-Stärke für andere
+421170	: Schadensbonus- und Waffenboost-Stärke für andere
+421171	: Schwächenausnutzungs- und Schadensbonus-Stärke für andere
+421172	: Schwächenausnutzungs-, Schadensbonus- und Waffenboost-Stärke für andere
+421173	:  \u003csprite=\"tmp_icon\" index=71\u003e Siegelresistenz-Boost zu Wellenbeginn.
+421174	:  \u003csprite=\"tmp_icon\" index=69\u003e Siegelresistenz-Boost zu Wellenbeginn.
+421175	:  \u003csprite=\"tmp_icon\" index=67\u003e Siegelresistenz-Boost zu Wellenbeginn.
+421176	:  \u003csprite=\"tmp_icon\" index=65\u003e Siegelresistenz-Boost zu Wellenbeginn.
+421177	:  \u003csprite=\"tmp_icon\" index=73\u003e Siegelresistenz-Boost zu Wellenbeginn.
+421178	:  \u003csprite=\"tmp_icon\" index=71\u003e Siegelresistenz-Boost zu Kampfbeginn.
+421179	:  \u003csprite=\"tmp_icon\" index=69\u003e Siegelresistenz-Boost zu Kampfbeginn.
+421180	:  \u003csprite=\"tmp_icon\" index=67\u003e Siegelresistenz-Boost zu Kampfbeginn.
+421181	:  \u003csprite=\"tmp_icon\" index=65\u003e Siegelresistenz-Boost zu Kampfbeginn.
+421182	:  \u003csprite=\"tmp_icon\" index=73\u003e Siegelresistenz-Boost zu Kampfbeginn.
+421082	Resistenz gegen PANG-Senkung

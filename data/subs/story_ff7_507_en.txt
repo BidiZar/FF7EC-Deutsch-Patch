@@ -1,0 +1,14 @@
+## ff7 エンディング
+860,80,Marlene,Die Blumenfrau?,bottom
+2460,120,Barret,Whoa whoa whoa!\nWas wird aus Midgar!?,bottom
+2670,70,Barret,Das sieht übel aus!,bottom
+2750,120,Cait Sith,Ich hab alle in die Slums evakuieren lassen，\naber...,bottom
+2890,110,Cait Sith,So wie es jetzt aussieht...,bottom
+3050,120,Red XIII,Sanctus kam nicht rechtzeitig.,bottom
+3250,200,Red XIII,Meteor war zu nah. Jetzt macht Sanctus\nalles nur noch schlimmer.,bottom
+3485,85,Red XIII,Vergesst Midgar...\nDer ganze Planet steht kurz davor...,bottom
+3750,60,Tifa,Was ist das!?,bottom
+4255,65,Barret,Was ist das...?,bottom
+4390,100,Cloud,Der Lebensstrom.,bottom
+4665,60,Marlene,Er kommt.,bottom
+5840,120,,Fünfhundert Jahre später...,center

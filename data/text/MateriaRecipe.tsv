@@ -1,0 +1,201 @@
+532000210100101	Rezept: Ruina
+532000210100301	Rezept: Ruina-Hieb
+532000210200102	Rezept: Ruina (<sprite=\"tmp_icon\" index=71>Kreis)
+532000210200103	Rezept: Ruina (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000210200104	Rezept: Ruina (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000210200302	Rezept: Ruina-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000210200303	Rezept: Ruina-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000210200304	Rezept: Ruina-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000211100101	Rezept: Feuer
+532000211100301	Rezept: Feuer-Hieb
+532000211200102	Rezept: Feuer (<sprite=\"tmp_icon\" index=71>Kreis)
+532000211200103	Rezept: Feuer (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000211200104	Rezept: Feuer (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000211200302	Rezept: Feuer-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000211200303	Rezept: Feuer-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000211200304	Rezept: Feuer-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000211300101	Rezept: Feuer (Fortgeschritten)
+532000211300301	Rezept: Feuer-Hieb (Fortgeschritten)
+532000212100101	Rezept: Eis
+532000212100301	Rezept: Eis-Hieb
+532000212200102	Rezept: Eis (<sprite=\"tmp_icon\" index=71>Kreis)
+532000212200103	Rezept: Eis (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000212200104	Rezept: Eis (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000212200302	Rezept: Eis-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000212200303	Rezept: Eis-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000212200304	Rezept: Eis-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000212300101	Rezept: Eis (Fortgeschritten)
+532000212300301	Rezept: Eis-Hieb (Fortgeschritten)
+532000213100101	Rezept: Blitz
+532000213100301	Rezept: Blitz-Hieb
+532000213200102	Rezept: Blitz (<sprite=\"tmp_icon\" index=71>Kreis)
+532000213200103	Rezept: Blitz (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000213200104	Rezept: Blitz (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000213200302	Rezept: Blitz-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000213200303	Rezept: Blitz-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000213200304	Rezept: Blitz-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000213300101	Rezept: Blitz (Fortgeschritten)
+532000213300301	Rezept: Blitz-Hieb (Fortgeschritten)
+532000214100101	Rezept: Beben
+532000214100201	Rezept: Beben-Hieb
+532000214200102	Rezept: Beben (<sprite=\"tmp_icon\" index=71>Kreis)
+532000214200103	Rezept: Beben (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000214200104	Rezept: Beben (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000214200202	Rezept: Beben-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000214200203	Rezept: Beben-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000214200204	Rezept: Beben-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000214300101	Rezept: Beben (Fortgeschritten)
+532000214300201	Rezept: Beben-Hieb (Fortgeschritten)
+532000215100101	Rezept: Wasser
+532000215100201	Rezept: Wasser-Hieb
+532000215200102	Rezept: Wasser (<sprite=\"tmp_icon\" index=71>Kreis)
+532000215200103	Rezept: Wasser (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000215200104	Rezept: Wasser (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000215200202	Rezept: Wasser-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000215200203	Rezept: Wasser-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000215200204	Rezept: Wasser-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000215300101	Rezept: Wasser (Fortgeschritten)
+532000215300201	Rezept: Wasser-Hieb (Fortgeschritten)
+532000216100101	Rezept: Wind
+532000216100201	Rezept: Wind-Hieb
+532000216200102	Rezept: Wind (<sprite=\"tmp_icon\" index=71>Kreis)
+532000216200103	Rezept: Wind (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000216200104	Rezept: Wind (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000216200202	Rezept: Wind-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000216200203	Rezept: Wind-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000216200204	Rezept: Wind-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000216300101	Rezept: Wind (Fortgeschritten)
+532000216300201	Rezept: Wind-Hieb (Fortgeschritten)
+532000220000101	Rezept: Vita
+532000220300101	Rezept: Vita (Fortgeschritten)
+532000230000101	Rezept: Barriere
+532000230000201	Rezept: Manawall
+532000230000301	Rezept: Mut
+532000230000401	Rezept: Glaube
+532000240000101	Rezept: Heil-Esuna (Gift)
+532000240000201	Rezept: Heil-Esuna (Dunkelheit)
+532000240000301	Rezept: Heil-Esuna (Schweigen)
+532000240000401	Rezept: Heil-Esuna (Erschöpfung)
+532000240000501	Rezept: Heil-Esuna (Nebel)
+532000250100101	Rezept: Bio
+532000260100101	Rezept: Mutbruch
+532000260100201	Rezept: Glaubensbruch
+532000260100301	Rezept: Bresche
+532000260100401	Rezept: Manabresche
+532000260100501	Rezept: Feuerbresche
+532000260100601	Rezept: Eisbresche
+532000260100701	Rezept: Blitzbresche
+532000260100801	Rezept: Wasserbresche
+532000260100901	Rezept: Windbresche
+532000260101001	Rezept: Erdbresche
+532000260300501	Rezept: Feuerbresche (Fortgeschritten)
+532000260300601	Rezept: Eisbresche (Fortgeschritten)
+532000260300701	Rezept: Blitzbresche (Fortgeschritten)
+532000260300801	Rezept: Wasserbresche (Fortgeschritten)
+532000260300901	Rezept: Windbresche (Fortgeschritten)
+532000260301001	Rezept: Erdbresche (Fortgeschritten)
+533000210100101	Wird zur Synthese der Materia Ruina verwendet.
+533000210100301	Wird zur Synthese der Materia Ruina-Hieb verwendet.
+533000210200102	Wird zur Synthese der Materia Ruina (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000210200103	Wird zur Synthese der Materia Ruina (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000210200104	Wird zur Synthese der Materia Ruina (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000210200302	Wird zur Synthese der Materia Ruina-Hieb (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000210200303	Wird zur Synthese der Materia Ruina-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000210200304	Wird zur Synthese der Materia Ruina-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000211100101	Wird zur Synthese der Materia Feuer verwendet.
+533000211100301	Wird zur Synthese der Materia Feuer-Hieb verwendet.
+533000211100701	<color=#FF9292>[Ablauf: 6. Dez. 2024 17:59:59 PST]</color>\nWird zur Synthese der Materia Feuer verwendet.
+533000211100801	<color=#FF9292>[Ablauf: 4. Juli 2025 18:59:59 PDT]</color>\nWird zur Synthese der Materia Feuer verwendet.
+533000211200102	Wird zur Synthese der Materia Feuer (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000211200103	Wird zur Synthese der Materia Feuer (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000211200104	Wird zur Synthese der Materia Feuer (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000211200302	Wird zur Synthese der Materia Feuer-Hieb (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000211200303	Wird zur Synthese der Materia Feuer-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000211200304	Wird zur Synthese der Materia Feuer-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000211300101	Wird zur Synthese der Materia Feuer verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000211300301	Wird zur Synthese der Materia Feuer-Hieb verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000212100101	Wird zur Synthese der Materia Eis verwendet.
+533000212100301	Wird zur Synthese der Materia Eis-Hieb verwendet.
+533000212100701	<color=#FF9292>[Ablauf: 6. Dez. 2024 17:59:59 PST]</color>\nWird zur Synthese der Materia Eis verwendet.
+533000212100801	<color=#FF9292>[Ablauf: 4. Juli 2025 18:59:59 PDT]</color>\nWird zur Synthese der Materia Eis verwendet.
+533000212200102	Wird zur Synthese der Materia Eis (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000212200103	Wird zur Synthese der Materia Eis (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000212200104	Wird zur Synthese der Materia Eis (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000212200302	Wird zur Synthese der Materia Eis-Hieb (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000212200303	Wird zur Synthese der Materia Eis-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000212200304	Wird zur Synthese der Materia Eis-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000212300101	Wird zur Synthese der Materia Eis verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000212300301	Wird zur Synthese der Materia Eis-Hieb verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000213100101	Wird zur Synthese der Materia Blitz verwendet.
+533000213100301	Wird zur Synthese der Materia Blitz-Hieb verwendet.
+533000213100701	<color=#FF9292>[Ablauf: 6. Dez. 2024 17:59:59 PST]</color>\nWird zur Synthese der Materia Blitz verwendet.
+533000213100801	<color=#FF9292>[Ablauf: 4. Juli 2025 18:59:59 PDT]</color>\nWird zur Synthese der Materia Blitz verwendet.
+533000213200102	Wird zur Synthese der Materia Blitz (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000213200103	Wird zur Synthese der Materia Blitz (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000213200104	Wird zur Synthese der Materia Blitz (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000213200302	Wird zur Synthese der Materia Blitz-Hieb (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000213200303	Wird zur Synthese der Materia Blitz-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000213200304	Wird zur Synthese der Materia Blitz-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000213300101	Wird zur Synthese der Materia Blitz verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000213300301	Wird zur Synthese der Materia Blitz-Hieb verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000214100101	Wird zur Synthese der Materia Beben verwendet.
+533000214100201	Wird zur Synthese der Materia Beben-Hieb verwendet.
+533000214100701	<color=#FF9292>[Ablauf: 4. Juli 2025 18:59:59 PDT]</color>\nWird zur Synthese der Materia Beben verwendet.
+533000214200102	Wird zur Synthese der Materia Beben (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000214200103	Wird zur Synthese der Materia Beben (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000214200104	Wird zur Synthese der Materia Beben (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000214200202	Wird zur Synthese der Materia Beben-Hieb (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000214200203	Wird zur Synthese der Materia Beben-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000214200204	Wird zur Synthese der Materia Beben-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000214300101	Wird zur Synthese der Materia Beben verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000214300201	Wird zur Synthese der Materia Beben-Hieb verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000215100101	Wird zur Synthese der Materia Wasser verwendet.
+533000215100201	Wird zur Synthese der Materia Wasser-Hieb verwendet.
+533000215100701	<color=#FF9292>[Ablauf: 4. Juli 2025 18:59:59 PDT]</color>\nWird zur Synthese der Materia Wasser verwendet.
+533000215200102	Wird zur Synthese der Materia Wasser (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000215200103	Wird zur Synthese der Materia Wasser (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000215200104	Wird zur Synthese der Materia Wasser (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000215200202	Wird zur Synthese der Materia Wasser-Hieb (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000215200203	Wird zur Synthese der Materia Wasser-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000215200204	Wird zur Synthese der Materia Wasser-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000215300101	Wird zur Synthese der Materia Wasser verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000215300201	Wird zur Synthese der Materia Wasser-Hieb verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000216100101	Wird zur Synthese der Materia Wind verwendet.
+533000216100201	Wird zur Synthese der Materia Wind-Hieb verwendet.
+533000216100701	<color=#FF9292>[Ablauf: 4. Juli 2025 18:59:59 PDT]</color>\nWird zur Synthese der Materia Wind verwendet.
+533000216200102	Wird zur Synthese der Materia Wind (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000216200103	Wird zur Synthese der Materia Wind (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000216200104	Wird zur Synthese der Materia Wind (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000216200202	Wird zur Synthese der Materia Wind-Hieb (<sprite=\"tmp_icon\" index=71>Kreis) verwendet.
+533000216200203	Wird zur Synthese der Materia Wind-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck) verwendet.
+533000216200204	Wird zur Synthese der Materia Wind-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz) verwendet.
+533000216300101	Wird zur Synthese der Materia Wind verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000216300201	Wird zur Synthese der Materia Wind-Hieb verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000220000101	Wird zur Synthese der Materia Vita verwendet.
+533000220300101	Wird zur Synthese der Materia Vita verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000230000101	Wird zur Synthese der Materia Barriere verwendet.
+533000230000201	Wird zur Synthese der Materia Manawall verwendet.
+533000230000301	Wird zur Synthese der Materia Mut verwendet.
+533000230000401	Wird zur Synthese der Materia Glaube verwendet.
+533000240000101	Wird zur Synthese der Materia Heil-Esuna (Gift) verwendet.
+533000240000201	Wird zur Synthese der Materia Heil-Esuna (Dunkelheit) verwendet.
+533000240000301	Wird zur Synthese der Materia Heil-Esuna (Schweigen) verwendet.
+533000240000401	Wird zur Synthese der Materia Heil-Esuna (Erschöpfung) verwendet.
+533000240000501	Wird zur Synthese der Materia Heil-Esuna (Nebel) verwendet.
+533000250100101	Wird zur Synthese der Materia Bio verwendet.
+533000260100101	Wird zur Synthese der Materia Mutbruch verwendet.
+533000260100201	Wird zur Synthese der Materia Glaubensbruch verwendet.
+533000260100301	Wird zur Synthese der Materia Bresche verwendet.
+533000260100401	Wird zur Synthese der Materia Manabresche verwendet.
+533000260100501	Wird zur Synthese der Materia Feuerbresche verwendet.
+533000260100601	Wird zur Synthese der Materia Eisbresche verwendet.
+533000260100701	Wird zur Synthese der Materia Blitzbresche verwendet.
+533000260100801	Wird zur Synthese der Materia Wasserbresche verwendet.
+533000260100901	Wird zur Synthese der Materia Windbresche verwendet.
+533000260101001	Wird zur Synthese der Materia Erdbresche verwendet.
+533000260300501	Wird zur Synthese der Materia Feuerbresche verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000260300601	Wird zur Synthese der Materia Eisbresche verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000260300701	Wird zur Synthese der Materia Blitzbresche verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000260300801	Wird zur Synthese der Materia Wasserbresche verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000260300901	Wird zur Synthese der Materia Windbresche verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.
+533000260301001	Wird zur Synthese der Materia Erdbresche verwendet.\n5<sprite=\"tmp_icon\" index=196>-Materia bei max. Synthese-Level garantiert.

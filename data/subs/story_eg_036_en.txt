@@ -1,0 +1,23 @@
+## 4-5
+5,155,Cloud,<size=26pix>Als wir am Fluss überfallen wurden，\nkonnte ich dich nicht beschützen. Ohne Zack\nwären wir aufgeschmissen gewesen.</size>,bottom
+175,149,Cloud,Also beschloss ich，so stark zu werden wie er.,bottom
+339,171,Cloud,Indem ich ihm den Titel Schläger First Class abnehme.,bottom
+636,172,Cloud,Ich werde beweisen，dass man sich\nmit mir nicht anlegt.,bottom
+837,152,Tifa,Aber du hast mich an dem Tag doch beschützt，Cloud!\nDas musst du nicht tun!,bottom
+1004,178,Cloud,Egal，was alle sagen.\nIch muss Zack besiegen.,bottom
+1215,165,Aerith,Nicht，wenn ich dich zuerst besiege.,bottom
+1435,160,Zack,Aerith，lass mich gegen ihn kämpfen.,bottom
+1645,155,Aerith,Das ist eine Sache zwischen ihm und mir!,bottom
+1806,164,Zack,Jetzt nicht mehr. Sorry.,bottom
+2034,162,Aerith,Na schön...,bottom
+2256,147,Cloud,Du kämpfst gegen mich?,bottom
+2418,162,Zack,Ja. Triff mich nach dem Unterricht am Fluss.,bottom
+2645,155,Cloud,Okay.,bottom
+2960,150,Tifa,Herr B，bitte halten Sie sie auf!,bottom
+3130,140,Barret,Hmm...,bottom
+3285,150,Barret,Das hier kann ich nicht aufhalten，Tifa.,bottom
+3450,144,Tifa,Warum nicht?,bottom
+3609,151,Aerith,Du hast sie gehört. Es gibt nur einen Weg，\ndas zu klären.,bottom
+3775,158,Aerith,Du bist doch seine Freundin，oder?\nAlso feuer ihn an.,bottom
+3948,152,Tifa,......,bottom
+4263,157,Cloud,Ich zeig dir，was ich draufhabe.,bottom

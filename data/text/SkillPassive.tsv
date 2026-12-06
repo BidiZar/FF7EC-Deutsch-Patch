@@ -1,0 +1,153 @@
+542000000010101	KP erhöhen
+542000000010201	PANG erhöhen
+542000000010301	MANG erhöhen
+542000000010401	PVER erhöhen
+542000000010501	MVER erhöhen
+542000000010601	HEILUNG erhöhen
+542000000010801	Krit.-Stärke erhöhen
+542000000020201	Feuerstärke erhöhen
+542000000020301	Eisstärke erhöhen
+542000000020401	Blitzstärke erhöhen
+542000000020501	Erdstärke erhöhen
+542000000020601	Wasserstärke erhöhen
+542000000020701	Windstärke erhöhen
+542000000030201	Feuerresistenz erhöhen
+542000000030301	Eisresistenz erhöhen
+542000000030401	Blitzresistenz erhöhen
+542000000030501	Erdresistenz erhöhen
+542000000030601	Wasserresistenz erhöhen
+542000000030701	Windresistenz erhöhen
+542000000053101	Aufschub
+542000000120201	Feuer-Stärke +
+542000000120301	Eis-Stärke +
+542000000120401	Blitz-Stärke +
+542000000120501	Erde-Stärke +
+542000000120601	Wasser-Stärke +
+542000000120701	Wind-Stärke +
+542000000010803	Krit.-Stärke-Arkanum
+542000000011001	ANG erhöhen
+542000000011101	KP erhöhen (Alle Verbündeten)
+542000000011103	KP-erhöhen-Arkanum (Alle Verbündeten)
+542000000011201	PANG erhöhen (Alle Verbündeten)
+542000000011301	MANG erhöhen (Alle Verbündeten)
+542000000011401	PVER erhöhen (Alle Verbündeten)
+542000000011501	MVER erhöhen (Alle Verbündeten)
+542000000011901	VER erhöhen (Alle Verbündeten)
+542000000012001	ANG erhöhen (Alle Verbündeten)
+542000000020202	Feuer-Meisterschaft
+542000000020203	Flammenklingen-Arkanum
+542000000020208	Feuerstärke erhöhen (Alle Verbündeten)
+542000000020302	Eis-Meisterschaft
+542000000020303	Frostklingen-Arkanum
+542000000020305	Frostzauber-Arkanum
+542000000020307	Frostzauber-Arkanum (KP+)
+542000000020308	Eisstärke erhöhen (Alle Verbündeten)
+542000000020403	Blitzklingen-Arkanum
+542000000020405	Blitzzauber-Arkanum
+542000000020408	Blitzstärke erhöhen (Alle Verbündeten)
+542000000020503	Erdklingen-Arkanum
+542000000020508	Erdstärke erhöhen (Alle Verbündeten)
+542000000020602	Wasser-Meisterschaft
+542000000020603	Wasserklingen-Arkanum
+542000000020608	Wasserstärke erhöhen (Alle Verbündeten)
+542000000020702	Wind-Meisterschaft
+542000000020703	Windschlag-Arkanum
+542000000020707	Windzauber-Arkanum (KP+)
+542000000020708	Windstärke erhöhen (Alle Verbündeten)
+542000000021101	Ultimative phys. Unterbrechung (Alle Verbündeten)
+542000000021102	Ultimative mag. Unterbrechung (Alle Verbündeten)
+542000000021103	Vollkommene Unterbrechung (Alle Verbündeten)
+542000000021201	Ultimative Feuer-Unterbrechung (Alle Verbündeten)
+542000000021301	Ultimative Eis-Unterbrechung (Alle Verbündeten)
+542000000021401	Ultimative Blitz-Unterbrechung (Alle Verbündeten)
+542000000021501	Ultimative Erd-Unterbrechung (Alle Verbündeten)
+542000000021601	Ultimative Wasser-Unterbrechung (Alle Verbündeten)
+542000000021701	Ultimative Wind-Unterbrechung (Alle Verbündeten)
+542000000022201	ATB erhöhen (Selbst) und Feuer-Meisterschaft (Alle Verbündeten)
+542000000022301	ATB erhöhen (Selbst) und Eis-Meisterschaft (Alle Verbündeten)
+542000000022401	ATB erhöhen (Selbst) und Blitz-Meisterschaft (Alle Verbündeten)
+542000000022501	ATB erhöhen (Selbst) und Erd-Meisterschaft (Alle Verbündeten)
+542000000022701	ATB erhöhen (Selbst) und Wind-Meisterschaft (Alle Verbündeten)
+542000000023201	Heilstärke erhöhen (Selbst) und Feuer-Meisterschaft (Alle Verbündeten)
+542000000023601	Heilstärke erhöhen (Selbst) und Wasser-Meisterschaft (Alle Verbündeten)
+542000000024201	Buff- und Debuff-Verlängerung (Selbst) und Feuer-Meisterschaft (Alle Verbündeten)
+542000000024501	Buff- und Debuff-Verlängerung (Selbst) und Erd-Meisterschaft (Alle Verbündeten)
+542000000024701	Buff- und Debuff-Verlängerung (Selbst) und Wind-Meisterschaft (Alle Verbündeten)
+542000000025401	PVER erhöhen (Selbst) und Blitz-Meisterschaft (Alle Verbündeten)
+542000000025701	PVER erhöhen (Selbst) und Wind-Meisterschaft (Alle Verbündeten)
+542000000026201	Feuer/Phys.-Sur-Arkanum (Alle Verbündeten)
+542000000026202	Feuer/Mag.-Sur-Arkanum (Alle Verbündeten)
+542000000026301	Eis/Phys.-Sur-Arkanum (Alle Verbündeten)
+542000000026302	Eis/Mag.-Sur-Arkanum (Alle Verbündeten)
+542000000026401	Blitz/Phys.-Sur-Arkanum (Alle Verbündeten)
+542000000026402	Blitz/Mag.-Sur-Arkanum (Alle Verbündeten)
+542000000026502	Erde/Mag.-Sur-Arkanum (Alle Verbündeten)
+542000000026601	Wasser/Phys.-Sur-Arkanum (Alle Verbündeten)
+542000000026602	Wasser/Mag.-Sur-Arkanum (Alle Verbündeten)
+542000000026701	Wind/Phys.-Sur-Arkanum (Alle Verbündeten)
+542000000026702	Wind/Mag.-Sur-Arkanum (Alle Verbündeten)
+542000000040101	Giftresistenz erhöhen
+542000000051301	Fähigkeitsstärke erhöhen
+542000000051401	Stärke phys. Fähigkeiten erhöhen
+542000000051501	Stärke mag. Fähigkeiten erhöhen
+542000000051701	Limit-Break-Stärke erhöhen
+542000000051801	ATB-Boost
+542000000051803	ATB-Boost-Arkanum
+542000000051811	ATB-Boost (Alle Verbündeten)
+542000000051901	Buff-/Debuff-Verlängerung (Werte/Stärke/Resistenz)
+542000000051903	Buff-/Debuff-Verlängerung+ (Werte/Stärke/Resistenz)
+542000000051911	Buff-/Debuff-Verlängerung (Alle Verbündeten)
+542000000052102	Debuff-Verlängerung (Werte/Stärke/Resistenz)-Meisterschaft
+542000000052501	Meisterschaft phys. Fähigkeiten
+542000000052601	Meisterschaft mag. Fähigkeiten
+542000000053102	Aufschub-Arkanum (Alle Verbündeten)
+542000000053301	Magieschutz
+542000000053302	Physischer Schutz
+542000000053303	Physischer und Magieschutz
+542000000053601	Unterbrechungs-Meisterschaft
+542000000053602	Unterbrechungs-Arkanum (Alle Verbündeten)
+542000000053801	ATB-Boost bei Unterbrechung
+542000000053901	Regena-Boost
+542000000054201	Angriffs-Boost
+542000000054701	Verstärkte Unterbrechung (Schleier)
+542000000054901	ATB-Boost in der Stream-Phase
+542000000055401	Unterbrechung – Schwäche ausnutzen
+542000000056401	Verteidigungs-Boost
+542000000057701	Hast-Boost
+542000000057901	Massenunterbrechung (Alle Verbündeten)
+542000000058201	Angriffs-Boost (Alle Verbündeten)
+542000000059901	KP-Zuwachs-Boost
+542000000060301	Hast-Boost in der Stream-Phase
+542000000060801	Elementarstärke-Arkanum (Alle Verbündeten)
+542000000060901	KP-Zuwachs-Boost in der Stream-Phase
+542000000061601	Waffen-Boost bei Unterbrechung (Alle Verbündeten)
+542000000062201	Fähigkeitsstärke erhöhen (Alle Verbündeten)
+542000000062301	Unterbrechung für ATB-Ersparnis
+542000000062501	Verstärkte Heilung in der Stream-Phase
+542000000062701	Glückliche Unterbrechung
+542000000062801	Stärke von Beschwörungsfähigkeiten erhöhen (Alle Verbündeten)
+542000000062901	Phys.-Resistenz-Boost in der Stream-Phase
+542000000063001	Mag.-Resistenz-Boost in der Stream-Phase
+542000000063501	Schadensbonus bei Unterbrechung (Alle Verbündeten)
+542000000063701	Schleier-Boost in der Stream-Phase (Alle Verbündeten)
+542000000064201	Buff-/Debuff-Verlängerungs-Arkanum (Alle Verbündeten)
+542000000064301	Beleben-Boost (Alle Verbündeten)
+542000000064801	Elementar-Meisterschaft
+542000000065301	VER-erhöhen-Arkanum (Alle Verbündeten)
+542000000065401	Resistenz gg. VER-Debuffs erhöhen (Alle Verbündeten)
+542000000065501	Regena-Boost in der Stream-Phase (Alle Verbündeten)
+542000000066001	Beschwörungsfähigkeits-Arkanum (Alle Verbündeten)
+542000000066501	Wundersame Gruppenunterbrechung
+542000000112101	Max. ATB erhöht
+542000000120801	Alle Elementarstärken +
+542000000151101	Stärke phys./mag. Fähigkeiten +
+542000000151301	Stärke mag. Fähigkeiten +
+542000000161101	Phys./Mag. Stärke + gg. Beschwörungen
+542000000161201	Phys./Mag. Stärke + gg. Vierbeiner
+542000000161301	Phys./Mag. Stärke + gg. Humanoide
+542000000161401	Phys./Mag. Stärke + gg. Landwesen
+542000000161501	Phys./Mag. Stärke + gg. Maschinen
+542000000161601	Phys./Mag. Stärke + gg. Geflügelte
+542000000161701	Phys./Mag. Stärke + gg. Luftwesen
+542000000162001	Phys./Mag. Stärke + gg. Weapons (Große Jagd)
+542000000170101	LB-Stärke +

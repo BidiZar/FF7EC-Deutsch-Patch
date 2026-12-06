@@ -1,0 +1,16 @@
+## FF7AC_7
+680,100,Rufus,Sag mal，Kadaj. Ich habe eine Frage an dich.,bottom
+800,100,Kadaj,Ich habe eine Antwort.,bottom
+910,160,Rufus,Du sagtest mir...du bräuchtest Jenova-Zellen，\num wieder vollständig zu sein，richtig?,bottom
+1070,80,Rufus,Was meintest du damit?,bottom
+1180,150,Kadaj,Ihn. Er kommt zurück.,bottom
+1370,60,Rufus,...Sephiroth.,bottom
+1445,185,Kadaj,Solange es dich gibt，\nwerden die Albträume immer wiederkehren.,bottom
+1665,215,Rufus,Der Lebensstrom fließt durch unsere Welt，\nstets zwischen der Grenze von Leben und Tod. ,bottom
+1890,185,Rufus,Wenn dieser Kreislauf die Wahrheit des Lebens ist，\ndann wird sich auch die Geschichte unweigerlich wiederholen. ,bottom
+2095,175,Rufus,Nur zu，bring deine Jenovas und Sephiroths;\nstifte Unruhe，so viel du willst.,bottom
+2290,245,Rufus,Wir tun，was das Leben gebietet，das versprechen wir，\nwir lassen dich nicht gewinnen und halten dich auf.,bottom
+2560,165,Kadaj,Bitte，Sir... Ist das Ihre Ausrede dafür，\nselbst hinter Mutter her zu sein?,bottom
+2740,60,Kadaj,Sie scheinen es nicht sehr zu bereuen.,bottom
+2820,175,Rufus,Bereuen? Ehrlich gesagt macht es mir sogar Spaß.,bottom
+3170,180,Kadaj,Gut. Dann machen wir dem Ganzen ein Ende.,bottom

@@ -1,0 +1,7 @@
+## END2
+131,30,Sephiroth,Warte.,bottom
+360,25,Cloud,Was?,bottom
+590,30,Sephiroth,Zurück.,bottom
+765,25,Sicherheitsmann,Hier entlang!,bottom
+860,70,Sephiroth,Du wolltest doch ein Held sein.,bottom
+1020,30,Cloud,Hätte ich bloß nichts gesagt.,bottom

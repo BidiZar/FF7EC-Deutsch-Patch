@@ -1,0 +1,34 @@
+## END2
+20,210,<i>Barret</i>,<i>Also gut. Wo wir schon Zeit haben，willst du uns \nnicht von dir und deinem Kumpel Sephiroth erzählen?</i>,bottom
+215,105,<i>Cloud</i>,<i>Klar...wenn es Tifa nichts ausmacht.</i>,bottom
+318,107,<i>Tifa</i>,<i>Mir? Ja，kein Problem. Schon okay.</i>,bottom
+500,110,<i>Cloud</i>,<i>Es fing vor fünf Jahren an. Ich war damals sechzehn.</i>,bottom
+600,200,<i>Cloud</i>,<i>Damals gab es kaum Arbeit für SOLDATen─und \ndas bisschen war todlangweilig. Mein Herz war nicht dabei.</i>,bottom
+810,100,<i>Cloud</i>,<i>Dann kam aus dem Nichts der Auftrag meines Lebens.</i>,bottom
+920,80,<i>Cloud</i>,<i>Eine Mission mit Sephiroth.</i>,bottom
+1010,90,<i>Cloud</i>,<i>Ich konnte mein Glück kaum fassen...</i>,bottom
+1445,55,Cloud,Ganz schön was runter，was?,bottom
+1600,70,Cloud,Hey，Mann. Geht's dir besser?,bottom
+1710,48,Sicherheitsmann,Geht schon...,bottom
+1780,48,Cloud,Siehst aber nicht so aus.,bottom
+1917,91,Cloud,Würde gern helfen，aber mir wird nie schlecht. Sorry，Mann.,bottom
+2113,37,Cloud,Bereit?,bottom
+2168,42,Sicherheitsmann,Ja，klar...,bottom
+2775,70,Sephiroth,Hey. Reiß dich zusammen.,bottom
+2870,86,Cloud,Sorry... Geht nicht.,bottom
+2990,45,Sephiroth,Kinder...,bottom
+3132,40,Cloud,Sag mal...,bottom
+3170,71,Cloud,Ich würde <i>irgendwann</i> gern über die Mission informiert werden.,bottom
+3280,111,Cloud,Denn wenn's wieder so ein Turks-Job ist，\nkannst du mich gleich hier rauslassen.,bottom
+3419,40,Sephiroth,Ach ja?,bottom
+3503,162,Cloud,Endlich 1st Class，und was machen sie? \nWaffenstillstand mit Wutai. Weg ist meine Chance auf Ruhm.,bottom
+3700,77,Cloud,Ich bin nicht zu SOLDAT，um Laufbursche zu sein.,bottom
+3793,82,Cloud,Ich wollte ein Held werden wie du.,bottom
+3950,99,Sephiroth,Nun，unsere Mission ist die Inspektion eines maroden Reaktors.,bottom
+4135,75,Sephiroth,Wieder so ein Turks-Job.,bottom
+4330,113,Cloud,Ugh，na gut... Job ist Job，schätze ich.,bottom
+4498,34,Cloud,Wo ist er?,bottom
+4610,41,Sephiroth,Nibelheim.,bottom
+4735,65,Cloud,Nibelheim? Da bin ich aufgewachsen.,bottom
+4880,45,Fahrer,Monster direkt vor uns!,bottom
+5080,34,Sephiroth,Los.,bottom

@@ -1,0 +1,15 @@
+## 宝条とルクレツィア回想
+125,165,Lucrecia,Vincent...\nDu kommst bald hier raus.,bottom
+590,225,Lucrecia,Hm...? Was ist nur los mit mir in letzter Zeit?\nVielleicht arbeite ich zu viel.,bottom
+920,155,Hojo,Hah! Ich dachte doch，ich hätte hier unten eine Ratte gehört.,bottom
+1095,180,Hojo,Und was glauben Sie，tun Sie da mit\nmeinem gescheiterten Experiment?,bottom
+1280,65,Lucrecia,...!\nRaus!,bottom
+1346,106,Hojo,Ruhe!\nHier gebe ich die Befehle!,bottom
+1920,125,Hojo,Ahh... Omega? Und Chaos?,bottom
+2180,170,Hojo,Verstehe...\nNoch ein Experiment?,bottom
+2420,195,Hojo,Sie benutzen dieses prächtige Exemplar，um Ihre\nThese abzuschließen，nicht wahr，Doktor?,bottom
+2616,44,Lucrecia,Nein! Sie irren sich!,bottom
+2680,220,Hojo,Tue ich das? Einmal Wissenschaftler，immer Wissenschaftler，\nmuss ich sagen.,bottom
+2935,275,Hojo,Wie glücklich dieser Kerl sein muss. Er hilft seiner\nGeliebten，selbst während er schon verrottet.,bottom
+3248,242,Hojo,Hah! Bwah ha ha ha ha ha!,bottom
+3700,230,Lucrecia,Nein. Das ist kein Experiment...\nEs ist...,bottom

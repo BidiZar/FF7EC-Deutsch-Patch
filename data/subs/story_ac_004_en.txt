@@ -1,0 +1,6 @@
+## FF7AC_4
+1160,40,Marlene,Tifa!,bottom
+2055,85,Loz,Sie ist nicht hier.,bottom
+2165,85,Loz,Ich weine nicht!,bottom
+2270,95,Loz,Nein，ich mach das. Ich bringe das Mädchen.,bottom
+2500,60,Loz,Wo waren wir?,bottom

@@ -1,0 +1,22 @@
+## ルクレツィアとグリモアの死
+160,50,Lucrecia,Ist das der Ort，von dem Sie sprachen?,bottom
+290,160,Grimoire,Ja. Tief in dieser Grotte soll\nChaos erwachen.,bottom
+490,40,Grimoire,Warten Sie!,bottom
+590,60,Lucrecia,Kommen Sie，Dr. Valentine!,bottom
+710,65,Grimoire,Die Quelle läuft uns nicht weg.,bottom
+965,90,Grimoire,Finden Sie nicht，dass Sie die Dinge\nein wenig überstürzen?,bottom
+1105,40,Lucrecia,Und warum nicht?,bottom
+1150,135,Lucrecia,All die Leute bei Shinra，die über meine These\ngelacht haben...ich muss ihnen das Gegenteil beweisen!,bottom
+1335,78,Grimoire,Mit Überstürzen kommen Sie nicht weiter，\nDoktor.,bottom
+1945,30,Lucrecia,Hm...?,bottom
+2020,50,Grimoire,Vorsicht!,bottom
+2390,35,Lucrecia,Alles in Ordnung，Dr. Valentine!?,bottom
+2455,100,Grimoire,Mir geht's gut.,bottom
+2590,50,Grimoire,Mir geht's...,bottom
+3010,40,Lucrecia,Dr. Valentine!,bottom
+3080,175,Grimoire,Sagen Sie meinem Sohn，dass es mir leidtut...,bottom
+3310,85,Lucrecia,Dr. Valentine!\nDr. Valentine!,bottom
+3425,225,Grimoire,Meine Zeit ist gekommen，\nzum Lebensstrom zurückzukehren...,bottom
+3770,50,Lucrecia,Nein!,bottom
+3855,256,Lucrecia,Nein! Kommen Sie zurück! Warum mussten Sie\nvergehen!? Warum nur...,bottom
+4160,210,Shelke,Es ist gut.\nEr ist einfach zum Planeten zurückgekehrt.,bottom

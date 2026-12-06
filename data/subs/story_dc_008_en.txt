@@ -1,0 +1,22 @@
+## オメガレポート
+490,55,Cid,Was zum...? Sind wir etwa—,bottom
+550,35,Yuffie,Was? Was?,bottom
+630,95,,So wie wir zum Planeten zurückkehren，wenn\nunser Lebenslicht erloschen ist...,bottom
+780,50,,...kehrt der Planet...,bottom
+860,60,,...in den Kosmos zurück，wenn seine\nZeit gekommen ist.,bottom
+1130,60,,Alles，was eine feste Gestalt hat...,bottom
+1205,110,,...wird eines Tages aufhören zu existieren.,bottom
+1370,80,,Das gilt auch für diese Welt.,bottom
+1555,105,,Bevor er seinen letzten Atemzug tut...,bottom
+1710,60,,...werden die reinen Lebensströme，die frei\nunter seiner Kruste fließen...,bottom
+1795,75,,...zu einem einzigen vereint...,bottom
+2020,105,,...durch Omega—,bottom
+2160,120,,—die ultimative Lebensform.,bottom
+2360,100,,Sein Zweck: alles Leben zu sammeln，\nbewusstes und anderes...,bottom
+2510,90,,...und es ins Sternenmeer zu führen....,bottom
+2625,70,,...wo es eine fabelhafte Reise\nantreten wird...,bottom
+2800,160,,...auf einem nie beschrittenen Weg.,bottom
+3055,40,,Doch...,bottom
+3175,90,,...wenn Omega das Leben von diesem\nPlaneten genommen hat...,bottom
+3290,55,,...bleibt nur eine leere Hülle zurück...,bottom
+3370,75,,...dazu bestimmt，still in der grenzenlosen\nLeere des Alls zu sterben.,bottom

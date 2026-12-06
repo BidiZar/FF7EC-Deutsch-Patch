@@ -1,0 +1,92 @@
+544000000000101	PANG +
+544000000000102	PVER +
+544000000000103	MANG +
+544000000000104	MVER +
+544000000000201	PANG -
+544000000000202	PVER -
+544000000000203	MANG -
+544000000000204	MVER -
+544000000000301	Phys.-Resistenz +
+544000000000302	Mag.-Resistenz +
+544000000000401	Phys.-Resistenz -
+544000000000402	Mag.-Resistenz -
+544000000000501	Feuer-Stärke +
+544000000000502	Eis-Stärke +
+544000000000503	Blitz-Stärke +
+544000000000504	Erde-Stärke +
+544000000000505	Wasser-Stärke +
+544000000000506	Wind-Stärke +
+544000000000507	Blitz-Stärke +
+544000000000508	Dunkel-Stärke +
+544000000000601	Feuer-Resistenz +
+544000000000602	Eis-Resistenz +
+544000000000604	Erde-Resistenz +
+544000000000605	Wasser-Resistenz +
+544000000000606	Wind-Resistenz +
+544000000000608	Dunkel-Resistenz +
+544000000000701	Feuer-Stärke -
+544000000000702	Eis-Stärke -
+544000000000703	Blitz-Stärke -
+544000000000704	Erde-Stärke -
+544000000000705	Wasser-Stärke -
+544000000000706	Wind-Stärke -
+544000000000707	Blitz-Stärke -
+544000000000708	Dunkel-Stärke -
+544000000000801	Feuer-Resistenz -
+544000000000802	Eis-Resistenz -
+544000000000803	Blitz-Resistenz -
+544000000000804	Erde-Resistenz -
+544000000000805	Wasser-Resistenz -
+544000000000806	Wind-Resistenz -
+544000000000807	Blitz-Resistenz -
+544000000000808	Dunkel-Resistenz -
+544000000000901	PANG-Senkung-Resistenz +
+544000000000902	PVER-Senkung-Resistenz +
+544000000000903	MANG-Senkung-Resistenz +
+544000000000904	MVER-Senkung-Resistenz +
+544000000000603	Blitz-Resistenz +
+544000000000607	Blitz-Resistenz +
+544000000001106	Immunität gegen PVER-Senkung
+544000000001138	Immunität gegen Senkung der Eis-Resistenz
+544000000001136	Immunität gegen Senkung der Dunkel-Stärke
+544000000001129	Immunität gegen Senkung der Feuer-Stärke
+544000000001143	Immunität gegen Senkung der Licht-Resistenz
+544000000001101	Immunität gegen PANG-Boost
+544000000001122	Immunität gegen Erhöhung der Eis-Resistenz
+544000000001142	Immunität gegen Senkung der Wind-Resistenz
+544000000001111	Immunität gegen Senkung der physische Resistenz
+544000000001132	Immunität gegen Senkung der Erde-Stärke
+544000000001141	Immunität gegen Senkung der Wasser-Resistenz
+544000000001114	Immunität gegen Erhöhung der Eis-Stärke
+544000000001123	Immunität gegen Erhöhung der Blitz-Resistenz
+544000000001140	Immunität gegen Senkung der Erde-Resistenz
+544000000001124	Immunität gegen Erhöhung der Erde-Resistenz
+544000000001110	Immunität gegen Erhöhung der magische Resistenz
+544000000001117	Immunität gegen Erhöhung der Wasser-Stärke
+544000000001134	Immunität gegen Senkung der Wind-Stärke
+544000000001125	Immunität gegen Erhöhung der Wasser-Resistenz
+544000000001144	Immunität gegen Senkung der Dunkel-Resistenz
+544000000001130	Immunität gegen Senkung der Eis-Stärke
+544000000001105	Immunität gegen PANG-Senkung
+544000000001116	Immunität gegen Erhöhung der Erde-Stärke
+544000000001128	Immunität gegen Erhöhung der Dunkel-Resistenz
+544000000001139	Immunität gegen Senkung der Blitz-Resistenz
+544000000001127	Immunität gegen Erhöhung der Licht-Resistenz
+544000000001104	Immunität gegen MVER-Boost
+544000000001118	Immunität gegen Erhöhung der Wind-Stärke
+544000000001103	Immunität gegen MANG-Boost
+544000000001137	Immunität gegen Senkung der Feuer-Resistenz
+544000000001121	Immunität gegen Erhöhung der Feuer-Resistenz
+544000000001112	Immunität gegen Senkung der magische Resistenz
+544000000001109	Immunität gegen Erhöhung der physische Resistenz
+544000000001119	Immunität gegen Erhöhung der Licht-Stärke
+544000000001120	Immunität gegen Erhöhung der Dunkel-Stärke
+544000000001113	Immunität gegen Erhöhung der Feuer-Stärke
+544000000001126	Immunität gegen Erhöhung der Wind-Resistenz
+544000000001133	Immunität gegen Senkung der Wasser-Stärke
+544000000001108	Immunität gegen MVER-Senkung
+544000000001115	Immunität gegen Erhöhung der Blitz-Stärke
+544000000001131	Immunität gegen Senkung der Blitz-Stärke
+544000000001102	Immunität gegen PVER-Boost
+544000000001135	Immunität gegen Senkung der Licht-Stärke
+544000000001107	Immunität gegen MANG-Senkung

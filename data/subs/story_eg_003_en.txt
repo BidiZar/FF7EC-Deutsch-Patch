@@ -1,0 +1,10 @@
+## 1-4
+25,150,,<size=26pix>Mit allerlei Fragen im Kopf\nmachst du dich durch das Einkaufsviertel\nauf den Heimweg.</size>,bottom
+190,165,Tifa,Oh，hey!\nBist du einkaufen?,bottom
+390,145,,Jemand ruft dich von hinten，\nund du drehst dich um und siehst Tifa.,bottom
+550,155,,Du nickst und fragst Tifa，was sie vorhat.,bottom
+720,150,Tifa,Meine Familie betreibt das Café da drüben，\ndas Seventh Bliss.,bottom
+885,155,Tifa,Schau doch mal vorbei.\nUnser Kaffee ist richtig gut.,bottom
+1055,165,Tifa,Herr B kommt ständig mit seiner Tochter\nMarlene vorbei.,bottom
+1320,155,Tifa,<size=26pix>Tut mir leid，dass dein erster Tag so hart war.\nIch weiß，manche Schüler können\nein bisschen widerspenstig sein.</size>,bottom
+1490,165,Tifa,Ehrlich，ich werde nie verstehen，\nwarum sie so gern kämpfen.,bottom

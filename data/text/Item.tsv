@@ -1,0 +1,1397 @@
+500000000000002	Blauer Kristall
+501000000000001	Seltenes Erz, das für Ziehungen und den Kauf bestimmter seltener Gegenstände benötigt wird.
+501000000000002	Seltenes Erz, das anstelle roter Kristalle\nfür Ziehungen und den Kauf bestimmter seltener Gegenstände verwendet werden kann.\n(Ein Ersatz ist nicht in allen Fällen möglich.)
+551000000000014	Waffenmedaille
+551000000000017	Siegesziehungs-Ticket
+551000000000018	Silber-Siegesziehungs-Ticket
+551000000000019	Gold-Siegesziehungs-Ticket
+551000000000033	Siegesziehungs-Ticket
+551000000000034	Silber-Siegesziehungs-Ticket
+551000000000035	Gold-Siegesziehungs-Ticket
+551000000000039	Siegesziehungs-Ticket
+551000000000040	Silber-Siegesziehungs-Ticket
+551000000000041	Gold-Siegesziehungs-Ticket
+551000000020004	Ausdauer-Pass
+551000000100030	Premium-Ziehungsticket
+551000001001001	Panzerschwert-Teile
+551000001020002	Panzerschwert-Origin-Teile
+551000001020033	Panzerschwert-Origin-Teile
+551000001056022	Teile Aufblasbares Panzerschwert
+551000002020051	Siegesziehungs-Ticket
+551000002020052	Silber-Siegesziehungs-Ticket
+551000002020053	Gold-Siegesziehungs-Ticket
+551000002020061	Siegesziehungs-Ticket
+551000002020062	Silber-Siegesziehungs-Ticket
+551000002020063	Gold-Siegesziehungs-Ticket
+551000002020071	Siegesziehungs-Ticket
+551000002020072	Silber-Siegesziehungs-Ticket
+551000002020073	Gold-Siegesziehungs-Ticket
+551000002020081	Siegesziehungs-Ticket
+551000002020082	Silber-Siegesziehungs-Ticket
+551000002020083	Gold-Siegesziehungs-Ticket
+551000002020091	Siegesziehungs-Ticket
+551000002020092	Silber-Siegesziehungs-Ticket
+551000002020093	Gold-Siegesziehungs-Ticket
+551000002020101	Siegesziehungs-Ticket
+551000002020102	Silber-Siegesziehungs-Ticket
+551000002020103	Gold-Siegesziehungs-Ticket
+551000002020121	Siegesziehungs-Ticket
+551000002020122	Silber-Siegesziehungs-Ticket
+551000002020123	Gold-Siegesziehungs-Ticket
+551000002020131	Siegesziehungs-Ticket
+551000002020132	Silber-Siegesziehungs-Ticket
+551000002020133	Gold-Siegesziehungs-Ticket
+551000002020141	Siegesziehungs-Ticket
+551000002020142	Silber-Siegesziehungs-Ticket
+551000002020143	Gold-Siegesziehungs-Ticket
+551000002020151	Siegesziehungs-Ticket
+551000002020153	Gold-Siegesziehungs-Ticket
+551000002020161	Siegesziehungs-Ticket
+551000002020162	Silber-Siegesziehungs-Ticket
+551000002020163	Gold-Siegesziehungs-Ticket
+551000002020171	Siegesziehungs-Ticket
+551000002020172	Silber-Siegesziehungs-Ticket
+551000002020173	Gold-Siegesziehungs-Ticket
+551000002020181	Siegesziehungs-Ticket
+551000002020182	Silber-Siegesziehungs-Ticket
+551000002020183	Gold-Siegesziehungs-Ticket
+551000002020191	Siegesziehungs-Ticket
+551000002020192	Silber-Siegesziehungs-Ticket
+551000002020193	Gold-Siegesziehungs-Ticket
+551000002020201	Siegesziehungs-Ticket
+551000002020202	Silber-Siegesziehungs-Ticket
+551000002020203	Gold-Siegesziehungs-Ticket
+551000002020221	Siegesziehungs-Ticket
+551000002020222	Silber-Siegesziehungs-Ticket
+551000002020223	Gold-Siegesziehungs-Ticket
+551000002020231	Siegesziehungs-Ticket
+551000002020232	Silber-Siegesziehungs-Ticket
+551000002020233	Gold-Siegesziehungs-Ticket
+551000002020241	Siegesziehungs-Ticket
+551000002020242	Silber-Siegesziehungs-Ticket
+551000002020243	Gold-Siegesziehungs-Ticket
+551000002020251	Siegesziehungs-Ticket
+551000002020252	Silber-Siegesziehungs-Ticket
+551000002020253	Gold-Siegesziehungs-Ticket
+551000002020261	Siegesziehungs-Ticket
+551000002020262	Silber-Siegesziehungs-Ticket
+551000002020263	Gold-Siegesziehungs-Ticket
+551000002020271	Siegesziehungs-Ticket
+551000002020272	Silber-Siegesziehungs-Ticket
+551000002020273	Gold-Siegesziehungs-Ticket
+551000002020281	Siegesziehungs-Ticket
+551000002020282	Silber-Siegesziehungs-Ticket
+551000002020283	Gold-Siegesziehungs-Ticket
+551000002020291	Siegesziehungs-Ticket
+551000002020292	Silber-Siegesziehungs-Ticket
+551000002020293	Gold-Siegesziehungs-Ticket
+551000002020301	Siegesziehungs-Ticket
+551000002020302	Silber-Siegesziehungs-Ticket
+551000002020303	Gold-Siegesziehungs-Ticket
+551000002020321	Siegesziehungs-Ticket
+551000002020322	Silber-Siegesziehungs-Ticket
+551000002020323	Gold-Siegesziehungs-Ticket
+551000002020331	Siegesziehungs-Ticket
+551000002020332	Silber-Siegesziehungs-Ticket
+551000002020333	Gold-Siegesziehungs-Ticket
+551000002020341	Siegesziehungs-Ticket
+551000002020342	Silber-Siegesziehungs-Ticket
+551000002020343	Gold-Siegesziehungs-Ticket
+551000002020351	Siegesziehungs-Ticket
+551000002020352	Silber-Siegesziehungs-Ticket
+551000002020353	Gold-Siegesziehungs-Ticket
+551000002020361	Siegesziehungs-Ticket
+551000002020362	Silber-Siegesziehungs-Ticket
+551000002020363	Gold-Siegesziehungs-Ticket
+552000000000001	Wird zum Verstärken von Waffen, zum Kauf von Gegenständen usw. verwendet.
+552000000000002	Wird zum Erhöhen der Seltenheit einer Waffe verwendet.
+552000000000003	Schaltet einen Knoten im Charakterstrom frei.
+552000000000004	Schaltet einen Knoten im Beschwörungsstrom frei.
+552000000000005	Wird beim Betreten eines Criterion-Dungeons verwendet.
+552000000000009	Kann gegen einen Dungeon-Schlüssel eingetauscht werden.
+552000000000010	Kann im <command_color=common_03>Tausch „Chocobo“</color> gegen Gegenstände eingetauscht werden.
+552000000000012	Kann im <command_color=common_03>Medaillentausch</color> gegen Gegenstände eingetauscht werden.
+552000000000013	Kann im <command_color=common_03>Koop-Medaillentausch</color> gegen Gegenstände eingetauscht werden.
+552000000000014	Kann im <command_color=common_03>Medaillentausch</color> gegen Artikel eingetauscht werden.
+552000000000017	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000000000018	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000000000019	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000000000020	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000021	Kann im <command_color=common_03>Tausch „Gear“</color> gegen Gegenstände eingetauscht werden.\n\n*Manche Ausrüstung, etwa aus der Story, kann eventuell nicht eingetauscht werden.\nDas Tauschangebot findest du im Ausrüstungstausch.
+552000000000022	Kann im <command_color=common_03>Tausch „Weapon“</color> gegen Gegenstände eingetauscht werden.\n\n*Manche Waffen, etwa die aktuell im Fokus stehenden, können eventuell nicht eingetauscht werden.\nDas Tauschangebot findest du im Waffentausch.
+552000000000023	Wird zum Erhöhen der Waffenseltenheit benötigt.
+552000000000024	Kann im <command_color=common_03>Tausch „Yellow Mega Watermelon“</color> gegen Gegenstände eingetauscht werden.
+552000000000025	Kann im <command_color=common_03>Verstärkungstausch</color> gegen Gegenstände eingetauscht werden.
+552000000000026	Kann im <command_color=common_03>Verstärkungstausch</color> gegen Gegenstände eingetauscht werden.
+552000000000027	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000028	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000029	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000030	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000031	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000032	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000033	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000000000034	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000000000035	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000000000036	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000037	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000038	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000039	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000000000040	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000000000041	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000000000042	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000043	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000044	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000045	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000048	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000000049	Kann im <command_color=common_03>Gildentausch</color> gegen Gegenstände eingetauscht werden.
+552000000000050	Kann im <command_color=common_03>Gildentausch</color> gegen Gegenstände eingetauscht werden.
+552000000000052	Kann im <command_color=common_03>Tausch „Minor Guild Medal“</color> gegen Gegenstände eingetauscht werden.
+552000000000053	Kann im <command_color=common_03>Verstärkungstausch</color> gegen Gegnerfähigkeits-Erinnerungen eingetauscht werden.
+552000000000054	Kann im <command_color=common_03>Medaillentausch</color> gegen Artikel eingetauscht werden.
+552000000001001	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Cloud zu erhöhen</color>.
+552000000001002	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Barret zu erhöhen</color>.
+552000000001003	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Tifa zu erhöhen</color>.
+552000000001004	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Aerith zu erhöhen</color>.
+552000000001005	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Red XIII zu erhöhen</color>.
+552000000001006	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Yuffie zu erhöhen</color>.
+552000000001007	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Cait Sith zu erhöhen</color>.
+552000000001008	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Vincent zu erhöhen</color>.
+552000000001009	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Cid zu erhöhen</color>.
+552000000001020	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Zack zu erhöhen</color>.
+552000000001049	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Sephiroth zu erhöhen</color>.
+552000000001050	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Glenn zu erhöhen</color>.
+552000000001051	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Matt zu erhöhen</color>.
+552000000001052	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Lucia zu erhöhen</color>.
+552000000001056	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Angeal zu erhöhen</color>.
+552000000001060	Wird zum Erhöhen der Waffenseltenheit benötigt.\nKann verwendet werden, um <command_color=common_03>die Seltenheit der Waffen von Sephiroth (Original) zu erhöhen</color>.
+552000000002001	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Cloud</color> frei.
+552000000002002	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Barret</color> frei.
+552000000002003	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Tifa</color> frei.
+552000000002004	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Aerith</color> frei.
+552000000002005	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Red XIII</color> frei.
+552000000002006	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Yuffie</color> frei.
+552000000002007	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Cait Sith</color> frei.
+552000000002008	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Vincent</color> frei.
+552000000002009	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Cid</color> frei.
+552000000002020	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Zack</color> frei.
+552000000002049	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Sephiroth</color> frei.
+552000000002050	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Glenn</color> frei.
+552000000002051	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Matt</color> frei.
+552000000002052	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Lucia</color> frei.
+552000000002056	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Angeal</color> frei.
+552000000002060	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Sephiroth (Original)</color> frei.
+552000000002101	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Cloud</color> frei.
+552000000002102	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Barret</color> frei.
+552000000002103	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Tifa</color> frei.
+552000000002104	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Aerith</color> frei.
+552000000002105	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Red XIII</color> frei.
+552000000002106	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Yuffie</color> frei.
+552000000002107	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Cait Sith</color> frei.
+552000000002108	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Vincent</color> frei.
+552000000002109	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Cid</color> frei.
+552000000002120	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Zack</color> frei.
+552000000002149	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Sephiroth</color> frei.
+552000000002150	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Glenn</color> frei.
+552000000002151	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Matt</color> frei.
+552000000002152	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Lucia</color> frei.
+552000000002156	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Angeal</color> frei.
+552000000002160	Schaltet Knoten im <command_color=common_03>Charakter-Stream von Sephiroth (Original)</color> frei.
+552000000003001	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Ifrit</color> frei.
+552000000003002	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Shiva</color> frei.
+552000000003003	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Leviathan</color> frei.
+552000000003006	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Ramuh</color> frei.
+552000000003007	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Bahamut</color> frei.
+552000000003011	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Titan</color> frei.
+552000000003012	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Odin</color> frei.
+552000000003051	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Ifrit & Bahamut</color> frei.
+552000000003052	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Shiva & Ramuh</color> frei.
+552000000003053	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Leviathan & Bahamut</color> frei.
+552000000003101	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Ifrit</color> frei.
+552000000003102	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Shiva</color> frei.
+552000000003103	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Leviathan</color> frei.
+552000000003106	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Ramuh</color> frei.
+552000000003107	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Bahamut</color> frei.
+552000000003111	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Titan</color> frei.
+552000000003112	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Odin</color> frei.
+552000000003151	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Ifrit & Bahamut</color> frei.
+552000000003152	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Shiva & Ramuh</color> frei.
+552000000003153	Schaltet Knoten im <command_color=common_03>Beschwörungs-Stream von Leviathan & Bahamut</color> frei.
+552000000004001	Wird zum Verstärken von Materia verwendet.
+552000000004002	Wird zum Verstärken von Materia verwendet.
+552000000004003	Wird zum Verstärken von Materia verwendet.
+552000000005011	Wird zur Synthese von Materia verwendet.
+552000000005012	Wird zur Synthese von Materia verwendet.
+552000000005021	Wird zur Synthese von Materia verwendet.
+552000000005022	Wird zur Synthese von Materia verwendet.
+552000000005031	Wird zur Synthese von Materia verwendet.
+552000000005032	Wird zur Synthese von Materia verwendet.
+552000000005041	Wird zur Synthese von Materia verwendet.
+552000000005042	Wird zur Synthese von Materia verwendet.
+552000000005051	Wird zur Synthese von Materia verwendet.
+552000000005052	Wird zur Synthese von Materia verwendet.
+552000000005061	Wird zur Synthese von Materia verwendet.
+552000000005062	Wird zur Synthese von Materia verwendet.
+552000000005091	Wird zur Synthese von Materia verwendet.
+552000000005092	Wird zur Synthese von Materia verwendet.
+552000000005111	Wird zur Synthese von Materia mit <command_color=common_03>Magie-Attribut</color> verwendet.
+552000000005112	Wird zur Synthese von Materia mit <command_color=common_03>Magie-Attribut</color> verwendet.
+552000000005121	Wird zur Synthese von Materia mit <command_color=common_03>physischem Attribut</color> verwendet.
+552000000005122	Wird zur Synthese von Materia mit <command_color=common_03>physischem Attribut</color> verwendet.
+552000000006001	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006002	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006003	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006004	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006005	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006006	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006007	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006008	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006009	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006010	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006011	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006012	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000006013	Wird bei der Synthese verwendet, um <command_color=common_03>die Materia-Erschaffung zu beeinflussen</color>.
+552000000008001	Verkürzt die Synthesezeit um <command_color=common_03>eine Stunde</color>.
+552000000009001	Wird zum Aufleveln einer Waffe verwendet.
+552000000009002	Wird zum Aufleveln einer Waffe verwendet.
+552000000009003	Wird zum Aufleveln einer Waffe verwendet.
+552000000010011	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010012	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010013	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010021	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010022	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010023	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010041	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010042	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010043	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010091	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010092	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010101	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010102	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010111	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010112	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010113	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010114	Wird für <command_color=common_03>Level-Grenze erhöhen</color> verwendet.
+552000000010131	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010151	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010152	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010161	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010162	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010172	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010181	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010182	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010191	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010192	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010202	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000010221	Wird verwendet, um die <command_color=common_03>Level-Grenze</color> einer Waffe zu erhöhen.
+552000000012001	Schaltet einen Knoten im Charakterstrom frei.
+552000000012002	Schaltet einen Knoten im Charakterstrom frei.
+552000000012003	Schaltet einen Knoten im Charakterstrom frei.
+552000000012201	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Angreifer)</color> frei.
+552000000012202	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Tank)</color> frei.
+552000000012203	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Unterstützer)</color> frei.
+552000000012204	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Heiler)</color> frei.
+552000000012205	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Unbekannt)</color> frei.
+552000000012301	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Angreifer)</color> frei.
+552000000012302	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Tank)</color> frei.
+552000000012303	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Unterstützer)</color> frei.
+552000000012304	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Heiler)</color> frei.
+552000000012305	Schaltet Knoten im <command_color=common_03>Rollen-Stream (Unbekannt)</color> frei.
+552000000013001	Wird für die <command_color=common_03>Anpassung</color> verwendet.
+552000000013002	Wird für die <command_color=common_03>Anpassung</color> verwendet.
+552000000013003	Wird für die <command_color=common_03>Anpassung</color> verwendet.
+552000000013101	Wird für die <command_color=common_03>Anpassung</color> verwendet.
+552000000013201	Wird für die <command_color=common_03>Anpassung</color> verwendet.
+552000000013202	Wird für die <command_color=common_03>Anpassung</color> verwendet.
+552000000013301	Wird für die <command_color=common_03>Anpassung</color> verwendet.
+552000000015006	Verkürzt Chocobo-Expeditionen um <command_color=common_03>3 Stunden</color>.
+552000000016001	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016002	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016003	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016007	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016008	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016009	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016010	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016011	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016012	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016019	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016020	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016021	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016022	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016023	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016024	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016025	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016026	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016027	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016028	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016029	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016030	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016034	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016035	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016036	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016037	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016038	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016039	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016042	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016043	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016044	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016045	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016046	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016047	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016048	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016049	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016050	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016051	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016052	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016053	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016054	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016055	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016056	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016057	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016058	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016059	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016060	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016061	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016062	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016063	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016064	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016065	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016066	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016067	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016068	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016501	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016502	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016503	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016507	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016508	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016510	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016511	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016513	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016514	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016519	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016520	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016521	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016522	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016523	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016524	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016525	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016526	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016527	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016601	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016602	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016603	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016604	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016605	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016606	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016607	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016608	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016609	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016614	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016615	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016616	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016617	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016618	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016619	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016620	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016621	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016622	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016623	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000016624	Beweis für eine Erkundung auf einer Chocobo-Expedition.
+552000000017002	Stellt <command_color=common_03>50</color> Ausdauer wieder her.
+552000000018003	Wird zum Verstärken der <command_color=common_03>Highwind-Sammlung</color> verwendet.
+552000000018100	Verkürzt Highwind-Expeditionen und <command_color=common_03>sammelt die Gegenstände einer Expedition ein</color>.
+552000000020001	Bonus 1: Ausdauer-Boost aktiv – Kampfbelohnungen x4 (sonst x3), x8 (sonst x6), x12 (sonst x9)\nBonus 2: Gratis-Auffüllungen im Gil-Shop +3
+552000000020002	Bonus 1: Mehr Koop-Medaillen als Belohnung\nBonus 2: Synthesezeit -30 %\nBonus 3: Seltene Funde bei Chocobo-Expeditionen +30 %\nBonus 4: Dauer von Chocobo-Expeditionen -30 %\n\n<color=#9DB2CC>*Die Effekte von „Bonus 1: Mehr Koop-Medaillen als Belohnung“ gelten auch für andere Spieler in derselben Lobby.\n*Du kannst bis zu 9.999 Koop-Medaillen besitzen.\n*Über den SOLDIER Pass erhaltene Koop-Medaillen verfallen, wenn sie die Inventarkapazität übersteigen.</color>
+552000000020004	Bonus: Spezialmission – täglich Stamina Tonic x20
+552000000020005	Bonus: Spezialmission – täglich Blauer Kristall x100
+552000000022001	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022002	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022003	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022004	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022011	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022012	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022013	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022014	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022015	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022016	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022017	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022018	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022019	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022020	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022021	Gibt einen Gegenstand deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022501	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022502	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022503	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022504	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022505	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022506	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022507	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022508	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022509	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022510	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022511	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022512	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022514	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022515	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022516	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022517	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022518	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022519	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022520	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022521	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022522	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022523	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022524	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022525	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022526	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022527	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022528	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022529	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022530	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022531	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022532	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000022533	Gibt zufällig einen Gegenstand.\nAlle enthaltenen Gegenstände haben dieselbe Wahrscheinlichkeit.\nKann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000030001	Wird zur Teilnahme an Punktekämpfen verwendet.
+552000000038011	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038012	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038013	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038021	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038022	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038023	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038031	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038032	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038033	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038041	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038042	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038043	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038051	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038052	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038053	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038061	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038062	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038063	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038071	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038072	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038073	Wird zum Prägen von Waffen verwendet, um <command_color=common_03>zufällige Effekte</color> zu verleihen.
+552000000038081	Kann im <command_color=common_03>Verstärkungstausch</color> gegen Prägesteine eingetauscht werden.
+552000000040001	Wird zum Verstärken von Memoria verwendet.
+552000000040002	Wird zum Verstärken von Memoria verwendet.
+552000000040003	Wird zum Verstärken von Memoria verwendet.
+552000000099003	Wird verwendet, um in Beschwörungs-Streams Beschwörungsfähigkeiten zu erlernen und Beschwörungen zu verstärken.
+552000000099005	Je höher das Sammellevel, desto mehr Gegenstände erhältst du in einem bestimmten Zeitraum.
+552000000099006	Die Event-Story wird freigeschaltet.
+552000000100001	Wird für <command_color=common_03>Ticketziehungen</color> verwendet.
+552000000100002	Wird für die <command_color=common_03>Ticketziehung: Guaranteed 4<sprite=\"tmp_icon\" index=192>+ Weapons</color> verwendet.
+552000000100003	Wird für die <command_color=common_03>Ticketziehung: Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapons</color> verwendet.
+552000000100004	Wird für die <command_color=common_03>Ticketziehung: Cloud - Guaranteed Weapon</color> verwendet.
+552000000100005	Wird für die <command_color=common_03>Ticketziehung: Barret - Guaranteed Weapon</color> verwendet.
+552000000100006	Wird für die <command_color=common_03>Ticketziehung: Tifa - Guaranteed Weapon</color> verwendet.
+552000000100007	Wird für die <command_color=common_03>Ticketziehung: Aerith - Guaranteed Weapon</color> verwendet.
+552000000100008	Wird für die <command_color=common_03>Ticketziehung: Red XIII - Guaranteed Weapon</color> verwendet.
+552000000100009	Wird für die <command_color=common_03>Ticketziehung: Zack - Guaranteed Weapon</color> verwendet.
+552000000100010	Wird für die <command_color=common_03>Ticketziehung: Glenn - Guaranteed Weapon</color> verwendet.
+552000000100011	Wird für die <command_color=common_03>Ticketziehung: Matt - Guaranteed Weapon</color> verwendet.
+552000000100012	Wird für die <command_color=common_03>Ticketziehung: Lucia - Guaranteed Weapon</color> verwendet.
+552000000100013	Wird für die <command_color=common_03>Ticketziehung: FS - Guaranteed Weapon</color> verwendet.\n\n*In der Ziehung mit diesem Ticket erscheinen die Waffen von Glenn, Matt und Lucia.
+552000000100014	Wird für die <command_color=common_03>Ziehung: Cloud 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100015	Wird für die <command_color=common_03>Ziehung: Barret 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100016	Wird für die <command_color=common_03>Ziehung: Tifa 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100017	Wird für die <command_color=common_03>Ziehung: Aerith 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100018	Wird für die <command_color=common_03>Ziehung: Red XIII 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100019	Wird für die <command_color=common_03>Ziehung: Zack 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100020	Wird für die <command_color=common_03>Ziehung: FS 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.\n\n*In der Ziehung mit diesem Ticket erscheinen die Waffen von Glenn, Matt und Lucia.
+552000000100021	Wird für die <command_color=common_03>Ziehung: Glenn 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100022	Wird für die <command_color=common_03>Ziehung: Matt 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100023	Wird für die <command_color=common_03>Ziehung: Lucia 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100024	Wird für die <command_color=common_03>Ticketziehung: Sephiroth - Guaranteed Weapon</color> verwendet.
+552000000100025	Wird für die <command_color=common_03>Ziehung: Sephiroth 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.
+552000000100026	Wird für die <command_color=common_03>Ticketziehung: FFVII & CC - Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapon</color> verwendet.
+552000000100027	Wird für die <command_color=common_03>Ticketziehung: Yuffie - Guaranteed Weapon</color> verwendet.
+552000000100028	Wird für die <command_color=common_03>Ticketziehung: Yuffie - Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapon</color> verwendet.
+552000000100029	Wird für Ziehungen benötigt.\nAls Entschuldigung für frühere Probleme kann dies in der <command_color=common_03>Neujahrs-Ticketziehung mit garantierter 5<sprite=\"tmp_icon\" index=196>-Waffe</color> verwendet werden.
+552000000100030	Wird für <command_color=common_03>Limit-Break-Ziehungen</color>, <command_color=common_03>Neue-Waffen-Ziehungen</color>, <command_color=common_03>Crossover-Ziehungen</color> oder <command_color=common_03>Reawakened-Ziehungen</color> verwendet, die mit blauen Kristallen möglich sind.\n\n*Eine 10er-Ziehung in einer <command_color=common_03>Limit-Break-Ziehung</color>, <command_color=common_03>Neue-Waffen-Ziehung</color>, <command_color=common_03>Crossover-Ziehung</color> oder <command_color=common_03>Reawakened-Ziehung</color> bringt einen oder mehrere Stempel.
+552000000100032	Wird für die <command_color=common_03>Ticketziehung: Valentine's 5<sprite=\"tmp_icon\" index=196> Wpn. Guaranteed</color> verwendet.\n\n*Garantiert eine exklusive 5★-Waffe für Tifa, Aerith, Yuffie oder Lucia.\n*In dieser Ticketziehung erscheinen die Waffen bis einschließlich der am 30. Jan. 2024 hinzugefügten. Die Wahrscheinlichkeiten ändern sich künftig nicht.
+552000000100033	Wird für die <command_color=common_03>Ticketziehung: Cait Sith - Guaranteed Weapon</color> verwendet.
+552000000100034	Wird für die <command_color=common_03>Ticketziehung: Cait Sith - Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapon</color> verwendet.
+552000000100035	Wird für die <command_color=common_03>Ticketziehung: Event Weapon</color> verwendet.
+552000000100036	Wird für <command_color=common_03>Monster-Hunter-Crossover-Ziehungen</color> verwendet.\n\n*Eine 10er-Ziehung in einer <command_color=common_03>Monster-Hunter-Crossover-Ziehung</color> bringt einen oder mehrere Stempel.
+552000000100037	Kann im <command_color=common_03>Spezialtausch</color> gegen Waffen eingetauscht werden.\n\n*Das Tauschangebot findest du im Spezialtausch.
+552000000100038	Kann im <command_color=common_03>Spezialtausch</color> gegen Waffen eingetauscht werden.\n\n*Das Tauschangebot findest du im Spezialtausch.
+552000000100039	Wird für die <command_color=common_03>Ticketziehung: Vincent - Guaranteed Weapon</color> verwendet.
+552000000100040	Wird für die <command_color=common_03>Ticketziehung: Vincent - Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapon</color> verwendet.
+552000000100041	Wird für die <command_color=common_03>Ticketziehung: Angeal - Guaranteed Weapon</color> verwendet.
+552000000100042	Wird für die <command_color=common_03>Ticketziehung: Angeal - Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapon</color> verwendet.
+552000000100043	Wird für die <command_color=common_03>FINAL FANTASY VI Crossover-\nTicketziehung mit garantierter 4★+-Waffe</color> verwendet.
+552000000100044	Wird für die <command_color=common_03>Ticketziehung: Cid - Guaranteed Weapon</color> verwendet.
+552000000100045	Wird für die <command_color=common_03>Ticketziehung: Cid - Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapon</color> verwendet.
+552000000100046	Wird für die <command_color=common_03>Spezialziehung: New Year Limit Break</color> verwendet.
+552000000100047	Wird für die <command_color=common_03>Spezialziehung: New Year 2025</color> verwendet.
+552000000100048	Kann im <command_color=common_03>Spezialtausch</color> gegen Waffen eingetauscht werden.\n\n*Das Tauschangebot findest du im Spezialtausch.
+552000000100049	Wird für die <command_color=common_03>Ticketziehung: 1.5 Year Anniversary</color> verwendet.
+552000000100050	Kann im <command_color=common_03>Tausch „Reawakened: Limit Break Medal“</color> gegen seltene Gegenstände eingetauscht werden.\n\n*Dieser Gegenstand kann nicht einzeln verwendet werden. Sammle x10, um sie gegen Reawakened: Limit Break Medal x1 einzutauschen.\n*Reawakened: Limit Break Medal kann nicht für die Limit-Break-Ziehung oder die Neue-Waffen-Ziehung mit Stempelkarte verwendet werden.
+552000000100051	Wird für die <command_color=common_03>Ziehung: Reawakened: Limit Break Medal</color> verwendet.\n\n*Dieser Gegenstand gilt nur für die Reawakened: Limit Break Medal Draw.\n*Kann nicht für die Limit-Break-Ziehung oder die Neue-Waffen-Ziehung mit Stempelkarte verwendet werden.
+552000000100054	Kann im <command_color=common_03>Ausrüstungsmedaillen-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000100056	Wird für die <command_color=common_03>Ticketziehung: Sephiroth (Original) - Guaranteed Weapon</color> verwendet.
+552000000100057	Wird für die <command_color=common_03>Ticketziehung: Sephiroth (Original) - Guaranteed 5<sprite=\"tmp_icon\" index=196> Weapon</color> verwendet.
+552000000100058	Wird für die <command_color=common_03>Ticketziehung: DQ TACT Crossover Special Cloud & Aerith</color> verwendet.
+552000000100059	Kann im <command_color=common_03>Medaillentausch</color> gegen Gegenstände eingetauscht werden.
+552000000100060	Wird für die <command_color=common_03>Ticketziehung: 2nd Anniversary Special</color> verwendet.\n\n*Dieser Gegenstand gilt nur für die 2nd Anniversary Special Ticket Draw.\n*Kann nicht für andere Ziehungen wie die Limit-Break-Ziehung oder die Neue-Waffen-Ziehung mit Stempelkarte verwendet werden.\n\n*Als Bonus der 2nd Anniversary Special Ticket Draw erhältst du einen <command_color=common_03>2nd Anniv. Gear Voucher</color>.
+552000000100061	Wird für die <command_color=common_03>Ticketziehung: 2nd Anniversary Special Vol. 2</color> verwendet.\n\n*Dieser Gegenstand gilt nur für die 2nd Anniversary Special Ticket Draw Vol. 2.\n*Kann nicht für andere Ziehungen wie die Limit-Break-Ziehung oder die Neue-Waffen-Ziehung mit Stempelkarte verwendet werden.\n\n*Als Bonus der 2nd Anniversary Special Ticket Draw Vol. 2 erhältst du einen <command_color=common_03>2nd Anniv. Gear Voucher</color>.
+552000000100062	Wird für die <command_color=common_03>Ticketziehung: 2.5 Year Anniversary</color> verwendet.
+552000000100063	Wird für die <command_color=common_03>Ziehung: 2.5 Year Anniv. Limit Break Medal 10</color> verwendet.
+552000000300001	Kann im <command_color=common_03>Medaillentausch</color> gegen Gegenstände eingetauscht werden.
+552000000300002	Kann im <command_color=common_03>Medaillentausch</color> gegen Gegenstände eingetauscht werden.
+552000000300003	Kann im <command_color=common_03>Tausch „Bahamut Chocobo Medal“</color> gegen Gegenstände eingetauscht werden.
+552000000300004	Kann im <command_color=common_03>Tausch „1st Anniv. Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300005	Kann im <command_color=common_03>Tausch „Pumpkin Fest Gear Voucher Vol. 1“</color> gegen Gegenstände eingetauscht werden.
+552000000300006	Kann im <command_color=common_03>Tausch „Pumpkin Fest Gear Voucher Vol. 2“</color> gegen Gegenstände eingetauscht werden.
+552000000300007	Kann im <command_color=common_03>Tausch „Weapon Parts“</color> gegen Gegenstände eingetauscht werden.
+552000000300008	Kann im <command_color=common_03>Tausch „Winter Gear Vol. 1“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300009	Kann im <command_color=common_03>Tausch „Winter Gear Vol. 2“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300010	Kann im <command_color=common_03>Tausch „Winter Gear Vol. 3“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300011	Kann im <command_color=common_03>Tausch „Winter Gear Vol. 4“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300012	Kann im <command_color=common_03>Tausch „New Year 2025 Medals“</color> gegen Gegenstände eingetauscht werden.
+552000000300013	Kann im <command_color=common_03>Tausch „Escalation Medal“</color> gegen Gegenstände eingetauscht werden.
+552000000300014	Kann im <command_color=common_03>Tausch „New Year 2025 Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300015	Kann im <command_color=common_03>Tausch „REBIRTH Crossover Gear Vol. 1“</color> gegen Gegenstände eingetauscht werden.
+552000000300016	Kann im <command_color=common_03>Tausch „REBIRTH Crossover Gear Vol. 2“</color> gegen Gegenstände eingetauscht werden.
+552000000300017	Kann im <command_color=common_03>Tausch „REBIRTH Crossover Countdown“</color> gegen Gegenstände eingetauscht werden.\n\n*Der Tausch „REBIRTH Crossover Countdown“ ist im folgenden Zeitraum verfügbar.\n29. Jan. 18:00 – 26. Feb. 17:59 PST
+552000000300018	Kann im <command_color=common_03>Tausch „Crossover Celebration Red XIII 5<sprite=\"tmp_icon\" index=196> Wpn.“</color> gegen Gegenstände eingetauscht werden.
+552000000300019	Kann im <command_color=common_03>Tausch „Crossover Celebration Barret 5<sprite=\"tmp_icon\" index=196> Wpn.“</color> gegen Gegenstände eingetauscht werden.
+552000000300020	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300021	Kann im <command_color=common_03>Tausch „Valentine's Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300022	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300023	Kann im <command_color=common_03>Tausch „1.5 Year Anniversary Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300024	Kann im <command_color=common_03>Tausch „Egg Hunt Gear Vol. 1“</color> gegen Gegenstände eingetauscht werden.
+552000000300025	Kann im <command_color=common_03>Tausch „Egg Hunt Gear Vol. 2“</color> gegen Gegenstände eingetauscht werden.
+552000000300026	Kann im <command_color=common_03>Tausch „Egg Hunt Gear Vol. 3“</color> gegen Gegenstände eingetauscht werden.
+552000000300028	Kann im <command_color=common_03>Tausch „Memoria Medal“</color> gegen Gegenstände eingetauscht werden.
+552000000300029	Kann im <command_color=common_03>Reawakened LB Gear Exchange (Beginners)</color> gegen Gegenstände eingetauscht werden.
+552000000300030	Kann im <command_color=common_03>Tausch „FFVI Crossover Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300031	Kann im <command_color=common_03>Tausch „FFVII REBIRTH Crossover Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300032	Kann im <command_color=common_03>Badekleidungstausch</color> gegen Gegenstände eingetauscht werden.
+552000000300033	Kann im <command_color=common_03>Tausch „DQ TACT Crossover Countdown“</color> gegen Gegenstände eingetauscht werden.
+552000000300035	Kann im <command_color=common_03>Badekleidungstausch</color> gegen Gegenstände eingetauscht werden.
+552000000300036	Kann im <command_color=common_03>Badekleidungstausch</color> gegen Gegenstände eingetauscht werden.
+552000000300037	Kann im <command_color=common_03>Crossover-Waffentausch</color> gegen Gegenstände eingetauscht werden.
+552000000300038	Kann im <command_color=common_03>Crossover-Waffentausch</color> gegen Gegenstände eingetauscht werden.
+552000000300039	Kann im <command_color=common_03>Reawakened LB Gear Exchange (Beginners)</color> gegen Gegenstände eingetauscht werden.
+552000000300040	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300041	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300042	Kann im <command_color=common_03>Tausch „Reawakened LB & Summer Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300043	Kann im <command_color=common_03>Tausch „Reawakened LB & Summer Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300044	Kann im <command_color=common_03>Tausch „2nd Anniv. Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300045	Kann im <command_color=common_03>Tausch „2nd Anniversary Medal“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300046	Kann im <command_color=common_03>Tausch „2nd Anniversary Medal“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300047	Kann im <command_color=common_03>Tausch „2nd Anniv. New Wpn.“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300048	Kann im <command_color=common_03>Tausch „2nd Anniv. New Wpn.“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300049	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300050	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Wpn.“</color> gegen Waffen eingetauscht werden.
+552000000300051	Kann im <command_color=common_03>Ausrüstungsmedaillen-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300052	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300053	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300054	Kann im <command_color=common_03>Tausch „Desperado Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300055	Kann im <command_color=common_03>Tausch „Desperado Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300056	Kann im <command_color=common_03>Tausch „Desperado Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300057	Kann im <command_color=common_03>Crossover-Waffentausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300058	Kann im <command_color=common_03>Crossover-Waffentausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300059	Kann im <command_color=common_03>Tausch „Crossover Countdown“</color> gegen Gegenstände eingetauscht werden.
+552000000300060	Kann im <command_color=common_03>Tausch „FFXIII Series Crossover“</color> gegen Gegenstände eingetauscht werden.\nDer Tausch „FFXIII Series Crossover“ öffnet am 12. Nov. 18:00 PST. \n
+552000000300061	Gibt eine FFXIII-Series-Crossover-Waffe deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000300062	Kann im <command_color=common_03>Crossover-Waffentausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300063	Kann im <command_color=common_03>Crossover-Waffentausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300064	Kann im <command_color=common_03>Tausch „2B Incursion Event Celebration“</color> gegen Gegenstände eingetauscht werden.\nDer Tausch „2B Incursion Event Celebration“ öffnet am 10. Dez. 18:00 PST. \n
+552000000300065	Kann im <command_color=common_03>Tausch „Reawakened Limit Break Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300066	Gibt eine 2B-Incursion-Crossover-Waffe deiner Wahl. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000000300067	Kann im <command_color=common_03>Tausch „Selectable Wpn.“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300068	Kann im <command_color=common_03>Tausch „New Year 2026 Lucky Bag“</color> gegen Gegenstände eingetauscht werden.
+552000000300069	Kann im <command_color=common_03>Tausch „Holidays Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300070	Kann im <command_color=common_03>Tausch „Winter Reawakened Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300071	Kann im <command_color=common_03>Tausch „Reawakened Gear“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300072	Kann im <command_color=common_03>Ausrüstungsmedaillen-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300074	Kann im <command_color=common_03>Tausch „Auditing Uniform“</color> gegen Gegenstände eingetauscht werden.
+552000000300076	Kann im <command_color=common_03>Tausch „Moogle Hat & Cape“</color> gegen Gegenstände eingetauscht werden.
+552000000300077	Kann im <command_color=common_03>Tausch „2.5 Year Anniv. New Wpn.“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300079	Kann im <command_color=common_03>Tausch „2.5 Year Anniversary Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300080	Kann im <command_color=common_03>Tausch „2.5 Year Anniv. Medal“</color> gegen seltene Gegenstände eingetauscht werden.
+552000000300081	Kann im <command_color=common_03>Ausrüstungsmedaillen-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000000300082	Kann im <command_color=common_03>Tausch „The Immaculate“</color> gegen Gegenstände eingetauscht werden.
+552000000300083	Kann im <command_color=common_03>Tausch „Ever Crisis Academy Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300084	Kann im <command_color=common_03>Tausch „The Sable“</color> gegen Gegenstände eingetauscht werden.
+552000000300085	Kann im <command_color=common_03>Tausch „FFXIII Series Crossover Wpn.“</color> gegen Gegenstände eingetauscht werden.
+552000000300086	Kann im <command_color=common_03>Tausch „Physician's Hakama“</color> gegen Gegenstände eingetauscht werden.
+552000000300087	Kann im <command_color=common_03>Tausch „FFXIII Series Crossover Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300088	Kann im <command_color=common_03>Tausch „FFVII REBIRTH Crossover Wpn.“</color> gegen Gegenstände eingetauscht werden.
+552000000300089	Kann im <command_color=common_03>Tausch „Gorgeous Dress“</color> gegen Gegenstände eingetauscht werden.
+552000000300090	Kann im <command_color=common_03>Tausch „Elegant Dress“</color> gegen Gegenstände eingetauscht werden.
+552000000300091	Kann im <command_color=common_03>Tausch „REBIRTH Crossover Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300092	Kann im <command_color=common_03>Tausch „Classic Dress“</color> gegen Gegenstände eingetauscht werden.
+552000000300093	Kann im <command_color=common_03>Tausch „Chaos“</color> gegen Gegenstände eingetauscht werden.
+552000000300094	Kann im <command_color=common_03>Tausch „Omega Style“</color> gegen Gegenstände eingetauscht werden.
+552000000300095	Kann im <command_color=common_03>Tausch „1000 Days Gear Medal“</color> gegen Gegenstände eingetauscht werden.
+552000000300096	Kann im <command_color=common_03>Tausch „1000 Days Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300097	Kann im <command_color=common_03>Tausch „Rider Jacket“</color> gegen Gegenstände eingetauscht werden.
+552000000300098	Kann im <command_color=common_03>Tausch „Festival of Gratitude Medal“</color> gegen Gegenstände eingetauscht werden.
+552000000300099	Kann im <command_color=common_03>Tausch „Festival of Gratitude Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300100	Kann im <command_color=common_03>Tausch „Reawakened Summer Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300101	Kann im <command_color=common_03>Tausch „3rd Anniv. Gear“</color> gegen Gegenstände eingetauscht werden.
+552000000300102	Kann im <command_color=common_03>Tausch „Festival of Gratitude Crossover Gear“</color> gegen Gegenstände eingetauscht werden.
+552000001000001	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen Mako Gems (Genji Blade) or Mako Gems (HP Shout) eingetauscht werden.
+552000001000002	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000003	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000004	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000005	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000006	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000007	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000008	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000009	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000011	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001000012	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001001001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Panzerschwert</color> zu erhöhen.
+552000001001002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Iron Blade</color> zu erhöhen.
+552000001001003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hardedge</color> zu erhöhen.
+552000001001004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mythril Saber</color> zu erhöhen.
+552000001001006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Butterfly Edge</color> zu erhöhen.
+552000001001007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Murasame</color> zu erhöhen.
+552000001001008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Organics</color> zu erhöhen.
+552000001001009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crystal Sword</color> zu erhöhen.
+552000001001012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Enhance Sword</color> zu erhöhen.
+552000001001013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Nail Bat</color> zu erhöhen.
+552000001001015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Apocalypse</color> zu erhöhen.
+552000001001020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Maritime Sword</color> zu erhöhen.
+552000001001021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Full Throttle</color> zu erhöhen.
+552000001001022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mystic Sword</color> zu erhöhen.
+552000001001024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shiva's Blade</color> zu erhöhen.
+552000001001025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bandaged Sword</color> zu erhöhen.
+552000001001028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Skysplitter</color> zu erhöhen.
+552000001001029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Zidane's Sword</color> zu erhöhen.
+552000001001030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Holiday Cheer</color> zu erhöhen.
+552000001001031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Stream Saber</color> zu erhöhen.
+552000001001032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Igneous Saber</color> zu erhöhen.
+552000001001033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Glavenus Sword</color> zu erhöhen.
+552000001001034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rune Blade</color> zu erhöhen.
+552000001001035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Burning Oar</color> zu erhöhen.
+552000001001036	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bahamut Greatsword</color> zu erhöhen.
+552000001001038	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Locke's Sword</color> zu erhöhen.
+552000001001039	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Holiday Blade</color> zu erhöhen.
+552000001001040	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Chocobo Paddle</color> zu erhöhen.
+552000001001042	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sleek Saber</color> zu erhöhen.
+552000001001043	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Noble Parasol</color> zu erhöhen.
+552000001001044	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Erdrick's Sword</color> zu erhöhen.
+552000001001045	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Radblade</color> zu erhöhen.
+552000001001046	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Umbral Blade</color> zu erhöhen.
+552000001001047	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001001048	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Fusion Sword</color> zu erhöhen.
+552000001001049	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crimson Blitz</color> zu erhöhen.
+552000001001050	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cruel Successor</color> zu erhöhen.
+552000001001051	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Umbralschwert</color> zu erhöhen.
+552000001001052	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Chevron Blade</color> zu erhöhen.
+552000001001053	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Neo Bahamut Greatsword</color> zu erhöhen.
+552000001001054	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001001055	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Salvation Sword</color> zu erhöhen.
+552000001002001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gatling Gun</color> zu erhöhen.
+552000001002002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Assault Gun</color> zu erhöhen.
+552000001002007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Heavy Vulcan</color> zu erhöhen.
+552000001002008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Microlaser</color> zu erhöhen.
+552000001002010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>W Machine</color> zu erhöhen.
+552000001002011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Solid Bazooka</color> zu erhöhen.
+552000001002012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Enemy Launcher</color> zu erhöhen.
+552000001002013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Max Ray</color> zu erhöhen.
+552000001002015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Flame Projector</color> zu erhöhen.
+552000001002017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Electrocannon</color> zu erhöhen.
+552000001002018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Heavy Hauser</color> zu erhöhen.
+552000001002019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Lefko Kypseli</color> zu erhöhen.
+552000001002020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rocket Punch</color> zu erhöhen.
+552000001002021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sharkslayer</color> zu erhöhen.
+552000001002022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shiva Cannon</color> zu erhöhen.
+552000001002024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hell House Cannon</color> zu erhöhen.
+552000001002025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Siege Cannon</color> zu erhöhen.
+552000001002027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Leviathan Buster</color> zu erhöhen.
+552000001002029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rhad Cannon</color> zu erhöhen.
+552000001002032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Escutcheon Cannon</color> zu erhöhen.
+552000001002033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sunrise Cannon</color> zu erhöhen.
+552000001002035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Fafnir Rifle</color> zu erhöhen.
+552000001002036	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001002038	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Teacher's Paper Fan</color> zu erhöhen.
+552000001002039	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hook Launcher</color> zu erhöhen.
+552000001002040	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Quad Gatling Gun</color> zu erhöhen.
+552000001002042	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Companion Arm</color> zu erhöhen.
+552000001002044	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001003001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Leather Gloves</color> zu erhöhen.
+552000001003002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Metal Knuckles</color> zu erhöhen.
+552000001003005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Grand Gloves</color> zu erhöhen.
+552000001003006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sonic Striker</color> zu erhöhen.
+552000001003007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Tiger Fangs</color> zu erhöhen.
+552000001003010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crystal Gloves</color> zu erhöhen.
+552000001003011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Motor Drive</color> zu erhöhen.
+552000001003013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kaiser Knuckles</color> zu erhöhen.
+552000001003014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Work Gloves</color> zu erhöhen.
+552000001003015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Powersoul</color> zu erhöhen.
+552000001003019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Lifeguard Wraps</color> zu erhöhen.
+552000001003020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Feathered Gloves</color> zu erhöhen.
+552000001003023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Riding Gloves</color> zu erhöhen.
+552000001003024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bahamut Knuckles</color> zu erhöhen.
+552000001003025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Holy Flame Gloves</color> zu erhöhen.
+552000001003027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Amarant's Claws</color> zu erhöhen.
+552000001003028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bunny Gloves</color> zu erhöhen.
+552000001003029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Oven Mitts</color> zu erhöhen.
+552000001003030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Turks' Gloves</color> zu erhöhen.
+552000001003031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Guide Gloves</color> zu erhöhen.
+552000001003032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kirin Gloves</color> zu erhöhen.
+552000001003033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shell Knuckles</color> zu erhöhen.
+552000001003034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Steward Gloves</color> zu erhöhen.
+552000001003035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bahamut Fangs</color> zu erhöhen.
+552000001003036	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Black Cat's Paws</color> zu erhöhen.
+552000001003038	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sabin's Claws</color> zu erhöhen.
+552000001003039	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Blue Daffodil Gloves</color> zu erhöhen.
+552000001003040	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001003041	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Odin Gloves</color> zu erhöhen.
+552000001003042	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gauntlets of the Worthy</color> zu erhöhen.
+552000001003043	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Járngreipr</color> zu erhöhen.
+552000001003044	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Elegant Gloves</color> zu erhöhen.
+552000001003045	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Penance Gloves</color> zu erhöhen.
+552000001003046	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shining Gloves</color> zu erhöhen.
+552000001003047	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Class President's Bracelet</color> zu erhöhen.
+552000001003048	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Striped Moogle Gloves</color> zu erhöhen.
+552000001003049	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Leather Combat Gloves</color> zu erhöhen.
+552000001003050	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Lightning's Gloves</color> zu erhöhen.
+552000001003051	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001003052	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Demon's Impetus</color> zu erhöhen.
+552000001003053	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Festive Gloves</color> zu erhöhen.
+552000001003055	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Master's Knuckles</color> zu erhöhen.
+552000001004001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Guard Stick</color> zu erhöhen.
+552000001004002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Silver Staff</color> zu erhöhen.
+552000001004003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Striking Staff</color> zu erhöhen.
+552000001004004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mythril Rod</color> zu erhöhen.
+552000001004005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Full Metal Staff</color> zu erhöhen.
+552000001004007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Prism Rod</color> zu erhöhen.
+552000001004008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Fairy Tale</color> zu erhöhen.
+552000001004009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Wizard Staff</color> zu erhöhen.
+552000001004010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Wizer Staff</color> zu erhöhen.
+552000001004014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sun Umbrella</color> zu erhöhen.
+552000001004015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Floral Wand</color> zu erhöhen.
+552000001004016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Umbrella</color> zu erhöhen.
+552000001004017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sylvan Guardian</color> zu erhöhen.
+552000001004018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sea Dragon Staff</color> zu erhöhen.
+552000001004019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Chocobo Staff</color> zu erhöhen.
+552000001004020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Snowflake</color> zu erhöhen.
+552000001004021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ramuh's Staff</color> zu erhöhen.
+552000001004022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Garnet's Rod</color> zu erhöhen.
+552000001004023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Egg Staff</color> zu erhöhen.
+552000001004024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Dawn's Prayers</color> zu erhöhen.
+552000001004025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kamura Wand</color> zu erhöhen.
+552000001004026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Radrod</color> zu erhöhen.
+552000001004027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hell House Rod</color> zu erhöhen.
+552000001004028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Citric Wand</color> zu erhöhen.
+552000001004029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bahamut Rod</color> zu erhöhen.
+552000001004031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Terra's Rod</color> zu erhöhen.
+552000001004032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Titan Rod</color> zu erhöhen.
+552000001004033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crimson Staff</color> zu erhöhen.
+552000001004034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gambanteinn</color> zu erhöhen.
+552000001004035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Noblesse Rod</color> zu erhöhen.
+552000001004036	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001004037	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gorgeous Staff</color> zu erhöhen.
+552000001004038	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mermaid Rod</color> zu erhöhen.
+552000001004039	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Supreme Sage's Staff</color> zu erhöhen.
+552000001004040	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Team Leader's Bamboo Sword</color> zu erhöhen.
+552000001004041	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Magatsuchi Rod</color> zu erhöhen.
+552000001004042	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Lightning's Rod</color> zu erhöhen.
+552000001004043	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Staff of the Possessed</color> zu erhöhen.
+552000001004044	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001004045	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rousing Wizer Staff</color> zu erhöhen.
+552000001004046	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Festive Rod</color> zu erhöhen.
+552000001004048	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cetra Relic</color> zu erhöhen.
+552000001005001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sleek Collar</color> zu erhöhen.
+552000001005004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Silver Collar</color> zu erhöhen.
+552000001005005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gold Collar</color> zu erhöhen.
+552000001005009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Platinum Collar</color> zu erhöhen.
+552000001005016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Noble Collar</color> zu erhöhen.
+552000001005017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ivy Collar</color> zu erhöhen.
+552000001005018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rage Collar</color> zu erhöhen.
+552000001005019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Leather Collar</color> zu erhöhen.
+552000001005020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rubber Collar</color> zu erhöhen.
+552000001005021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Junk Collar</color> zu erhöhen.
+552000001005023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Canyon Collar</color> zu erhöhen.
+552000001005024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pilot's Collar</color> zu erhöhen.
+552000001005025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Inferno Collar</color> zu erhöhen.
+552000001005026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Iron Collar</color> zu erhöhen.
+552000001005027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Headphones</color> zu erhöhen.
+552000001005028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Seaside Collar</color> zu erhöhen.
+552000001005031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hell House Collar</color> zu erhöhen.
+552000001005032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Flame Dragon's Band</color> zu erhöhen.
+552000001005033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Egg Collar</color> zu erhöhen.
+552000001005034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Amethyst Collar</color> zu erhöhen.
+552000001005035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Steward Collar</color> zu erhöhen.
+552000001005037	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kefka's Collar</color> zu erhöhen.
+552000001005038	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Brilliant Collar</color> zu erhöhen.
+552000001005040	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pirate Collar</color> zu erhöhen.
+552000001005041	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001005042	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Great Sabrecat Collar</color> zu erhöhen.
+552000001005043	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Tsviet Collar</color> zu erhöhen.
+552000001005044	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Patissier's Collar</color> zu erhöhen.
+552000001005045	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001005046	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Super Sleuth Collar</color> zu erhöhen.
+552000001006001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>4-Point Shuriken</color> zu erhöhen.
+552000001006002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Boomerang</color> zu erhöhen.
+552000001006003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pinwheel</color> zu erhöhen.
+552000001006004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Razor Ring</color> zu erhöhen.
+552000001006005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hawkeye</color> zu erhöhen.
+552000001006006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crystal Cross</color> zu erhöhen.
+552000001006007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Wind Slash</color> zu erhöhen.
+552000001006008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Twin Viper</color> zu erhöhen.
+552000001006009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Spiral Shuriken</color> zu erhöhen.
+552000001006010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Magic Shuriken</color> zu erhöhen.
+552000001006014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Diner Tray</color> zu erhöhen.
+552000001006015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Arctic Star</color> zu erhöhen.
+552000001006016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bamboo Ring</color> zu erhöhen.
+552000001006019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Little Red Wreath</color> zu erhöhen.
+552000001006022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Chariot Wheel</color> zu erhöhen.
+552000001006024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Leviathan Cutter</color> zu erhöhen.
+552000001006026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Striped Moogle Float</color> zu erhöhen.
+552000001006027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cactuar Fan</color> zu erhöhen.
+552000001006028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bahamut Cutter</color> zu erhöhen.
+552000001006030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Holiday Bell</color> zu erhöhen.
+552000001006031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mallet of Luck</color> zu erhöhen.
+552000001006032	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001006033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bird of Prey</color> zu erhöhen.
+552000001006034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Risanautr</color> zu erhöhen.
+552000001006035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Watch of the Hunt</color> zu erhöhen.
+552000001006036	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rocker's Guitar</color> zu erhöhen.
+552000001006037	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Striped Moogle Flag</color> zu erhöhen.
+552000001006038	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Uber 4-Point Shuriken</color> zu erhöhen.
+552000001006039	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Fatum Ex Machina</color> zu erhöhen.
+552000001006040	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Heirloom Brush</color> zu erhöhen.
+552000001006041	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Winged Chakram</color> zu erhöhen.
+552000001006043	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001006044	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Abzu Cutter</color> zu erhöhen.
+552000001006046	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Candy Apple</color> zu erhöhen.
+552000001007001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Yellow Megaphone</color> zu erhöhen.
+552000001007002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Green Megaphone</color> zu erhöhen.
+552000001007003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Blue Megaphone</color> zu erhöhen.
+552000001007004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Red Megaphone</color> zu erhöhen.
+552000001007005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crystal Megaphone</color> zu erhöhen.
+552000001007008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Silver Megaphone</color> zu erhöhen.
+552000001007009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gold Megaphone</color> zu erhöhen.
+552000001007010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Battle Trumpet</color> zu erhöhen.
+552000001007011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Trumpet Shell</color> zu erhöhen.
+552000001007014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Marching Horn</color> zu erhöhen.
+552000001007015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Nocturne Horn</color> zu erhöhen.
+552000001007017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cool Cat's Megaphone</color> zu erhöhen.
+552000001007019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Witch's Broom</color> zu erhöhen.
+552000001007022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Flower Vase</color> zu erhöhen.
+552000001007023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Catsmegaphone</color> zu erhöhen.
+552000001007024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Humus Megaphone</color> zu erhöhen.
+552000001007025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Fireworks Megaphone</color> zu erhöhen.
+552000001007026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Alba Megaphone</color> zu erhöhen.
+552000001007027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Icebolt Megaphone</color> zu erhöhen.
+552000001007029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Quina Megaphone</color> zu erhöhen.
+552000001007031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Stilva Megaphone</color> zu erhöhen.
+552000001007032	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001007033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Spirit Demon Megaphone</color> zu erhöhen.
+552000001007035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ex-paw-dition Megaphone</color> zu erhöhen.
+552000001007036	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sable Megaphone</color> zu erhöhen.
+552000001007037	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001008001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Transgressor</color> zu erhöhen.
+552000001008002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cath Palug</color> zu erhöhen.
+552000001008003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gilded Age</color> zu erhöhen.
+552000001008004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>S1976C</color> zu erhöhen.
+552000001008005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shortbarrel</color> zu erhöhen.
+552000001008007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>T03 Model N</color> zu erhöhen.
+552000001008008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sawed-Off GS</color> zu erhöhen.
+552000001008009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Chiron</color> zu erhöhen.
+552000001008010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Double Stem E</color> zu erhöhen.
+552000001008012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>White Dog</color> zu erhöhen.
+552000001008013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kugelblitz</color> zu erhöhen.
+552000001008014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Silver Rifle</color> zu erhöhen.
+552000001008015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hugin & Munin</color> zu erhöhen.
+552000001008016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crow Familiar</color> zu erhöhen.
+552000001008017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Quicksilver</color> zu erhöhen.
+552000001008018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Icebolt Shooter</color> zu erhöhen.
+552000001008020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rhad Gun</color> zu erhöhen.
+552000001008021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Eligor Gun</color> zu erhöhen.
+552000001008022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Holiday Garm</color> zu erhöhen.
+552000001008023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Noblesse Automatic</color> zu erhöhen.
+552000001008024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gun of the Worthy</color> zu erhöhen.
+552000001008025	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001008026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Electro Peashooter</color> zu erhöhen.
+552000001008027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Galian Roar</color> zu erhöhen.
+552000001008029	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001008030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Chrome Death Penalty</color> zu erhöhen.
+552000001008031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Merciless White</color> zu erhöhen.
+552000001008032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Festival Pistol</color> zu erhöhen.
+552000001009001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Spear</color> zu erhöhen.
+552000001009002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Slash Lance</color> zu erhöhen.
+552000001009003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Trident</color> zu erhöhen.
+552000001009004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pole Axe</color> zu erhöhen.
+552000001009005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Partisan</color> zu erhöhen.
+552000001009006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Viper Halberd</color> zu erhöhen.
+552000001009008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Radiant Lance</color> zu erhöhen.
+552000001009010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Dragoon Lance</color> zu erhöhen.
+552000001009011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Scimitar</color> zu erhöhen.
+552000001009012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Flayer</color> zu erhöhen.
+552000001009015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rocket Lance</color> zu erhöhen.
+552000001009016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mop</color> zu erhöhen.
+552000001009018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>N/A</color> zu erhöhen.
+552000001009019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Odin Spear</color> zu erhöhen.
+552000001009020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Lance of the Hunt</color> zu erhöhen.
+552000001009024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Captain's Spear</color> zu erhöhen.
+552000001009025	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001009026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Antler Pike</color> zu erhöhen.
+552000001009028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Patissier's Spear</color> zu erhöhen.
+552000001009029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Festive Spear</color> zu erhöhen.
+552000001009030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Grinding Gear</color> zu erhöhen.
+552000001009031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mythic Skipper</color> zu erhöhen.
+552000001020001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Type-99 Longsword</color> zu erhöhen.
+552000001020002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Panzerschwert Origin</color> zu erhöhen.
+552000001020003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Beach Parasol</color> zu erhöhen.
+552000001020004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Enhance Sword (Z)</color> zu erhöhen.
+552000001020005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Defender</color> zu erhöhen.
+552000001020006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crystal Sword (Z)</color> zu erhöhen.
+552000001020007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Falchion</color> zu erhöhen.
+552000001020008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Zweihander</color> zu erhöhen.
+552000001020009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Arc Sword</color> zu erhöhen.
+552000001020010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cutlass</color> zu erhöhen.
+552000001020011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ceremonial Sword (Z)</color> zu erhöhen.
+552000001020012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Battering Sword</color> zu erhöhen.
+552000001020013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bouquet</color> zu erhöhen.
+552000001020014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pressure Ridge</color> zu erhöhen.
+552000001020015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Iron Greatsword</color> zu erhöhen.
+552000001020016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ifrit's Sword</color> zu erhöhen.
+552000001020018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Twinkling Star</color> zu erhöhen.
+552000001020019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Black Whiskers</color> zu erhöhen.
+552000001020020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Stream Guard</color> zu erhöhen.
+552000001020023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Zinogre Blade</color> zu erhöhen.
+552000001020024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Carrot Sword</color> zu erhöhen.
+552000001020025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Alba Blade</color> zu erhöhen.
+552000001020027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Beatrix Sword</color> zu erhöhen.
+552000001020028	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001020029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>White Tree</color> zu erhöhen.
+552000001020031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sword of the Hunt</color> zu erhöhen.
+552000001020032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Zenithian Sword</color> zu erhöhen.
+552000001020033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Panzerschwert Origin</color> zu erhöhen.
+552000001020034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Surfer Blade</color> zu erhöhen.
+552000001020035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Magatsuchi Blade</color> zu erhöhen.
+552000001020036	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Virtuous Contract</color> zu erhöhen.
+552000001020037	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rousing Arc Sword</color> zu erhöhen.
+552000001020038	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Festive Sword</color> zu erhöhen.
+552000001020039	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gelid Sword</color> zu erhöhen.
+552000001020041	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001020042	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Wheel Edge</color> zu erhöhen.
+552000001049001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Nameless</color> zu erhöhen.
+552000001049002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Edged Wings</color> zu erhöhen.
+552000001049003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Glaireid</color> zu erhöhen.
+552000001049004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Aonibi</color> zu erhöhen.
+552000001049005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Northern Lights</color> zu erhöhen.
+552000001049006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Prototype Crimson Blade</color> zu erhöhen.
+552000001049007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>CC Alloy Sword</color> zu erhöhen.
+552000001049008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mythril Type-0 Katana</color> zu erhöhen.
+552000001049009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shinra Blade: Model I</color> zu erhöhen.
+552000001049010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Tempest</color> zu erhöhen.
+552000001049011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shinra Military Sword</color> zu erhöhen.
+552000001049012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Torn Wing</color> zu erhöhen.
+552000001049013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>World Tree Bough</color> zu erhöhen.
+552000001049015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Dark Heavens</color> zu erhöhen.
+552000001049016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kuja's Spirit Blade</color> zu erhöhen.
+552000001049017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Radiant Edge</color> zu erhöhen.
+552000001049018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Protector's Blade</color> zu erhöhen.
+552000001049019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Flame Dragon Blade</color> zu erhöhen.
+552000001049020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ashura</color> zu erhöhen.
+552000001049022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Humus Saber</color> zu erhöhen.
+552000001049023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shinra Wyvern Blade</color> zu erhöhen.
+552000001049024	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Blue Bramble</color> zu erhöhen.
+552000001049027	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001049028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Edgar's Coiled Blade</color> zu erhöhen.
+552000001049029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Wintercrest Blade</color> zu erhöhen.
+552000001049030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Blade of the Worthy</color> zu erhöhen.
+552000001049031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Withering Blaze</color> zu erhöhen.
+552000001049032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Serrated Remiges</color> zu erhöhen.
+552000001049033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pandemonic Sword</color> zu erhöhen.
+552000001049034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Folding Ruler</color> zu erhöhen.
+552000001049035	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sōba</color> zu erhöhen.
+552000001049037	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Overture</color> zu erhöhen.
+552000001049039	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Phoenix Odachi</color> zu erhöhen.
+552000001049040	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cerulean Sky</color> zu erhöhen.
+552000001049041	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Immaculate Blade</color> zu erhöhen.
+552000001049042	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001049043	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Infiltration Sword</color> zu erhöhen.
+552000001050001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Personal Style</color> zu erhöhen.
+552000001050002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Crewkicker</color> zu erhöhen.
+552000001050003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Jiggy Fam</color> zu erhöhen.
+552000001050004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hardcore Squad</color> zu erhöhen.
+552000001050005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rest in Peace</color> zu erhöhen.
+552000001050006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Slay the Day</color> zu erhöhen.
+552000001050007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ultimatic</color> zu erhöhen.
+552000001050008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Piece of Cake</color> zu erhöhen.
+552000001050010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shockbuster</color> zu erhöhen.
+552000001050011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Apology in Hell</color> zu erhöhen.
+552000001050012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pirate's Glaive</color> zu erhöhen.
+552000001050013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Blade of Ruin</color> zu erhöhen.
+552000001050014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Squeaky Hammer</color> zu erhöhen.
+552000001050015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Inferno Grave</color> zu erhöhen.
+552000001050016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pumpkin Lamppost</color> zu erhöhen.
+552000001050018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Thousand Waves</color> zu erhöhen.
+552000001050019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Steiner's Blade</color> zu erhöhen.
+552000001050020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Stream Slasher</color> zu erhöhen.
+552000001050021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Best Wishes</color> zu erhöhen.
+552000001050022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Radglaive</color> zu erhöhen.
+552000001050023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Silver Sol Buster</color> zu erhöhen.
+552000001050026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Stilva Glaive</color> zu erhöhen.
+552000001050027	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001050029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Set Square</color> zu erhöhen.
+552000001050030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Desperado Glaive</color> zu erhöhen.
+552000001050031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Snow's Bardiche</color> zu erhöhen.
+552000001050032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Patissier's Glaive</color> zu erhöhen.
+552000001050033	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Revenant Mother's Glaive</color> zu erhöhen.
+552000001050034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Garish Greatblade</color> zu erhöhen.
+552000001051001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Broadsword: Axis</color> zu erhöhen.
+552000001051002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Orthodox Raven</color> zu erhöhen.
+552000001051003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Absolute Royal</color> zu erhöhen.
+552000001051004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Prime Number</color> zu erhöhen.
+552000001051005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Espee Rapiere Next-G</color> zu erhöhen.
+552000001051006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Core Defender</color> zu erhöhen.
+552000001051007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Centipede</color> zu erhöhen.
+552000001051008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Stingray</color> zu erhöhen.
+552000001051009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Killer Hornet</color> zu erhöhen.
+552000001051010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bramble Spine</color> zu erhöhen.
+552000001051012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Syringe Rapier</color> zu erhöhen.
+552000001051013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Foam Sword</color> zu erhöhen.
+552000001051014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shiva Striscia</color> zu erhöhen.
+552000001051015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Slick Beetle</color> zu erhöhen.
+552000001051016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bahamut Rapier</color> zu erhöhen.
+552000001051017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Holiday Cane</color> zu erhöhen.
+552000001051018	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Giant Fork</color> zu erhöhen.
+552000001051020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Humus Rapier</color> zu erhöhen.
+552000001051021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Nautilus Spiral</color> zu erhöhen.
+552000001051022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Firefish</color> zu erhöhen.
+552000001051023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Deroplatys</color> zu erhöhen.
+552000001051025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Candle Rapier</color> zu erhöhen.
+552000001051026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Luminary Sword</color> zu erhöhen.
+552000001051027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Hrotti</color> zu erhöhen.
+552000001051029	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001051030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Physician's Scalpel</color> zu erhöhen.
+552000001051031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Dragontail Sword</color> zu erhöhen.
+552000001051032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Desperado Rapier</color> zu erhöhen.
+552000001052001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>V39</color> zu erhöhen.
+552000001052002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pulse Gun</color> zu erhöhen.
+552000001052003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Serpent Eater</color> zu erhöhen.
+552000001052004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Thunderbird</color> zu erhöhen.
+552000001052005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Tranquilizer Gun</color> zu erhöhen.
+552000001052006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>SSR1976</color> zu erhöhen.
+552000001052007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mad Minute</color> zu erhöhen.
+552000001052008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Killer Falcon</color> zu erhöhen.
+552000001052009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Bald Eagle</color> zu erhöhen.
+552000001052010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Black Rifle</color> zu erhöhen.
+552000001052013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Nightjar</color> zu erhöhen.
+552000001052014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rubber Band Gun</color> zu erhöhen.
+552000001052015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Featherscatter</color> zu erhöhen.
+552000001052016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Barn Swallow</color> zu erhöhen.
+552000001052017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Pumpkin Blaster</color> zu erhöhen.
+552000001052019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rifle of Levin</color> zu erhöhen.
+552000001052020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Holiday Revolver</color> zu erhöhen.
+552000001052021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Vivi's Magical Gun</color> zu erhöhen.
+552000001052022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rose Musket</color> zu erhöhen.
+552000001052023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Turks' Rifle</color> zu erhöhen.
+552000001052025	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Marine Shooter</color> zu erhöhen.
+552000001052027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Eligor Rifle</color> zu erhöhen.
+552000001052029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rifle of the Hunt</color> zu erhöhen.
+552000001052030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Spirit Demon Rifle</color> zu erhöhen.
+552000001052031	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shinra Ceremonial Rifle</color> zu erhöhen.
+552000001052032	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001052034	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Desperado Rifle</color> zu erhöhen.
+552000001052036	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001056001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Type-90 Longsword</color> zu erhöhen.
+552000001056002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Greatsword (A)</color> zu erhöhen.
+552000001056003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Type-91 Two-Hander</color> zu erhöhen.
+552000001056004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shinra Greatsword: Model I</color> zu erhöhen.
+552000001056005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>CC Alloy Greatsword</color> zu erhöhen.
+552000001056006	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Stalwart Integrity</color> zu erhöhen.
+552000001056007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Innocent Warrior</color> zu erhöhen.
+552000001056008	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Gargantuan Monolith</color> zu erhöhen.
+552000001056009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sequoiadendron</color> zu erhöhen.
+552000001056010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Tranquility</color> zu erhöhen.
+552000001056011	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Orchard Shovel</color> zu erhöhen.
+552000001056012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ultimate Type-90 Longsword</color> zu erhöhen.
+552000001056013	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Cyan's Blade</color> zu erhöhen.
+552000001056014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Mythril Slasher</color> zu erhöhen.
+552000001056015	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Volcanic Heat</color> zu erhöhen.
+552000001056016	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Titan Blade</color> zu erhöhen.
+552000001056017	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Turks' Blade</color> zu erhöhen.
+552000001056019	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Greatsword of the Worthy</color> zu erhöhen.
+552000001056020	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Blade of the Hunt</color> zu erhöhen.
+552000001056021	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Penance Blade</color> zu erhöhen.
+552000001056022	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Aufblasbares Panzerschwert</color> zu erhöhen.
+552000001056023	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Rhad Blade</color> zu erhöhen.
+552000001056025	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001056026	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Ghost Ensis</color> zu erhöhen.
+552000001056027	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Master Tonberry's Blade</color> zu erhöhen.
+552000001056028	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Lightning's Sword</color> zu erhöhen.
+552000001056029	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Sea Dragon Greatsword</color> zu erhöhen.
+552000001056030	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Festive Blade</color> zu erhöhen.
+552000001056032	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Festival Umbrella</color> zu erhöhen.
+552000001060001	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Masamune</color> zu erhöhen.
+552000001060002	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Shiranui</color> zu erhöhen.
+552000001060003	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Osafune</color> zu erhöhen.
+552000001060004	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kotetsu</color> zu erhöhen.
+552000001060005	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kikuichimonji</color> zu erhöhen.
+552000001060007	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Muramasa</color> zu erhöhen.
+552000001060008	Kann im <command_color=common_03>Mako-Gem-Tausch</color> gegen seltene Gegenstände eingetauscht werden.
+552000001060009	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Divine Steed Blade</color> zu erhöhen.
+552000001060010	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Starsoul Blade</color> zu erhöhen.
+552000001060012	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Omega Wing</color> zu erhöhen.
+552000001060014	Wird verwendet, um <command_color=common_03>die Seltenheit</color> der Waffe <command_color=common_03>Kusanagi</color> zu erhöhen.
+552000002020051	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020052	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020053	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020061	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020062	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020063	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020071	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020072	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020073	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020081	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020082	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020083	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020091	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020092	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020093	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020101	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020102	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020103	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020121	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020122	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020123	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020131	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020132	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020133	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020141	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020142	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020143	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020151	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020153	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020161	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020162	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020163	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020171	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020172	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020173	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020181	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020182	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020183	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020191	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020192	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020193	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020201	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020202	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020203	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020221	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020222	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020223	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020231	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020232	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020233	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020241	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020242	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020243	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020251	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020252	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020253	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020261	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020262	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020263	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020271	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020272	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020273	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020281	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020282	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020283	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020291	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020292	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020293	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020301	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020302	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020303	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020321	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020322	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020323	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020331	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020332	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020333	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020341	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020342	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020343	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020351	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020352	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020353	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002020361	Wird für die <command_color=common_03>Siegesziehung</color> verwendet.
+552000002020362	Wird für die <command_color=common_03>Silber-Siegesziehung</color> verwendet.
+552000002020363	Wird für die <command_color=common_03>Gold-Siegesziehung</color> verwendet.
+552000002030061	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030062	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030063	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030081	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030082	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030091	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030092	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030093	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030101	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030102	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030111	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030112	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030113	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030121	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030122	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030123	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030131	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030132	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030133	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030141	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030151	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030152	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030153	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030161	Kann im <command_color=common_03>Tausch „Attack of the Dark Army General“</color> gegen Gegenstände eingetauscht werden.
+552000002030162	Kann im <command_color=common_03>Tausch „Attack of the Dark Army General“</color> gegen Gegenstände eingetauscht werden.
+552000002030163	Kann im <command_color=common_03>Tausch „Attack of the Dark Army General“</color> gegen Gegenstände eingetauscht werden.
+552000002030164	Kann im <command_color=common_03>Tausch „1st Anniv. Event Weapon Medal“</color> gegen Gegenstände eingetauscht werden.
+552000002030171	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030172	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030173	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030174	Wird zur Synthese von Materia verwendet.
+552000002030175	Wird zur Synthese von Materia verwendet.
+552000002030176	Wird zur Synthese von Materia verwendet.
+552000002030181	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030182	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030183	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030184	Gibt zufällig einen Gegenstand. Kann unter <command_color=common_03>Itemboxen</color> im Inventar geöffnet werden.
+552000002030191	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030192	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030201	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030202	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030203	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030204	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030221	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030231	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030232	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030241	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030242	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030251	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030252	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030253	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030261	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030262	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030263	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030271	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030272	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030273	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030281	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030282	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030283	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030291	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030292	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030293	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030307	Wird zur Synthese von Materia verwendet.
+552000002030308	Wird zur Synthese von Materia verwendet.
+552000002030309	Wird zur Synthese von Materia verwendet.
+552000002030311	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030312	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030313	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030314	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030331	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030332	Kann im <command_color=common_03>Tausch „Trial of the Summons (Fury)“</color> gegen Waffen eingetauscht werden.
+552000002030341	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030351	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030352	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030353	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030361	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030362	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030363	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030371	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030372	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030373	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030381	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030382	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030383	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030384	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030391	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030392	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030393	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030401	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030402	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030403	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030411	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030412	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030413	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030414	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030415	Wird verwendet, um besondere Ausrüstung aus <command_color=common_03>Event-Missionen</color> zu erhalten.
+552000002030416	Wird verwendet, um besondere Ausrüstung aus <command_color=common_03>Event-Missionen</color> zu erhalten.
+552000002030417	Wird verwendet, um besondere Ausrüstung aus <command_color=common_03>Event-Missionen</color> zu erhalten.
+552000002030421	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030422	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030423	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030431	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030461	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030471	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030472	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030473	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030481	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030482	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030483	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030491	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030501	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030502	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030503	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030521	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030522	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030523	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030531	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030532	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030533	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002030534	Kann im <command_color=common_03>Verstärkungstausch</color> gegen Gegenstände eingetauscht werden.
+552000002080021	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002080022	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002080023	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002080031	Kann im <command_color=common_03>Tausch „Weapon Enhancement Rally Event“</color> gegen Gegenstände eingetauscht werden.
+552000002080032	Kann im <command_color=common_03>Tausch „Weapon Enhancement Rally Event“</color> gegen Gegenstände eingetauscht werden.
+552000002080041	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002080042	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002080043	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110011	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110012	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110013	Kann im <command_color=common_03>Event-Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110021	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110022	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110023	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110024	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110025	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110031	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110032	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110033	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110034	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110035	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110041	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110042	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002110043	Kann im <command_color=common_03>Event-exklusiven Tausch</color> gegen Gegenstände eingetauscht werden.
+552000002130011	Kann im <command_color=common_03>Tausch „Chaos of the Corrupted“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130012	Kann im <command_color=common_03>Tausch „Chaos of the Corrupted“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130013	Kann im <command_color=common_03>Tausch „Chaos of the Corrupted“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130014	Kann im <command_color=common_03>Tausch „Chaos of the Corrupted“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130015	Kann im <command_color=common_03>Tausch „Chaos of the Corrupted“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130016	Kann im <command_color=common_03>Tausch „Chaos of the Corrupted“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130017	Kann im <command_color=common_03>Tausch „Chaos of the Corrupted“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130051	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130052	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130053	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130054	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130055	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130056	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130057	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130058	Kann im <command_color=common_03>Tausch „Rampage of Ruin“</color> gegen Waffen eingetauscht werden.\n \n*Dieser Gegenstand hat ein Ablaufdatum.
+552000002130071	Kann im <command_color=common_03>Tausch „The First Clash“</color> gegen Waffen eingetauscht werden.
+552000002130091	Kann im <command_color=common_03>Tausch „The Second Clash“</color> gegen Gegenstände eingetauscht werden.
+552000002130101	Kann im <command_color=common_03>Tausch „The Third Clash“</color> gegen Gegenstände eingetauscht werden.
+552000002130111	Kann im <command_color=common_03>Tausch „The Fourth Clash“</color> gegen Waffen eingetauscht werden.
+552000002130121	Kann im <command_color=common_03>Tausch „The Fifth Clash“</color> gegen Waffen eingetauscht werden.
+552000002130131	Kann im <command_color=common_03>Tausch „The Sixth Clash“</color> gegen Waffen eingetauscht werden.
+552000002130141	Kann im <command_color=common_03>Tausch „Rancorous Assault“</color> gegen Gegenstände eingetauscht werden.
+552000004001011	Schaltet Knoten im Gegnerfähigkeits-Stream frei.\nKann im <command_color=common_03>Gegnerfähigkeits-Stream \"Army of One\"</color> verwendet werden.
+552000004002011	Schaltet Knoten im Gegnerfähigkeits-Stream frei.\nKann im <command_color=common_03>Gegnerfähigkeits-Stream \"Whirling Ravager\"</color> verwendet werden.
+552000004003011	Schaltet Knoten im Gegnerfähigkeits-Stream frei.\nKann im <command_color=common_03>Gegnerfähigkeits-Stream \"Shadow Flare\"</color> verwendet werden.
+552000004004011	Schaltet Knoten im Gegnerfähigkeits-Stream frei.\nKann im <command_color=common_03>Gegnerfähigkeits-Stream \"Super Nova\"</color> verwendet werden.

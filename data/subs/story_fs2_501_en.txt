@@ -1,0 +1,5 @@
+## fs2ラストマサムネ登場
+45,85,Angeal,Das ist also das Masamune...,bottom
+240,140,Alissa,Sieh nur，Sephiroth.\nDein Schwert. Nimm es.,bottom
+390,32,Sephiroth,Ja.,bottom
+1078,172,Masamune,Ich werde urteilen，ob du würdig bist，\ndiese Klinge zu führen.,bottom

@@ -1,0 +1,155 @@
+602001	Einstellungen
+602012	Empfohlen
+602020	Kampf
+602034	Benachrichtigungen
+602039	Aus
+602040	An
+602046	Abbrechen
+602054	Aufgeben
+602056	Krisenlevel
+602057	Menü
+602061	Kampfinfo
+602064	Aktuelle Punkte
+602070	Siegel zerstört
+602071	Max. Schaden in 1 Angriff
+602078	Bestätigen
+602079	Bestätigen
+602080	Aufgeben
+602082	Bestätigen
+602083	Abbrechen
+602086	Gesamte Kampfzeit
+602087	Verbrauchtes ATB gesamt
+602088	Erlittener Schaden gesamt
+602092	Dungeon-Info
+602093	Gegner-Info
+602094	Punktebonus
+602097	Aktuelle Punkte
+602098	Symbolgegner-Info
+602106	Fortsetzen
+602114	Missionsinfo
+602117	Aufgeben
+602122	Standard
+602124	Tutorial überspringen
+602135	Vorschau
+602002	Spiel
+602003	Leistungseinstellungen
+602004	Grafikeinstellungen
+602005	Bildqualität und Leistung einstellen.\nDie für dein Gerät empfohlene Einstellung ist markiert.
+602006	Auto-Umwandlung
+602007	Auto-Umwandlung
+602008	Erhältst du eine doppelte Waffe, werden Waffen mit gleicher oder niedrigerer Seltenheit automatisch in Gegenstände umgewandelt.
+602009	Warnungseinstellungen
+602010	Kaufwarnungen
+602011	Zeigt eine Warnung an, wenn du im Monat insgesamt mehr als 100.000 Yen ausgeben willst.
+602014	Ton
+602015	Lautstärke
+602016	Musik
+602017	Lautstärke der Hintergrundmusik einstellen.
+602018	Soundeffekte/Stimmen
+602019	Lautstärke der Soundeffekte und Charakterstimmen einstellen.
+602021	Auto-Einstellungen
+602022	Auto-Einstellungen
+602023	Auto-Einstellungen im Kampf beibehalten.
+602024	Kameraeinstellungen
+602025	Kampfkamera
+602026	Kameramodus für Kämpfe festlegen.
+602027	Standard
+602028	Dynamisch
+602029	Story-Einstellungen
+602030	Kämpfe überspringen
+602031	Kämpfe in bereits abgeschlossenen Storys überspringen.
+602032	Inszenierung überspringen
+602033	Überspringt die Auftritts- und Abgangsszenen von Bossen in bereits abgeschlossenen Kämpfen.
+602035	Benachrichtigungen
+602036	Ausdauer voll
+602037	Synthese abgeschlossen
+602038	Chocobo-Expedition abgeschlossen
+602041	An (einzeln)
+602042	Leistungseinstellungen
+602043	Standardeinstellungen
+602044	Standardeinstellungen
+602045	Auf Standardeinstellungen zurücksetzen?
+602047	OK
+602048	Niedrig
+602049	Mittel
+602050	Hoch
+602051	Pause
+602052	Verlauf
+602060	Fähigkeitsinfo
+602062	Punkteinfo
+602065	Punkteaufschlüsselung
+602066	Bonus für abgeschlossene Kämpfe gesamt
+602067	Abschlüsse mit Limit Break/Beschwörung gesamt
+602068	Overkill-Schaden gesamt
+602069	Schwächen ausgenutzt
+602073	Spiel unterbrechen
+602074	Spiel unterbrechen?
+602075	Story unterbrechen?
+602076	Spiel unterbrechen?
+602081	Aufgeben?
+602091	Noch {0}:{1}
+602095	Party-Info
+602096	Karte
+602099	Diese Karte existiert nicht.
+602100	Auto-Umwandlung wurde aktiviert.\n\nDoppelte Waffen mit gleicher oder niedrigerer Seltenheit\nwerden beim Erhalt automatisch umgewandelt.
+602101	Einstellungen übernehmen
+602102	Die Einstellungen wurden geändert.\nDu kehrst zum Titelbildschirm zurück.\nFortfahren?
+602103	*Wenn du diese Einstellung änderst, kehrst du zum Titelbildschirm zurück.
+602104	*Doppelte Waffen mit gleicher Seltenheit wie deine eigenen.\n\n*Doppelte Waffen mit niedrigerer Seltenheit als deine eigenen.
+602105	*Die Umwandlung gilt ab der nächsten erhaltenen Waffe.
+602109	Ultra
+602110	Grafikeinstellungen
+602111	Anzeige von Buffs/Debuffs
+602112	Details der Buff-/Debuff-Symbole
+602113	Stufen der Buff- und Debuff-Symbole im Kampf anzeigen.
+602115	: Tippen, um Symbolgegner anzuzeigen
+602116	Willst du wirklich aufgeben?
+602118	Spieleinstellungen auf Standard zurücksetzen?
+602119	Toneinstellungen auf Standard zurücksetzen?
+602120	Kampfeinstellungen auf Standard zurücksetzen?
+602121	Benachrichtigungseinstellungen auf Standard zurücksetzen?
+602123	*Die Grafikeinstellungen werden nicht geändert.
+602125	Das Tutorial wurde übersprungen.\nBitte beginne erneut über den Titelbildschirm.
+602126	Benachrichtigung für zeitlich begrenzte Gegenstände
+602127	Chat-Anzeige
+602128	Koop-Kampf-Benachrichtigungen
+602129	Benachrichtigungen über Koop-Kampfeinladungen anzeigen.
+602130	Gildenkampf-Benachrichtigungen
+602131	Benachrichtigungen über Gildenkampf-Ergebnisse anzeigen.
+602132	Bonuskampf-Benachrichtigungen
+602133	Benachrichtigungen über freigeschaltete Bonuskämpfe anzeigen.
+602134	Stempel-Einstellungen
+602136	Vor dem Verwenden von Stempeln automatisch eine Vorschau zeigen.
+602137	Chat-Einstellungen
+602138	Sprachausgabe
+602139	Symbol für Sprachausgabe anzeigen.
+602140	Auf Standardeinstellungen zurücksetzen?
+602141	Highwind-Gegenstände: Maximum erreicht
+602142	Auto-Fähigkeiten
+602143	Auto-Limit-Fähigkeiten
+602144	Ist der Auto-Kampf aktiv, werden Fähigkeiten automatisch ausgelöst, sobald die Limit- oder Beschwörungsleiste voll ist.
+602145	Auto-U-C-Fähigkeiten
+602146	Ist der Auto-Kampf aktiv, werden U-C-Fähigkeiten automatisch ausgelöst, sobald die Leiste voll ist.
+602147	Auto-Umwandlung von Waffen
+602148	Auto-Umwandlung wurde aktiviert.\nWaffen, die folgende Bedingungen erfüllen, werden automatisch in Gegenstände umgewandelt:
+602149	Bewegungsgeschwindigkeit
+602150	Bewegungstempo im Dungeon
+602151	Bewegungsgeschwindigkeit der Charaktere in Dungeons festlegen.
+602153	Dungeon-Einstellungen
+602154	Auf Standardeinstellungen zurücksetzen?
+602155	Auto-C-Fähigkeiten (bei manueller Steuerung)
+602156	An: Nicht gesteuerte Charaktere setzen automatisch C-Fähigkeiten ein.\nAus: Nicht gesteuerte Charaktere führen nur normale Angriffe aus.
+602157	Kameraeinstellung
+602158	Kamerabewegung: Fähigkeiten
+602159	Die Kamera folgt der Aktion, wenn im Kampf Fähigkeiten eingesetzt werden.
+602160	Auto-O-Fähigkeiten
+602161	Ist der Auto-Kampf aktiv, werden O-Fähigkeiten automatisch ausgelöst, sobald sie voll aufgeladen sind.
+602162	Waffenumwandlungs-Info
+602163	Ist diese Einstellung AN, wird beim Erhalt verstärkter Waffen keine Umwandlungsinfo angezeigt.
+602164	Info-Anzeige
+602165	Ist der Auto-Kampf aktiv, werden Fähigkeiten automatisch ausgelöst, sobald die Limit-, Beschwörungs- oder E-Fähigkeitsleiste voll ist.
+602166	Auto-C-Fähigkeiten mit begrenztem Einsatz
+602167	Ist der Auto-Kampf aktiv, werden C-Fähigkeiten mit begrenztem Einsatz automatisch ausgelöst.
+602168	Automatischer\nQuest-Fortschritt
+602169	Buff-/Debuff-Beschriftung anzeigen
+602170	Buff-/Debuff-Beschriftungen im Kampf anzeigen.

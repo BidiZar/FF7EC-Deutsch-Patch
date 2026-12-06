@@ -1,0 +1,4 @@
+## END2
+10,25,Cloud,Hab dich.,bottom
+276,36,Sephiroth,Übernimm du.,bottom
+773,32,Sephiroth,Gut gemacht.,bottom

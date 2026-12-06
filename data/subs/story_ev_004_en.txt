@@ -1,0 +1,15 @@
+## 
+550,110,Aerith,Du hast ja Kissenabdrücke im Gesicht.\nDu musst geschlafen haben wie ein Stein.,bottom
+710,110,Aerith,Weißt du，gleich beginnt eine Aufführung\nvon <i>Loveless</i>...,bottom
+830,90,Aerith,und ich habe zwei Karten dafür.\nLass uns hingehen.,bottom
+930,120,Aerith,Außerdem hat das Riesenrad ein Angebot\nfür Pärchen─nur für kurze Zeit.,bottom
+1060,100,Cloud,Für <i>Pärchen</i>? Also...?,bottom
+1170,110,Aerith,Das überlasse ich deiner Fantasie.\nSo macht's mehr Spaß.,bottom
+1310,30,Cloud,Und die anderen?,bottom
+1350,80,Aerith,Vergiss sie.\nZumindest für jetzt.,bottom
+1500,60,Aerith,Komm schon.,bottom
+1670,65,Durchsage,Achtung，Gäste des Event Square.,bottom
+1750,115,Durchsage,Würde „Maycomb Blume“─ich wiederhole，„Maycomb Blume“...,bottom
+1870,150,Durchsage,sich bitte baldmöglichst an einen Mitarbeiter wenden.\nVielen Dank.,bottom
+2685,35,Platzanweiser,Herzlichen Glückwunsch.,bottom
+2825,55,Platzanweiser,Möchten <i>Sie</i> es singen?,bottom

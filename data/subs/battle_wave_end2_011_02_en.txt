@@ -1,0 +1,14 @@
+## END2
+254,66,Barret,Hände hoch! Sofort!,bottom
+438,60,Barret,Lass das Spielzeug lieber da，wo ich's sehen kann...,bottom
+516,61,Barret,sonst hast du ein Loch im Kopf.,bottom
+604,43,Barret,Also dann...,bottom
+712,129,Barret,Ihr habt einiges zu verantworten.\nViel Blut klebt an euren Händen...,bottom
+885,66,Tseng,Du brauchst einen Schuldigen.,bottom
+1311,71,Tseng,Ich empfehle einen Blick in den Spiegel.,bottom
+1423,83,Tseng,Für uns allerdings hat sich einiges geändert.,bottom
+1518,159,Tseng,Ihr werdet zwar weiter gesucht，aber wenn ihr\nuns nicht in die Quere kommt，lassen wir euch in Ruhe.,bottom
+1722,49,Barret,Ach ja? Blödsinn!,bottom
+1858,55,Tseng,Pass für mich auf Aerith auf.,bottom
+2147,25,Tseng,Elena!,bottom
+2503,35,Barret,Gut gemacht，Red!,bottom

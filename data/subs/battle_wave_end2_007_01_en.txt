@@ -1,0 +1,14 @@
+## END2
+20,160,,Um ihre Verfolger abzuschütteln，\nbeschließen sie，das Sumpfland zu durchqueren.,center
+200,160,,Doch dafür brauchen sie\ndie Hilfe von Chocobos.,center
+390,60,Piko,Kweh!,bottom
+457,45,Aerith,Aww，ist der nicht süß?,bottom
+731,49,Aerith,Weißt du，die sind sich irgendwie ähnlich!,bottom
+1000,47,Barret,Was will der denn jetzt?,bottom
+1094,76,Aerith,Ob er vielleicht noch Hunger hat?,bottom
+1220,73,Tifa,Sorry... Das war alles，was wir hatten.,bottom
+1300,45,Piko,Kweh...,bottom
+1384,81,Aerith,Aber weißt du，wo es mehr gibt?\nBei Bill!,bottom
+1477,45,Piko,Kweh!,bottom
+1600,59,Red XIII,Also zurück zur Farm.,bottom
+1666,25,Aerith,Komm!,bottom

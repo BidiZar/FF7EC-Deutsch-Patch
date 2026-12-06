@@ -1,0 +1,8 @@
+## ff7 魔晄キャノンvsダイヤウェポン
+1230,60,Tifa,Worauf zielt es?,bottom
+1295,60,Red XIII,Midgar!,bottom
+1360,80,Barret,Marlene!,bottom
+1805,40,Barret,Whoa...,bottom
+1855,55,Red XIII,Es ging direkt durch Weapon...,bottom
+2000,70,Cloud,Das ist es!\nDas wahre Ziel ist Sephiroth!,bottom
+2071,70,Cloud,Der Nordkrater!,bottom

@@ -1,0 +1,19 @@
+## CCオープニング
+#330,150,,[μ]-εγλ2000
+1470,120,Signalgeber,Wutai-Truppen haben den \nShinra-Express MK93 II entführt.
+1620,90,Signalgeber,Der Zug fährt derzeit Richtung Midgar Sektor 8. 
+1725,90,Signalgeber,Ein SOLDAT-Agent wird eingesetzt，\num die Lage zu bereinigen.
+1860,240,Signalgeber,Wir gehen planmäßig vor.\nMissionsbeginn in 3，2，1，jetzt. Mission starten.
+2100,60,Signalgeber,Agent ist bereit zum Einsatz.
+2190,60,Angeal,Der Zug wurde von Wutai-Truppen überrannt.
+2280,60,Angeal,Schalte sie aus und bring den Zug wieder unter Kontrolle.
+2370,30,Zack,Oh ja!
+2430,30,Angeal,Sei ernst!
+2790,30,Angeal,Zack!
+3015,60,Angeal,Zack，konzentrier dich!
+3120,90,Angeal,In diesem Zug sind keine Shinra-Truppen.\nVerstanden?
+3585,75,Zack,Dir auch hallo!
+3930,30,Zack,Kommt und holt's euch!
+4900,100,Zack,SOLDAT Second Class Zack，im Einsatz!
+5370,180,Signalgeber,Zug MK93 II umgeleitet zum \nBahnhof Sektor 1 nahe Mako-Reaktor 1.
+5550,60,Signalgeber,Weiter mit Missionsphase 2 \nund Überwachungsstufe ändern...

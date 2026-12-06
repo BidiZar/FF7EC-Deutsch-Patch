@@ -1,0 +1,160 @@
+300002	{0} Lv.{1} <{2}>
+300003	Aktuelle Punkte
+300004	Punktedetails
+300005	Party-Details
+300006	Gewählter Effekt auf die Party angewendet.\nDurch den Sieg über den Boss wurden alle Gegner im Dungeon stärker.
+300007	<{0} Stunden>
+300008	Erstmals/Gestapelt
+300009	Werte
+300010	Elem.-Res.
+300011	Status-Res.
+300012	Taktik
+300013	Dungeon
+300014	Item verwenden
+300015	Wähle ein Item.
+300016	Zurücksetzen
+300017	Das gewählte Item wurde noch nicht verwendet. Fortfahren?
+300018	Im Besitz: {0}
+300022	Keine Items.
+300023	Dieses Gerät unterscheidet sich von dem, mit dem dieser Dungeon zuletzt gespielt wurde.\nSpeicherdaten löschen und beginnen?
+300024	Siegel zerstört: {0}
+300025	Aktuelle Gefahrenstufe
+300026	Beenden
+300027	Pause
+300028	{0} {1} x{2} erhalten
+300029	{0} x{1} erhalten
+300030	Episodenauswahl
+300031	Gesprächsverlauf
+300032	Trance-Fähigkeit
+300033	Gesamtstärke: {0:+#;-#;--}
+300034	Debuff-Resistenz
+300035	Aktivierungs-\nBuff
+300036	Wähle eine Trance-Fähigkeit.
+300037	Wegen eines Daten-Updates kann der Spielstand nicht fortgesetzt werden.\nSpeicherdaten löschen und neu beginnen?
+300038	Elem.-Schaden
+310001	DUNGEON GESCHAFFT
+310002	DUNGEON GESCHEITERT
+310003	Tippen zum Fortfahren
+310004	LB/Beschwörungs-Finisher:
+310005	Overkill-Schaden:
+310006	Elementschwäche getroffen:
+310007	Siegel zerstört:
+310008	ATB-Verbrauch:
+310009	Kumulierte Kampfzeit:
+310010	Kumulierter erlittener Schaden:
+310011	Kampfunfähig:
+310012	Max. Schaden:
+310013	Boss besiegt:
+310014	Items verwendet:
+310015	Punkte-Buff:
+310016	Kampfabschluss-Bonus
+310017	Ungeheilt-Bonus
+310018	Charakterbonus
+310019	Party-Bonus
+310020	Dungeon-Abschlussbonus
+310021	Gesamtpunkte
+310022	Belohnung für Rang {0} erhalten
+310023	Keine Belohnungen.
+310024	Schwierigkeit Lv. {0}
+310025	Aktion
+310026	Öffnen
+310027	Trance-Fähigkeit A
+310028	Trance-Fähigkeit B
+310029	Trance-Fähigkeit C
+310030	Auswählen
+310031	Bestätigen
+310032	Zurück
+310033	Wähle einen Charakter für das Item.
+310034	GEWÄHLTES ITEM
+310035	Charakter wählen
+310036	Sofort-Items
+310037	Wähle ein Sofort-Item.
+310039	Belohnungen (Rang {0})
+310040	Dungeon-Ergebnis
+310041	Technikbonus gesamt
+310042	Extrabonus
+310043	Abschlussbonus
+310044	NEUER REKORD
+310045	Belohnungen
+310046	Folgende Dungeons wurden freigeschaltet.
+310047	Überspringen
+310048	Der Inhalt wird übersprungen.\nFortfahren?
+310049	Du wurdest besiegt.\nErneut versuchen?
+310050	Home
+310051	Verwerfen
+310052	Es gibt unterbrochene Daten.\nMöchtest du fortsetzen?\n*Wenn du nicht fortsetzt, werden die Daten verworfen.
+310053	Später
+310054	Es gibt unterbrochene Daten.\nMöchtest du fortsetzen?
+310055	Es gibt unterbrochene Daten.\nMöchtest du fortsetzen?\n*Auch bei Abbrechen werden die Daten nicht verworfen.
+310056	Es gibt unterbrochene Daten aus einem anderen Dungeon.\nDaten verwerfen und diesen Dungeon herausfordern?\n*Bei Abbrechen werden die Daten nicht verworfen.
+310057	Kampfergebnis
+310058	Kampfpunkte gesamt
+310059	Boss-Bonus
+310060	Bonus für unbenutzte Items
+310061	Speedrun-Bonus
+310062	Punkte-Buff-Bonus
+310063	Erstbelohnungen
+310064	Rang {0}
+310065	ANOTHER DUNGEON
+310066	START
+310067	ENDE
+310068	GESCHAFFT
+310069	Ein extrem starker Boss wartet.\nKampf beginnen?\n*Besiege diesen Boss, um den Dungeon abzuschließen.
+310070	EP-Übersicht
+310071	Buff verleihen
+310072	Debuff zufügen
+310073	Trance-Fähigkeiten
+310074	Aktuelle Punkte
+310075	Besiegte Symbolgegner
+310076	Besiegt: {0}
+310077	Krisenstufe erhöht: Lv.{0}
+310078	Das Gegnerlevel ist gestiegen.
+310085	Gesamtpunkte {0}+
+310086	SYMBOL-BOSS\nBESIEGT
+310087	{0} verlässt vorübergehend die Party.
+310088	Erneut versuchen
+310089	Beenden
+310091	Speichern
+310092	Speicherdaten
+310093	Speichern und beenden
+310094	Laden
+310095	Speichern / Laden
+310096	Überschreiben
+310097	Überschreiben
+310098	Überschreiben + Beenden
+310099	Spielstand fortsetzen
+310100	Shop
+310101	Gespeichert.
+310102	Geladen.
+310103	Abbrechen
+310104	*Unterbrochene Daten gehen beim Abschließen oder Aufgeben einer Stufe verloren.
+310105	Fortschritt speichern?
+310106	Fortschritt speichern?
+310107	*Nicht genug {0}.
+310108	Speicherdaten laden?
+310109	Kampf verloren.\nVom Spielstand aus erneut versuchen?
+310110	Erneut versuchen
+310111	Erneut versuchen
+310112	Beenden
+310113	*Beenden: zurück zur Story-Auswahl.\n*Erneut versuchen: zurück zum Kampfbeginn.
+310114	Erstabschluss-Belohnungen
+310115	Speichern
+310116	Überschreiben
+310117	Benötigt {0}
+310118	Erneut versuchen
+310119	Gesamtstärke\n
+310120	Item nicht im Besitz.
+310121	*Beenden: zurück zur Story-Auswahl.\n*Erneut versuchen: zurück zum Kampfbeginn.
+310122	Keine Items gewählt.
+310123	Kein Charakter gewählt.
+310124	Beim erneuten Versuch geht es kurz vor Kampfbeginn weiter.\nAuch wenn du beendest, kannst du mit den unterbrochenen Daten fortsetzen.
+310125	Beim erneuten Versuch geht es kurz vor Kampfbeginn weiter.
+310126	Im Besitz
+310127	Wenn du aufgibst, wird dein Dungeon-Schlüssel nicht zurückgegeben.
+310128	{0} {1} x{2} erhalten
+310129	{0} x{1} erhalten
+310131	Diese Tür ist verschlossen.\nTür aufschließen?
+310132	Speicherdaten überschreiben?
+310133	Speichern / Laden
+310134	Speicherdaten gefunden.\nÜberschreiben oder vorhandene Speicherdaten laden?
+310135	Charaktere

@@ -1,0 +1,108 @@
+540000325073003	Barriere
+141000000000000	Die Stärke der nächsten mächtigen Fähigkeit steigt mit der Dauer der Stream-Phase.
+141000000000001	Alle Gegner in der Stream-Phase führen einen gemeinsamen Angriff aus. Zerstöre Siegel, um sie kampfunfähig zu machen und den Angriff zu verhindern.
+141000000000002	Stellt während der Stream-Phase nach und nach eigene KP wieder her.
+141000000000003	Gegner in der Stream-Phase wollen fliehen. Zerstöre Siegel, um sie kampfunfähig zu machen und daran zu hindern. Bei einer Flucht gibt es keine EP oder Items.
+141000000000004	Füllt während der Stream-Phase regelmäßig die Kraftleiste.
+141000000000005	Führt während der Stream-Phase zwei magische Angriffe hintereinander aus.
+141000000000006	Führt während der Stream-Phase drei magische Angriffe hintereinander aus.
+141000000010000	Konzentriert Angriffe auf ein einzelnes Ziel.
+141000000020000	Die Konterleiste füllt sich, wenn der Gegner von Fähigkeiten getroffen wird. Ist sie voll, setzt er eine mächtige Fähigkeit ein.
+141000000050000	Setzt eine mächtige Fähigkeit ein, sobald die Hellfire-Leiste voll ist. Je mehr Siegel zerstört wurden, desto geringer ist die Stärke der Fähigkeit.
+141000000050001	Setzt eine mächtige Fähigkeit ein, sobald die Watermelon's-Grudge-Leiste voll ist. Je mehr Siegel zerstört wurden, desto stärker ist die Fähigkeit.
+141000000080000	Macht ein einzelnes Ziel kampfunfähig. Es kann keine Fähigkeiten einsetzen und seine ATB-Leiste füllt sich nicht.
+141000000090000	Die Siegel von Buno D'rhad können erst zerstört werden, nachdem die Siegel seiner linken und rechten Hand zerstört wurden.
+141000010000000	Verringert den erlittenen Schaden.
+141000010000001	Verringert erlittenen Feuerschaden, erhöht aber erlittenen Eisschaden.
+141000010000002	Verringert erlittenen Eisschaden, erhöht aber erlittenen Feuerschaden.
+141000010000003	Verringert erlittenen Blitzschaden, erhöht aber erlittenen Wasserschaden.
+141000010000004	Verringert erlittenen Wasserschaden, erhöht aber erlittenen Blitzschaden.
+141000010000005	Verringert erlittenen Erdschaden, erhöht aber erlittenen Windschaden.
+141000010000006	Verringert erlittenen Windschaden, erhöht aber erlittenen Erdschaden.
+141000010000007	Verringert den erlittenen Schaden stark.
+141000010000008	Verringert erlittenen physischen Schaden stark, erhöht erlittenen Windschaden und verstärkt Wind-Angriffe.
+141000010000009	Verringert erlittenen physischen Schaden stark, erhöht erlittenen Eisschaden und verstärkt Feuer-Angriffe.
+141000010000010	Verringert erlittenen physischen Schaden stark, erhöht erlittenen Feuerschaden und verstärkt Eis-Angriffe.
+141000010000011	Verringert erlittenen Elementarschaden aller Elemente.
+141000010000012	Stellt während der Stream-Phase nach und nach eigene KP wieder her und verringert allen erlittenen Schaden.
+141000020000000	Senkt die eigene Verteidigung und magische Verteidigung.
+141000020000001	Erhöht den eigenen Angriff.
+141000020000002	Erhöht den eigenen Angriff und den erlittenen physischen Schaden.
+141000020000003	Erhöht den eigenen physischen und magischen Angriff nach und nach, je länger die Stream-Phase dauert.
+141000020000004	Erhöht den eigenen magischen Angriff.
+141000020000005	Erhöht den eigenen Angriff sowie den erlittenen physischen und magischen Schaden.
+141000020000006	Erhöht den eigenen Angriff und magischen Angriff sowie den erlittenen physischen und magischen Schaden.
+141000020010000	Konzentriert Angriffe auf ein einzelnes Ziel und verstärkt Feuer-Angriffe.
+141000020010001	Konzentriert Angriffe auf ein einzelnes Ziel und verstärkt Eis-Angriffe.
+141000020030000	Ruft während der Stream-Phase regelmäßig Verbündete herbei.
+141000020060000	Die Stärke der nächsten Fähigkeit steigt nach und nach mit der Dauer der Stream-Phase.
+540000310106005	Feuerinfusion
+540000310106006	Eisinfusion
+540000310106007	Blitzinfusion
+540000310106008	Wasserinfusion
+540000310106009	Erdinfusion
+540000310106010	Windinfusion
+540000310106011	Elementarinfusion
+540000310106012	Masamune in Bereitschaft
+540000310126002	Erwischt!
+540000310126003	Pyramide
+540000310156001	Link-Vorbereitung
+540000310156021	Konterwechsel
+540000320116313	Eisstoß
+540000320156002	Sturmschleier
+540000320156003	Feuerschleier
+540000320156004	Eisschleier
+540000320226003	Schildaufstellung α
+540000320226004	Schildaufstellung β
+540000320226005	Schildaufstellung γ
+540000320256002	Abwarten
+540000320256003	Weiter abwarten
+540000320256004	Geduldig abwarten
+540000320256007	Zweifach abwarten
+540000320256008	Zweifach weiter abwarten
+540000320256009	Zweifach geduldig abwarten
+540000320256011	Dreifach abwarten
+540000320256012	Dreifach weiter abwarten
+540000320256013	Dreifach geduldig abwarten
+540000320266101	Explosivkraft
+540000320276016	Klagelied der Königin
+540000320276017	Tränen der Königin
+540000320346002	Königliches Netz
+540000325016002	Kontermodus
+540000325016011	Blockademauer
+540000325016013	Zielscanner
+540000325026322	Big Bomber laden
+540000325026324	Big Bomber nachladen
+540000325026340	Ladeprogramm starten
+540000325026341	Ladeprogramm neu starten
+540000325056003	Hervorwürgen
+540000325066004	Getriebe-Boost
+540000325066007	Hoher Getriebe-Boost
+540000325066010	Ultra-Getriebe-Boost
+540000325076006	Auf der Jagd
+540000325086013	Bewahrung
+540000325106017	Einäschern
+540000325126005	Doppelzauber
+540000325126006	Dreifachzauber
+540000325136001	Synchronie
+540000325136002	Stimme des Landes
+540000325136004	Ruf des Landes
+540000325136005	Brüllen des Landes
+540000325136009	Wille des Landes
+540000325146001	Synchronie
+540000325146002	Stimme des Himmels
+540000325146004	Ruf des Himmels
+540000325146005	Brüllen des Himmels
+540000325146009	Wille des Himmels
+540000325166010	Zornig
+540000325166019	Heilung
+540000325176005	Verärgert
+540000325176011	Wutentbrannt
+540000325216004	Alarmiert
+540000325216007	Aufladen
+540000325236007	Batteriehilfe
+540000325246001	Wassermelonenhieb!!!
+540000325246006	Wassermelonen-Herausforderung
+540000325276001	Überwältigender Groll
+540000325306004	Sturmaufladung
+540000325426005	Waffenansturm

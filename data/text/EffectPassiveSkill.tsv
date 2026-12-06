@@ -1,0 +1,92 @@
+502051	KP +{0}%
+502054	HEILKRAFT +{0}%
+502057	PANG +{0}%
+502060	MANG +{0}%
+502063	PVER +{0}%
+502066	MVER +{0}%
+502090	GIFT-RES +{0}%
+502091	SCHWEIGEN-RES +{0}%
+502092	DUNKELHEIT-RES +{0}%
+502093	ERSCHÖPFUNG-RES +{0}%
+502094	NEBEL-RES +{0}%
+502095	SEDIERUNG-RES +{0}%
+502096	BETÄUBUNG-RES +{0}%
+502103	SCHLAF-RES +{0}%
+502105	VERWIRRUNG-RES +{0}%
+502001	Erhöht die KP.
+502002	Erhöht die HEILKRAFT.
+502003	Erhöht den PANG.
+502004	Erhöht den MANG.
+502005	Erhöht die PVER.
+502006	Erhöht die MVER.
+502007	Erhöht PANG/MANG.
+502008	Erhöht PVER/MVER.
+502009	Erhöht die Stärke von Feuerfähigkeiten.
+502010	Erhöht die Stärke von Eisfähigkeiten.
+502011	Erhöht die Stärke von Wasserfähigkeiten.
+502012	Erhöht die Stärke von Blitzfähigkeiten.
+502013	Erhöht die Stärke von Windfähigkeiten.
+502014	Erhöht die Stärke von Erdfähigkeiten.
+502015	Erhöht die Stärke von Lichtfähigkeiten.
+502016	Erhöht die Stärke von Dunkelfähigkeiten.
+502017	Erhöht die Feuerresistenz.
+502018	Erhöht die Eisresistenz.
+502019	Erhöht die Wasserresistenz.
+502020	Erhöht die Blitzresistenz.
+502021	Erhöht die Windresistenz.
+502022	Erhöht die Erdresistenz.
+502023	Erhöht die Lichtresistenz.
+502024	Erhöht die Dunkelresistenz.
+502025	Erhöht die Resistenz gegen Gift.
+502026	Erhöht die Resistenz gegen Schweigen.
+502027	Erhöht die Resistenz gegen Dunkelheit.
+502028	Erhöht die Resistenz gegen Erschöpfung.
+502029	Erhöht die Resistenz gegen Nebel.
+502030	Erhöht die Resistenz gegen Sedierung.
+502031	Erhöht die Resistenz gegen Betäubung.
+502032	Alle taktischen Fähigkeiten erhöht.
+502033	Erhöht die Taktikstärke beim Zufügen von Break.
+502034	Erhöht die Taktikstärke beim Angreifen.
+502035	Erhöht die Taktikstärke beim Verteidigen.
+502050	KP +{0}
+502052	KP +{0}/+{1}%
+502053	HEILKRAFT +{0}
+502055	HEILKRAFT +{0} / +{1}%
+502056	PANG +{0}
+502058	PANG +{0} / +{1}%
+502059	MANG +{0}
+502061	MANG +{0} / +{1}%
+502062	PVER +{0}
+502064	PVER +{0} / +{1}%
+502065	MVER +{0}
+502067	MVER +{0} / +{1}%
+502068	PANG/MANG +{0}
+502069	PANG/MANG +{0}%
+502070	PANG/MANG +{0} / +{1}%
+502071	PVER/MVER +{0}
+502072	PVER/MVER +{0}%
+502073	PVER/MVER +{0} / +{1}%
+502074	FEUER-STÄRKE +{0}%
+502075	EIS-STÄRKE +{0}%
+502076	WASSER-STÄRKE +{0}%
+502077	BLITZ-STÄRKE +{0}%
+502078	WIND-STÄRKE +{0}%
+502079	ERD-STÄRKE +{0}%
+502080	LICHT-STÄRKE +{0}%
+502081	DUNKEL-STÄRKE +{0}%
+502082	FEUER-RES +{0}%
+502083	EIS-RES +{0}%
+502084	WASSER-RES +{0}%
+502085	BLITZ-RES +{0}%
+502086	WIND-RES +{0}%
+502087	ERD-RES +{0}%
+502088	LICHT-RES +{0}%
+502089	DUNKEL-RES +{0}%
+502097	Beim Zufügen von Break: ATB-Tempo + {0}% / Auf MAX-Lv. {1} ATB-Kosten zurück\n Beim Angreifen: PANG/MANG +{2}% / Auf MAX-Lv. Limit-Leiste +{3}\n Beim Verteidigen: PVER/MVER +{4}% / Auf MAX-Lv. {5} KP zurück
+502098	Beim Zufügen von Break: ATB-Tempo +{0}% / Auf MAX-Lv. {1} ATB-Kosten zurück
+502099	Beim Angreifen: PANG/MANG +{0}% / Auf MAX-Lv. Limit-Leiste +{1}
+502100	Beim Verteidigen: PVER/MVER +{0}% / Auf MAX-Lv. {1} KP zurück
+502101	Passive Fähigkeiten
+502102	Erhöht die Resistenz gegen Schlaf.
+502104	Erhöht die Resistenz gegen Verwirrung.
+502110	Alle Verbündeten: {0}

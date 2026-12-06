@@ -1,0 +1,24 @@
+## ジュノン砲の3人
+170,293,Genesis,<i>„Unendlich geheimnisvoll ist das Geschenk der Göttin.\nSo suchen wir es und erheben uns in den Himmel.“</i>,bottom
+502,206,Genesis,<i>„Wellen kräuseln die Wasseroberfläche.\nDie wandernde Seele kennt keine Ruhe.“</i>,bottom
+785,72,Sephiroth,Loveless，Akt I.,bottom
+930,60,Genesis,Du erinnerst dich.,bottom
+1118,107,Sephiroth,Wie könnte ich nicht，wo du es mir\nso eingetrichtert hast?,bottom
+1360,62,Angeal,Unterschätz Sephiroth nicht.,bottom
+1463,31,Genesis,Hmpf，notiert...,bottom
+2374,86,Sephiroth,Ha! Ist das alles，was du kannst?,bottom
+2587,78,Angeal,Heil Sephiroth，was?,bottom
+2685,170,Genesis,Angeal，bleib zurück.\nIch nehme es allein mit Sephiroth auf.,bottom
+2857,40,Angeal,Genesis.,bottom
+2934,86,Genesis,Die Welt braucht einen neuen Helden.,bottom
+3100,37,Sephiroth,Hmpf，versuch's doch.,bottom
+3155,97,Genesis,So selbstgefällig...aber wie lange noch?,bottom
+4715,90,Angeal,Hört auf! Ihr zerstört hier alles!,bottom
+4835,63,Genesis,So redet man nicht mit einem Helden!,bottom
+6575,35,Angeal,Genug!,bottom
+6720,30,Sephiroth,Angeal...,bottom
+6780,54,Genesis,Aus dem Weg!,bottom
+7020,46,Angeal,Genesis!,bottom
+7315,47,Genesis,Nur ein Kratzer...,bottom
+7440,60,Genesis,Mir geht's gut. Keine Sorge.,bottom
+7800,250,Genesis,<i>„Auch wenn das Morgen keine Versprechen birgt，\nnichts wird meine Rückkehr verhindern.“</i>,bottom

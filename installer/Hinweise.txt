@@ -1,0 +1,47 @@
+﻿FINAL FANTASY VII EVER CRISIS - Deutsch-Patch
+=============================================
+
+Bitte vor der Installation lesen.
+
+WAS DER PATCH MACHT
+-------------------
+Der Patch übersetzt die Offline-Version von FINAL FANTASY VII EVER CRISIS
+ins Deutsche:
+  - komplette Story (Dialoge und Film-Untertitel)
+  - Menüs, Kampf, Missionen, Hilfe, Tutorials und Systemtexte
+
+Namen von Gegenständen, Waffen, Kostümen, Memoria, Gegnern, Orten und Events
+bleiben bewusst englisch (Ausnahme: Buster Sword = Panzerschwert).
+
+VORAUSSETZUNGEN
+---------------
+  - Installiertes Spiel mit dem FF7EC-Offline-Server
+    (im Spielordner liegen FF7EC.exe, FF7ECServer.exe, save und octo).
+  - Spiel und Server müssen während der Installation geschlossen sein.
+
+WIE ES FUNKTIONIERT
+-------------------
+Der Patch enthält nur die deutschen Texte, keine Spieldateien. Bei der
+Installation werden die betroffenen Originaldateien gesichert
+(Ordner _DE_Patch\backup im Spielordner) und die deutschen Texte direkt in
+deine vorhandenen Dateien eingebaut. Die Deinstallation stellt die
+Originale aus dieser Sicherung wieder her.
+
+Wichtig: Lösche den Ordner _DE_Patch nicht von Hand, sonst kann der Patch
+nicht mehr sauber entfernt werden.
+
+HAFTUNGSAUSSCHLUSS
+------------------
+  - Dies ist ein kostenloses Fanprojekt. Es steht in keiner Verbindung zu
+    Square Enix, Applibot oder Valve und wird von ihnen weder unterstützt
+    noch genehmigt.
+  - FINAL FANTASY, FINAL FANTASY VII EVER CRISIS sowie alle Figuren, Texte
+    und Daten gehören Square Enix Co., Ltd.
+  - Der Patch darf nicht verkauft werden. Er ist kostenlos und muss es
+    bleiben.
+  - Benutzung auf eigene Gefahr. Es wird keine Haftung für verlorene
+    Spielstände, eine beschädigte Installation oder sonstige Folgen
+    übernommen.
+
+Mit "Ich akzeptiere die Vereinbarung" bestätigst du, diese Hinweise gelesen
+zu haben.

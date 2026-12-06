@@ -1,0 +1,13 @@
+## dc_オメガの説明をするルクレツィア
+165,355,Lucrecia,<size=26pix><i>„Seele aus verderbter Erde geschaffen，die\nUnreinheit bändigt und den Strom läutert，um\nein ultimatives Schicksal herbeizurufen.“</i></size>,bottom
+580,190,Lucrecia,<i>„Seht den mächtigen Chaos，Omegas Knappen\nin die erhabenen Himmel.“</i>,bottom
+820,135,Lucrecia,<size=26pix>Auf diese Passage stieß ich beim Studium\nder Schriften der Alten—\nder Chroniken der Vorzeit.</size>,bottom
+1015,60,Lucrecia,Omega. Das Ende.,bottom
+1125,155,Lucrecia,Wie alle anderen fühlenden Wesen...,bottom
+1310,225,Lucrecia,...wird auch er aus dem Lebensstrom geboren.,bottom
+1725,175,Lucrecia,Doch sein einziger Zweck ist，den Planeten\nvon allem Lebendigen zu reinigen...,bottom
+1935,350,Lucrecia,...und ihre Seelen durch den Äther\nzu einem neuen Anfang zu führen.,bottom
+2810,115,Lucrecia,So wie das Leben durch unseren Planeten kreist...,bottom
+2945,170,Lucrecia,...kreist auch unser Planet durch das\nUniversum. Zumindest theoretisch.,bottom
+3215,248,Lucrecia,<size=26pix>Sicher ist jedoch: Wenn Omega erwacht，\nendet alles Leben，wie wir es\nkennen.</size>,bottom
+3610,250,Lucrecia,<size=26pix>Und wenn Omega seine Reise in den\nKosmos angetreten hat，wird unser Planet\nverdorren und sterben.</size>,bottom

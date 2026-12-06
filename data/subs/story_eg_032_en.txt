@@ -1,0 +1,18 @@
+## 4-1b
+5,165,Aerith,Warum sollte ich zum Trainieren herkommen?\nDas kann ich überall.,bottom
+265,155,Aerith,Ich wollte nur die Blumen sehen，aber dann\nkamt ihr und habt angefangen zu reden.,bottom
+435,155,,Du erinnerst dich an Zacks und Aeriths Gespräch\nund lächelst.,bottom
+605,150,Aerith,Was grinst du so?,bottom
+770,155,Aerith,Ich hab Zack versprochen，diese Seite von mir\nnicht mehr zu verstecken，okay?,bottom
+940,150,Aerith,Jedenfalls，Cloud，ich will mit dir reden.,bottom
+1105,145,Cloud,Mit mir...?,bottom
+1265,145,Aerith,Mit der Praktikumslehrkraft hab ich mich ausgesprochen，\naber nicht mit dir.,bottom
+1425,160,Aerith,Triff mich morgen auf dem Dach!\nWir haben noch eine Rechnung offen.,bottom
+1600,165,Cloud,Was? Du willst gegen mich kämpfen?,bottom
+1800,160,Aerith,<size=26pix>Ich hab den Titel Schläger Second Class.\nWenn du First willst，musst du\nerst an mir vorbei.</size>,bottom
+1975,170,Aerith,Ich hab auch Zack eingeladen，damit ich dich\nvor deinem Idol besiegen kann.,bottom
+2265,160,,Während du mit Cloud gehst，erzählst du ihm，\ndass Tifa will，dass er mit dem Kämpfen aufhört.,bottom
+2440,150,Cloud,Aber wenn Zack da ist，muss ich hin.,bottom
+2605,160,Cloud,Ich muss mich vor ihm beweisen.,bottom
+2860,145,Cloud,...Tut mir leid，dass ich geschwänzt hab.,bottom
+3020,170,Cloud,Aber ich glaube，ich hab's jetzt raus.\nUnd morgen gewinne ich den Kampf!,bottom

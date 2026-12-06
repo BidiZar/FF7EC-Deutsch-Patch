@@ -1,0 +1,11 @@
+## fs2 VSアリッサモンスター
+520,70,Angeal,Das wird hart...\nLass mich dir helfen.,bottom
+610,50,Sephiroth,Dieses Schwert...,bottom
+780,50,Sephiroth,Angeal.,bottom
+840,50,Angeal,Was?,bottom
+910,80,Sephiroth,Tut mir leid wegen allem.,bottom
+1010,50,Angeal,Mach dir keine Gedanken.,bottom
+1080,130,Angeal,Du bist vielleicht ein Cyborg.\nEine künstliche Tötungsmaschine.,bottom
+1240,100,Angeal,Ein falscher Held，aufgebaut，\ndamit Shinra gut dasteht.,bottom
+1370,120,Angeal,Aber selbst du hast Freunde.\nVergiss das nicht.,bottom
+1530,90,Sephiroth,Werde ich nicht...,bottom

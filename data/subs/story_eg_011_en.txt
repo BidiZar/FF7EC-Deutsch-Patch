@@ -1,0 +1,30 @@
+## 2-2
+20,165,,<size=26pix>Du hast vor der nächsten Stunde etwas Zeit，\nalso gehst du aufs Dach，um den\nLehrplan durchzusehen.</size>,center
+280,165,,Dich empfangen ein Wirbel aus Blütenblättern und\nein strahlend blauer Himmel. Da plötzlich...,center
+510,155,,Du hörst，wie jemand immer wieder\neinen Schläger schwingt.,center
+745,155,Cloud,Oh...?,bottom
+1215,145,Cloud,Und was machst du hier oben?,bottom
+1375,150,,Du sagst ihm，dass du frische Luft wolltest.,bottom
+1585,155,Cloud,Frische Luft? Okay...,bottom
+1835,160,,Du ermahnst Cloud sanft，nicht zu schwänzen.,bottom
+2045,150,Cloud,Ich schwänze nicht.,bottom
+2210,155,Cloud,Ich schnappe frische Luft，genau wie du.,bottom
+2465,155,,Während du Cloud beim Schwingen zusiehst，\nerinnerst du dich an dein Gespräch mit Tifa.,bottom
+2635,150,,Um das Gespräch am Laufen zu halten，\nfragst du ihn，ob er Baseball mag.,bottom
+2800,160,Cloud,Das ist kein Baseballtraining.,bottom
+3025,150,Cloud,Ich trainiere，um stärker zu werden，\ndamit ich jemanden besiegen kann.,bottom
+3190,155,Cloud,Noch bin ich nicht so weit，,bottom
+3360,150,Cloud,aber eines Tages schaffe ich es!,bottom
+3610,160,,Du fragst Cloud，wer dieser „Jemand“ ist.,bottom
+3785,150,Cloud,Du stellst ganz schön viele Fragen...,bottom
+3950,150,Cloud,Ich meine Midgards Schläger First Class，Zack.,bottom
+4115,155,Cloud,Wer an die Spitze will，muss\nan ihm vorbei.,bottom
+4285,150,Cloud,Er ist sitzen geblieben，\nalso sind wir jetzt in derselben Klasse.,bottom
+4450,145,Cloud,Das heißt，jetzt ist meine Chance!,bottom
+4610,170,Cloud,Ich besiege Zack und werde der Stärkste，den es\nje gab. Ich bin so nah dran，ich spür's.,bottom
+4845,165,Cloud,Jedenfalls muss ich mich konzentrieren，\nalso lässt du mich bitte allein?,bottom
+5060,155,,Cloud winkt abweisend mit der Hand\nund trifft dich dabei versehentlich.,bottom
+5255,160,,Deine Unterlagen fliegen über\nden Schulhof unter euch.,bottom
+5490,155,Cloud,Sorry，das wollte ich nicht.,bottom
+5720,150,Cloud,Ich hol sie!,bottom
+6035,160,,Du rennst Cloud hinterher，um deine Unterlagen zu holen.,bottom

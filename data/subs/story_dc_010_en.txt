@@ -1,0 +1,12 @@
+## ミッドガル総攻撃開始
+50,35,Cid,Jetzt geht's los!,bottom
+150,40,Cid,Los!,bottom
+1480,80,,Luke offen. Bereit zum Absprung.,bottom
+1805,35,Yuffie,Bis später，Jungs!,bottom
+2075,40,Yuffie,Abwärts!,bottom
+2245,105,Shelke,Vorhut abgesprungen. Zweiter Trupp，\nbereit zum Absprung.,bottom
+2845,25,Tifa,Barret!,bottom
+2871,14,Barret,Yo!,bottom
+4600,100,Shelke,Verbindung zu Hangar 9 verloren. Schaden an\nder Shera minimal.,bottom
+4735,25,Cid,Verdammt!,bottom
+4768,42,Cid,Dafür werden sie bezahlen!,bottom

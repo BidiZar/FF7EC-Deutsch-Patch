@@ -1,0 +1,134 @@
+214001	Verbrauchsgut
+214002	Shop
+214003	Anfragen
+214005	Medaillentausch
+214014	Paket kaufen
+214016	Tausch
+214017	Kaufen
+214033	Chocobo-Medaillentausch
+214036	Hinweis gemäß Zahlungsdienstegesetz
+214037	Hinweis gemäß Gesetz über bestimmte Handelsgeschäfte
+214054	Bestätigen
+214057	Du hast eine Belohnung für das erste Match erhalten.
+214065	*Wird täglich um {0} automatisch aufgefüllt.
+214067	Auffüllen
+214068	Aktualisierung in {0} Min.
+214069	Aktualisierung in {0} Std.
+214070	Aktualisierung in {0} T.
+214074	Übrig:
+214075	Tausch
+214076	Folgende Materialien gegen {0} tauschen?
+214077	Auswahl kaufen?
+214078	Auswahl kaufen?
+214079	Ausgewählte Items tauschen?
+214080	Tauschmenge
+214081	Tauschmaterialien
+214082	*Items werden in 3er-Schritten gewählt.
+214083	Auffüllen
+214084	*Nicht abgeholte Items werden in die Geschenkbox geschickt.
+214085	Bitte warte auf die nächste Auffüllung.
+214087	Sortiment {1} auffüllen?
+214088	Auto-Auffüllung in {0} T.
+214089	Auto-Auffüllung in {0} Std.
+214090	Auto-Auffüllung in {0} Min.
+214091	Auto-Auffüllung in {0} Sek.
+214092	{0} x{1} tauschen?
+214095	Zahlungsabwicklung
+214096	Handelsgesetz
+214097	Alter bestätigen
+214098	Dein monatliches Ausgabelimit hängt von deinem Alter ab.\\nBitte gib dein korrektes Geburtsdatum ein.
+214099	(Bsp.) 202309
+214100	Unter {0}
+214101	Bis zu {0} Yen pro Monat
+214103	{0} und älter
+214104	*Dein Alter richtet sich nach dem Monat nach deinem Geburtstag.
+214105	*Minderjährige benötigen vor Käufen die Erlaubnis eines Erziehungsberechtigten.
+214106	*Das Geburtsdatum kann nach der Eingabe nicht mehr geändert werden.
+214107	Für dein Alter gibt es kein monatliches Limit.
+214108	Dein monatliches Limit beträgt aufgrund deines Alters 5.000 Yen.
+214109	Bitte bestätige dein Geburtsdatum.
+214110	Ungültiges Geburtsdatum. \\nBitte versuche es erneut.
+214111	Registriertes Geburtsdatum
+214113	Kauf fehlgeschlagen. Monatliches Kauflimit erreicht.
+214115	*Anpassbar unter Transaktionswarnungen
+214116	Kauf konnte nicht abgeschlossen werden.\\nBitte versuche es erneut.
+214117	Geburtsdatum registrieren?
+214118	Kauf konnte nicht abgeschlossen werden.\\nBitte versuche es erneut.
+214119	Auffüllen nicht möglich.\\nBitte versuche es erneut.
+214122	Kauf abgeschlossen.
+214123	Tausch abgeschlossen.
+214124	Shop
+214125	Auto-Auffüllung in
+214126	{0} Vorrat
+214127	Täglich
+214128	Wöchentlich
+214129	Monatlich
+214130	Handelsgesetz/\\nZahlungsabwicklung
+214133	Neue Ausrüstung
+214134	SALE
+214135	Empfohlen
+214137	Alle
+214138	Vorrat:
+214140	Sortiment {0} auffüllen?
+214141	Bitte gib ein Geburtsdatum ein.
+214142	Keine Menge ausgewählt.
+214143	Items tauschen?
+214144	Tauschen
+214145	Auswahl kaufen?
+214146	Nicht genug Items.
+214147	Kosten
+214150	Bonus
+214151	Sortiment auffüllen
+214152	*Die Seltenheit bereits erhaltener Waffen wird unter bestimmten Bedingungen erhöht.\n*Waffen werden je nach Auto-Umwandlung umgewandelt oder ins Arsenal geschickt.
+214153	Shop-Update
+214154	Kauffehler
+214155	Auffüllfehler
+214156	*Nicht genug Gil.
+214157	Verbrauchsgut
+214158	Ein unbekannter Fehler ist aufgetreten.\\nWende dich bitte an uns, falls das Problem bestehen bleibt.
+214159	In-App-Käufe sind nicht verfügbar.\n\\nBitte prüfe die Zahlungseinstellungen deines Geräts.
+214160	Ein unbekannter Fehler ist aufgetreten.
+214161	Die Käufe dieses Monats übersteigen {0} Yen.\n\\nKaufen?
+214162	*Ob du dies erhalten möchtest, kannst du in den Einstellungen ändern.
+214163	Der Kaufvorgang ist fehlgeschlagen.\\nWende dich bitte an uns, falls sich nichts ändert.
+214164	Der Kauf ist fehlgeschlagen.
+214165	Der Kauf ist fehlgeschlagen.
+214166	Der Kauf ist fehlgeschlagen.
+214167	Der Kaufvorgang ist fehlgeschlagen.\\nWende dich bitte an uns, falls sich nichts ändert.
+214168	Der Kauf ist fehlgeschlagen.
+214169	Der Kauf ist fehlgeschlagen.
+214170	Der Kauf ist fehlgeschlagen.
+214171	Der Kaufvorgang ist fehlgeschlagen.\\nWende dich bitte an uns, falls sich nichts ändert.
+214172	Der Kaufvorgang ist fehlgeschlagen.\\nBitte melde dich bei Google Play an und versuche es erneut.\n\\n\\nWende dich bitte an uns, falls sich nichts ändert.
+214173	Der Kaufvorgang ist fehlgeschlagen.
+214174	Der Kaufvorgang ist fehlgeschlagen.\\nDu kannst das Item nicht kaufen, da deine Anzahl\\nroter Kristalle das Limit überschreitet.
+214175	Du hast dein monatliches Kauflimit erreicht.
+214176	Registriertes Geburtsdatum
+214177	Dein monatliches Kauflimit beträgt {0} Yen.
+214178	Du bist minderjährig. ({0})
+214179	30.000 Yen/Monat (inkl. Steuer)
+214180	*Dein Alter richtet sich nach dem Monat nach deinem Geburtstag.
+214181	*Minderjährige benötigen vor Käufen die Erlaubnis eines Erziehungsberechtigten.
+214182	Dein unterbrochener Kauf wurde abgeschlossen.
+214183	*Items gehen bei vollem Inventar in die Geschenkbox.
+214184	Gekaufte Items
+214185	Kauf nicht möglich, da das Besitzlimit überschritten würde.
+214186	Paketdetails
+214187	Handelsgesetze
+214188	Alter registrieren
+214189	Kaufbestätigung {0}
+214190	Kaufbestätigung
+214191	Nicht im Verkauf
+214192	Ausverkauft
+214193	Bereits gekauft.
+214194	Bereits getauscht.
+214195	Kaufen
+214196	Nächster Kauf möglich:
+214197	Premium-Jagd von {0}
+214198	EC-Pass
+214199	Season-Pass
+214200	Items
+214202	Der gewünschte Tausch wurde nicht gefunden.
+214203	Erhalten
+214204	Alle kaufen
+214205	Keine Items zum Kauf verfügbar.

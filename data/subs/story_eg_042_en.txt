@@ -1,0 +1,61 @@
+## 5-3
+84,157,Tifa,Ich fass es nicht. Sie haben gekämpft，bis\nkeiner von beiden mehr stehen konnte.,bottom
+256,149,Aerith,Sie mussten etwas beweisen.,bottom
+420,145,Tifa,Die sind hoffnungslos.,bottom
+580,146,Aerith,Nein，sie wissen nur，was sie wirklich wollen.,bottom
+741,141,Handlanger E,Sag's ihr，Chefin!,bottom
+897,144,Handlanger C,Gut gesagt，Chefin!,bottom
+1056,174,Tifa,*seufz* Ich mach mir Sorgen um sie... Ob sie\nwohl ihren Abschluss schaffen?,bottom
+1345,152,Cloud,Du hast gewonnen. Du hast bewiesen，dass du\nstärker bist als ich.,bottom
+1512,156,Zack,Ja，aber...du bist der Erste，der so knapp\ndran war，mich zu besiegen.,bottom
+1683,148,Cloud,Echt?\nDas ist ziemlich cool.,bottom
+1846,158,Cloud,Zack，ich werde immer stärker，und nächstes Mal\nnehme ich dir den Titel ganz sicher ab.,bottom
+2019,156,Barret,Erst musst du gegen mich kämpfen，Cloud!\nUnd wenn ich gewinne，trittst du dem Team bei!,bottom
+2190,150,Cloud,Nicht schon wieder...\nIch hab doch gesagt，kein Interesse.,bottom
+2355,141,Barret,Grrr...,bottom
+2511,150,Zack,Dann trete ich dem Team bei!,bottom
+2676,154,Barret,Zack!\nEndlich dringe ich zu jemandem durch!,bottom
+2845,212,Barret,Willkommen im Team!,bottom
+3155,155,Zack,<size=26pix>Ich hab ständig gekämpft，weil ich mich\nfür etwas begeistern wollte.\nIch wollte eine Herausforderung.</size>,bottom
+3312,174,Zack,<size=26pix>Aber dann wurde ich Schläger First Class，\nund plötzlich war ich stärker als alle.\nDas wurde echt langweilig.</size>,bottom
+3576,144,Zack,Und ehe ich mich versah，\nbin ich sitzen geblieben.,bottom
+3735,147,Zack,Kämpfen war nicht mehr aufregend.\nKeine Herausforderung mehr.,bottom
+3897,150,Zack,Als ich dann hörte，wie Sie für Baseball brennen...\ndachte ich，es ist einen Versuch wert.,bottom
+4062,201,Barret,So ist's richtig! Du wirst den Funken\nim Nu spüren!,bottom
+4278,178,Zack,Hey，Aerith，erinnerst du dich an unsere Wette?\nDu solltest auch ins Team!,bottom
+4495,150,Aerith,I-ich!? Aber ich hab noch nie Baseball gespielt...,bottom
+4660,165,Zack,Dann macht's dir umso mehr Spaß!,bottom
+4900,195,Aerith,Na ja...\nGut，ich bin dabei.,bottom
+5100,140,Handlanger E,Wenn die Chefin dabei ist，bin ich's auch!,bottom
+5245,140,Handlanger C,Ich hab einen ziemlich guten Wurfarm.\nIch wär ein verdammt guter Outfielder!,bottom
+5405,161,Aerith,Also gut，dann spielt Team Cetra\nim Outfield!,bottom
+5581,163,Zack,Haha，das wird großartig!,bottom
+5763,193,Barret,Oh jaaa! Endlich hab ich wieder ein richtiges Team!,bottom
+6017,162,Barret,Das ist der glücklichste Tag meines Lebens!,bottom
+6250,130,Cloud,Zack...du hörst mit dem Kämpfen auf?,bottom
+6385,146,Tifa,Warum gehst du nicht auch ins Team，Cloud?,bottom
+6550,151,Cloud,Aber...ich will Schläger First Class werden...,bottom
+6716,150,Tifa,Zack hat es selbst gesagt:\nKämpfen ist langweilig.,bottom
+6881,152,Tifa,Und du hast gesagt，du machst das\nalles nur wegen mir，oder?,bottom
+7048,153,Tifa,Mir ginge es viel besser，wenn du aufhörst zu kämpfen\nund das machst，was du wirklich willst.,bottom
+7216,141,Cloud,......,bottom
+7372,177,Zack,Hey Cloud，wie wär's，wenn wir um den Titel\nSchlagmann First Class wetteifern?,bottom
+7616,154,Cloud,Schlagmann First Class...?,bottom
+7982,160,Cloud,Okay，abgemacht!,bottom
+8186,144,Tifa,Wirklich!?,bottom
+8345,150,Cloud,Ja.\nIm Baseball bin ich viel besser als Zack.,bottom
+8510,164,Cloud,Also sorge ich dafür，dass er hart für den Titel arbeiten muss.,bottom
+8689,153,Zack,<size=26pix>Klingt gut! Ab jetzt wetteifern wir，\nwer die meisten Homeruns\nschlägt!</size>,bottom
+8857,195,Barret,<size=26pix>Endlich，der Moment，auf den ich gewartet hab!\nDas Baseballteam der Seventh High\nwird alles abräumen!</size>,bottom
+9067,159,Barret,Cloud，Zack，Aerith...\nWir haben so viel Potenzial!,bottom
+9241,171,Barret,Die Shinra-Akademie geht unter!\nUnd dann ab zur Meisterschaft!,bottom
+9571,150,,<size=26pix>Cloud und die anderen treten\ndem Baseballteam bei und verfolgen\ngemeinsam dasselbe Ziel.</size>,bottom
+9736,151,,<size=26pix>Die Flure，in denen einst wütendes Geschrei hallte，\nwaren nun erfüllt von lebhaften Stimmen，\ndie über ihre Leidenschaften plauderten.</size>,bottom
+9911,147,Zack,Also...wie schlägt man einen Homerun?,bottom
+10073,155,Cloud,Du greifst den Schläger mit der rechten Hand，\nziehst ihn so zurück，und zack!,bottom
+10243,148,Zack,Ja，da brauch ich was\netwas Genaueres.,bottom
+10406,150,Cloud,Sorry，ich kann's nicht erklären.\nIch...mach's einfach.,bottom
+10571,144,Zack,Ein Naturtalent，was?,bottom
+10730,152,Tifa,<size=26pix>Hier，ich hab Snacks mitgebracht.\nDas sind Kostproben vom neuen Gebäck\nfür unser Café.</size>,bottom
+10897,153,Aerith,Die sind so lecker! Wir kommen nach dem\nTraining auf jeden Fall für mehr vorbei.,bottom
+11065,171,Barret,Also gut，alle raus da!\nDas Training fängt gleich an!,bottom

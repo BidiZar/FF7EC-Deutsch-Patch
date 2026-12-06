@@ -1,0 +1,13 @@
+## アンジールとザックスのやりとり
+152,75,Angeal,Ich bin...ein Monster geworden.,bottom
+228,110,Angeal,Das Ziel eines Monsters ist meist\nWeltherrschaft oder Rache.,bottom
+340,70,Zack,Aber das willst du nicht. Und das sind nicht\ndie Flügel eines Monsters.,bottom
+420,87,Angeal,Was sind sie dann?,bottom
+530,80,Zack,Die Flügel eines Engels.,bottom
+640,70,Angeal,Verstehe.,bottom
+740,210,Angeal,Wofür sollte ein Engel dann kämpfen，Zack?\nWovon träumen Engel?,bottom
+1030,40,Zack,Angeal...,bottom
+1110,80,Angeal,Engel träumen nur von einer Sache...,bottom
+1225,88,Zack,Wovon?,bottom
+1370,75,Angeal,Mensch zu sein.,bottom
+1780,80,Angeal,Verteidige dich!,bottom

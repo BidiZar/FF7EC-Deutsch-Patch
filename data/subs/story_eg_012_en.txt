@@ -1,0 +1,40 @@
+## 2-3
+25,155,Cloud,Ich bin ziemlich sicher，eins flog hier lang...,bottom
+595,145,Cloud,Da! Gefunden.,bottom
+755,151,,Cloud hilft dir，die über den Schulhof\nverstreuten Blätter aufzusammeln.,bottom
+920,151,Cloud,Wie viele fehlen dir noch?,bottom
+1085,150,,<size=26pix>Du zählst die gesammelten Blätter\nund sagst ihm，dass noch\nein paar fehlen.</size>,bottom
+1250,155,Cloud,Nur ein paar? Der Rest ist vielleicht\nhinter das Gebäude geflogen.,bottom
+1420,145,Zack,Na，wenn das nicht Cloud und Frau Lehrkraft sind!,bottom
+1580,155,Zack,Hätte nicht gedacht，euch zusammen zu sehen.,bottom
+1760,145,Cloud,Z-Zack...,bottom
+1920,165,Zack,Schwänzt ihr beiden etwa?,bottom
+2105,155,Cloud,Nein，ich hab aus Versehen Blätter verstreut，\nund...,bottom
+2275,155,Zack,Und die sucht ihr jetzt?,bottom
+2445,160,Cloud,J-ja... Jedenfalls schau ich mal\nda drüben nach.,bottom
+2630,150,Zack,Warte，Cloud! Nicht da lang!,bottom
+2790,160,Zack,Mist，zu spät...,bottom
+3020,150,Zack,Hey，Lehrkraft.,bottom
+3185,145,Zack,Ein guter Rat: Geh niemals，,bottom
+3345,150,Zack,wirklich niemals am Lagerhaus hinter der Schule vorbei.,bottom
+3510,155,Zack,Sag das Cloud von mir，ja?\nAlso dann，bis später!,bottom
+3750,15,,......,bottom
+3780,15,,............,bottom
+3810,20,,..................,bottom
+3965,145,Cloud,Ich glaube，das letzte Blatt ist da drüben.,bottom
+4125,155,,Du erinnerst dich an Zacks Rat und warnst Cloud，\nnicht weiterzugehen.,bottom
+4300,155,Cloud,Aber du brauchst es doch，oder?,bottom
+4525,165,Cloud,Warte hier.\nIch bin gleich zurück.,bottom
+4755,170,,Du rennst Cloud hinterher und versuchst ihn aufzuhalten，\nals er am Lagerhaus vorbeigeht.,bottom
+5025,160,,<size=26pix>Nachdem du dich durch eine enge Lücke\ngezwängt hast，stehst du plötzlich vor einem\nBeet voller wunderschöner Blüten.</size>,bottom
+5200,145,Cloud,Da ist es!,bottom
+5360,150,Handlanger E,Wer seid ihr denn!?,bottom
+5660,160,Handlanger C,Wer hat euch erlaubt，\nhier hinten herzukommen!?,bottom
+5830,155,Cloud,<size=26pix>T-tut mir leid... Wir haben nur ein paar\nBlätter gesucht，die hierher geweht sind.\nAber wir gehen jetzt.</size>,bottom
+6000,145,Cloud,Komm，gehen wir.,bottom
+6190,145,Aerith,Wartet...,bottom
+6350,190,,Du hältst das Blatt，das Cloud dir gegeben hat，\nfest umklammert und rennst davon.,bottom
+6575,135,Aerith,Diese Idioten...,bottom
+6730,140,Aerith,Sie sind auf meinen Blumen herumgetrampelt.,bottom
+6890,160,Handlanger E,Chefin... Das war die neue Praktikumslehrkraft\nund so ein Typ namens Cloud.,bottom
+7130,160,Aerith,Oh，dafür werden sie bezahlen...,bottom

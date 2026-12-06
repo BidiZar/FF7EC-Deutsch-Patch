@@ -1,0 +1,46 @@
+550000000000103	Ergänzungsmittel
+550000000000105	Zelt
+550000000000301	Stimulans
+550000000000401	Beschwörungsladung
+550000000000501	Kraft-Gelee
+550000000000502	Schutz-Gelee
+550000000000503	Magie-Gelee
+550000000000504	Weisheits-Gelee
+550000000000601	Feuer-Cocktail
+550000000000602	Eis-Cocktail
+550000000000603	Blitz-Cocktail
+550000000000604	Beben-Cocktail
+550000000000606	Wind-Cocktail
+554000000000101	Stellt <color=#95C7FF>40%</color> der aktuellen KP wieder her.
+554000000000102	Stellt <color=#95C7FF>60%</color> der aktuellen KP wieder her.
+554000000000103	Stellt <color=#95C7FF>20%</color> der max. KP wieder her.
+554000000000104	Stellt <color=#95C7FF>40%</color> der max. KP wieder her.
+554000000000105	Stellt <color=#95C7FF>25%</color> der max. KP und <color=#95C7FF>100%</color> der aktuellen KP der Verbündeten wieder her.
+554000000000106	Stellt <color=#95C7FF>50%</color> der max. KP und <color=#95C7FF>100%</color> der aktuellen KP der Verbündeten wieder her.
+554000000000107	Stellt <color=#95C7FF>100%</color> der aktuellen KP wieder her und füllt alle Leisten auf <color=#95C7FF>Maximum</color>.
+554000000000108	Stellt <color=#95C7FF>100%</color> der aktuellen KP der Verbündeten wieder her und füllt alle ihre Leisten auf <color=#95C7FF>Maximum</color>.
+554000000000201	Erhöht die ATB um <color=#95C7FF>3</color>.
+554000000000202	Erhöht die ATB um <color=#95C7FF>7</color>.
+554000000000301	Füllt die Limitleiste um <color=#95C7FF>50%</color>.
+554000000000401	Füllt die Beschwörungsleiste um <color=#95C7FF>50%</color>.
+554000000000501	Erhöht den PANG im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000502	Erhöht die PVER im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000000503	Erhöht den MANG im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000504	Erhöht die MVER im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000000601	Erhöht die Feuer-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000602	Erhöht die Eis-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000603	Erhöht die Blitz-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000604	Erhöht die Erd-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000605	Erhöht die Wasser-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000606	Erhöht die Wind-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>30%</color>.
+554000000000701	Verleiht im nächsten Kampf gegen einen Symbolgegner den <color=#95C7FF>Status Provozieren</color>.
+554000000001501	Erhöht den PANG im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000001502	Erhöht die PVER im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>100%</color>.
+554000000001503	Erhöht den MANG im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000001504	Erhöht die MVER im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>100%</color>.
+554000000001601	Erhöht die Feuer-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000001602	Erhöht die Eis-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000001603	Erhöht die Blitz-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000001604	Erhöht die Erd-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000001605	Erhöht die Wasser-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.
+554000000001606	Erhöht die Wind-Stärke im nächsten Kampf gegen einen Symbolgegner um <color=#95C7FF>50%</color>.

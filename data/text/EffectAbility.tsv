@@ -1,0 +1,207 @@
+504107	Ziel
+504119	Heilung
+504121	PANG
+504122	PVER
+504123	MANG
+504124	MVER
+504125	Heilung
+504136	Regena
+504137	Provozieren
+504140	Feuer-Resistenz +
+504141	Feuer-Resistenz -
+504142	Eis-Resistenz +
+504143	Eis-Resistenz -
+504145	Blitz-Resistenz -
+504146	Erde-Resistenz +
+504147	Erde-Resistenz -
+504148	Wasser-Resistenz +
+504149	Wasser-Resistenz -
+504150	Wind-Resistenz +
+504151	Wind-Resistenz -
+504152	Licht-Resistenz +
+504153	Licht-Resistenz -
+504154	Dunkel-Resistenz +
+504155	Dunkel-Resistenz -
+504165	Hast
+504174	Schleier
+504178	Aufschub
+504001	{0}/{1}/Stärke<param2>{2}</param2>%
+504002	{0}{3} wird {5}. [Stärke: {4}]{2}{1} [Dauer: {6} s]{7}
+504003	{0}{3} wird verliehen{2}{1}. [Dauer: {4} s] [Verl.: +{5} s]
+504004	{0}{3} wird verliehen{2}{1}. [Dauer: {4} s] [Verl.: +{5} s]
+504005	Bei kritischem Treffer: 
+504006	Bei Treffer einer Schwäche: 
+504007	Bei Treffer einer Resistenz: 
+504008	Bei Zerstörung passender Siegel: 
+504010	{0}% oder mehr
+504011	{0}% oder weniger
+504012	Wenn die KP von{0} {1} betragen: 
+504013	Wenn {0} {1} verliehen wurde: 
+504014	Buff
+504015	Debuff
+504016	Statusveränderung
+504017	Statuseffekt
+504018	Wenn {0} {2} {1} verliehen wurden: 
+504019	Siegelzerstörung +{0}
+504020	Wenn {0} {2} {1} verliehen wurden: 
+504021	{0} oder mehr
+504022	{0} oder weniger
+504023	{0}-Rate
+504024	 [Krit.-Rate: {0}%]
+504029	erhöht
+504030	gesenkt
+504031	 [Max. Stärke: {0}]
+504035	Außerdem: {0}
+504036	{0}% der Heilstärke
+504041	nicht-elem.
+504042	Feuer
+504043	Eis
+504044	Blitz
+504045	Erde
+504046	Wasser
+504047	Wind
+504048	Licht
+504049	Dunkel
+504052	{0}Verursacht {3}% {5} Schaden ({4}){1}{2}{6}.
+504053	{1}%–{2}% {0} {3}-Angriff
+504054	{0}{4}-Heilung wird gewirkt. [Stärke: {3}]{2}{1}
+504055	{0}Entfernt {3}{2}{1}.
+504056	Verleihen/{0} <color=#76FBFD>Lv.{1}</color> für <color=#76FBFD>{2} s</color>
+504057	Verleihen/{0} für <color=#76FBFD>{1} s</color>
+504058	Verleihen/{0} für <color=#76FBFD>{1} s</color>
+504059	{0}x{2} Schaden{1}.
+504060	Erhöht die Kraft um {1}%, wenn die KP {0} oder weniger betragen
+504061	Erhöht die Kraft um {2}%, wenn die KP zwischen {0} und {1} liegen
+504062	KP {0} oder mehr
+504063	KP {0} oder weniger
+504064	KP {0}%–{1}%
+504065	HEILUNG/{0}
+504069	Bei Treffer gegen Ziele ohne Schwäche: 
+504070	Wenn in {0} die {1}: 
+504071	Angriffshaltung
+504072	Verteidigungshaltung
+504073	Leiste voll ist
+504090	Niedrig
+504091	Mittel
+504092	Hoch
+504093	Sehr hoch
+504094	Extrem
+504100	 [Ziel: Einzelner Verbündeter]
+504101	 [Ziel: Alle Verbündeten]
+504102	 [Ziel: Einzelner Gegner]
+504103	 [Ziel: Alle Gegner]
+504104	 [Ziel: Selbst]
+504105	Verbündeten
+504106	allen Zielen
+504120	Wiederbelebung
+504128	PANG +
+504129	PANG -
+504130	MANG +
+504131	MANG -
+504132	PVER +
+504133	PVER -
+504134	MVER +
+504135	MVER -
+504138	Reflek
+504139	Wiederbeleben
+504144	Blitz-Resistenz +
+504156	[Verl.: +{0} s] [Max. Stärke: {1}]
+504157	Limit-Leiste
+504158	Beschwörungsleiste
+504159	Limit-/Beschwörungsleiste
+504160	{3} {1} von {0} um {2}%.
+504161	{3} {1} von {0} mit {3}.
+504162	Erhöht
+504163	Senkt
+504166	gegen ein einzelnes Ziel: 
+504167	Fähigkeitsdetails von Gastcharakteren können nicht angezeigt werden.
+504168	Je niedriger deine KP, desto höher die Fähigkeitsstärke (max.: x{0}).
+504169	Je höher deine KP, desto höher die Fähigkeitsstärke (max.: x{0}).
+504170	{0}{3} Befehlsleiste [Stärke: {2}%] {1}
+504171	[Ziel: Betroffene Ziele]
+504173	{0}{5} {3} [Stärke: {4}] {2} {1}.
+504175	{1} [Stärke: {0}% der max. KP des Betroffenen]
+504176	Schleier-Immunität
+504177	{0}Verursacht {3}% {5} Schaden ({4}){1}{2}{6}.{7}
+504179	Je höher deine PVER, desto höher die Stärke (max.: x{0}).
+504180	Je höher deine MVER, desto höher die Stärke (max.: x{0}).
+504181	Je höher deine PVER und MVER, desto höher die Stärke (max.: x{0}).
+504182	Je niedriger deine PVER, desto höher die Stärke (max.: x{0}).
+504183	Je niedriger deine MVER, desto höher die Stärke (max.: x{0}).
+504184	Je niedriger deine PVER und MVER, desto höher die Stärke (max.: x{0}).
+504185	Buff
+504186	Debuff
+504187	Werte-Buff
+504188	Status-Buff
+504189	Werte-Debuff
+504190	Status-Debuff
+504191	{0}Stellt {3}% der max. KP wieder her\n[{4}] {2} {1}.
+504192	Mit {1} in {0}:
+504193	Beim Einsatz dieser Fähigkeit werden Limit- und Beschwörungsleiste nicht gefüllt.
+504194	[Ziel: Verbündeter (außer Selbst)]
+504195	{0}{3} ATB-Leiste {2} {1}.
+504199	Befehlsleiste voll
+504200	[Bedingung: Gegner besiegt]
+504201	{0} Verliehen: {3} {4} {5}{1} {2} {6}
+504202	Dauer:
+504204	Stufe steigt. [Stärke: {0}]
+504205	Stufe steigt. [Stärke: {0}]
+504206	[Dauer: +{0} s] [Max. Stufe: {1}]
+504207	[Max. Stufe: {0}]
+504208	[Bedingung: Erster Einsatz]
+504209	{0} {3} steigt.\n[Stärke: +{4}%]{1} {2} [Dauer: {5} s] [Verl.: +{6} s]
+504210	Phys.-Resistenz
+504211	Mag.-Resistenz
+504212	Einzelner Verbündeter (außer Selbst)
+504213	{0} verursacht {3} zusätzlichen Schaden ({4} {5}){1}{2}.
+504214	{0}\\nAufladung: {1} s (Anfangs: {2} s)/Einsätze: {3}
+504215	{0}\\nAufladung: {1} s/Einsätze: {2}
+504216	{0} Verleiht {3}\n{2} [Dauer: {4} s] [Verl.: +{5} s] [Bei Auslösung: stellt {6}% der max. KP des Ziels wieder her] {1}.
+504217	{0} Verleiht {3}\n{2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1}.
+504218	{0} Verleiht {3} {2} [Nächste {4} C-/U-C-Fähigkeit: Schaden +{5}%] [Dauer: {6} s] [Verl.: +{7} s] {1}.
+504219	{0} Verleiht Verstärkte Krit.-Rate {2} [Nächste C-/U-C-Fähigkeit: Krit.-Rate x{3}] [Dauer: {4} s] [Verl.: +{5} s] {1}.
+504220	{0} Verleiht Verstärkte Heilfähigkeiten {2} [Nächste C-/U-C-Fähigkeit: Heilung +{3}%] [Dauer: {4} s] [Verl.: +{5} s] {1}.
+504221	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Feuer-Schwäche/-Resistenz)
+504222	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Eis-Schwäche/-Resistenz)
+504223	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Blitz-Schwäche/-Resistenz)
+504224	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Erde-Schwäche/-Resistenz)
+504225	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Wind-Schwäche/-Resistenz)
+504226	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Wasser-Schwäche/-Resistenz)
+504227	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Licht-Schwäche/-Resistenz)
+504228	{0} Verleiht {3} +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1} (Nicht anwendbar auf Ziele mit Dunkel-Schwäche/-Resistenz)
+504229	{0}: ATB-Kosten {1}
+504232	{0}: Zerstörung passender {1}-Siegel +{2}
+504233	[Max. Dauer: {0} s]
+504234	Wenn {0} {1} ist:
+504235	{0} und {1}
+504236	{0} oder {1}
+504237	{0} Verleiht {3}\n[Effekt: Bei Einsatz von {4}-Fähigkeiten zusätzlicher Schaden in Höhe von {5}% des verursachten Schadens] {2} [Dauer: {6} s] [Verl.: +{7} s] {1}
+504238	ATB-Kosten von {0} werden zu {1}
+504239	Gewährt {0} Schadensimmunität ({1}), solange aktiv
+504240	Solange aktiv, sinkt die Overspeed-Leiste jedes Mal um {1}%, wenn der insgesamt erlittene Schaden {0}% der max. KP übersteigt
+504241	{0} Verleiht {3} Waffen-Boost: Schaden von C-/U-C-Fähigkeiten +{4}%\n{2} [Dauer: {5} s] [Verl.: +{6} s] {1}
+504242	E-Fähigkeitsleiste
+504243	Limit-/Beschwörungs-/E-Fähigkeitsleiste
+504244	Beim Einsatz dieser Fähigkeit werden Limit-, Beschwörungs- und E-Fähigkeitsleiste nicht gefüllt.
+504245	{0}\\nEinsätze: {1}
+504262	Dieser Effekt gilt nur gegen Gegner mit {0}-Siegel.
+504263	{0} Verleiht {3} ATB-Ersparnis\n{2} [ATB-Kosten {3} Waffen-/Ausrüstungs-C-Fähigkeiten: -{4}] [Dauer: {5} s] [Verl.: +{6} s] {1}
+504264	{0}  Verleiht {3} {2} [{5} C-/U-C-Fähigkeiten: Schaden +{6}%, bis zu {4}-mal] [Dauer: {7} s] [Verl.: +{8} s] {1}
+504265	{0} Verleiht Verstärkte Krit.-Rate\n{2} [C-/U-C-Fähigkeiten: Krit.-Rate x{4}, bis zu {3}-mal] [Dauer: {5} s] [Verl.: +{6} s] {1}
+504266	{0} Verleiht Verstärkte Heilfähigkeiten\n{2} [C-/U-C-Fähigkeiten: Heilung +{4}%, bis zu {3}-mal] [Dauer: {5} s] [Verl.: +{6} s] {1}
+504267	{1} Overspeed-Leiste um {0}% (gilt nicht bei aktivem Overspeed)
+504268	Einsätze von Ausrüstungs-C-Fähigkeiten: {0}
+504269	{0} {4} Overspeed-Leiste [Stärke: {3}%] {2} {1} (gilt nicht bei aktivem Overspeed)
+504270	{0} Verleiht {3} {2} [Dauer: {4} s] [Verl.: +{5} s] [Solange aktiv: erlittener Schaden +{6}%] {1}
+504271	Einsätze von Ausrüstungs-C-Fähigkeiten: {3} {2} {0} {1}
+504272	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Feuer-Schwäche anwendbar]
+504273	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Eis-Schwäche anwendbar]
+504274	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Blitz-Schwäche anwendbar]
+504275	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Wind-Schwäche anwendbar]
+504276	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Erde-Schwäche anwendbar]
+504277	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Licht-Schwäche anwendbar]
+504278	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Dunkel-Schwäche anwendbar]
+504279	{0} Verleiht {3} {2} [Stärke: {4}%] [Dauer: {5} s] [Verl.: +{6} s] {1} [Nur auf Ziele mit Wasser-Schwäche anwendbar]
+504280	{0} Verleiht LB Ultimate. (LB: Schaden +{3}% während der Wirkdauer; trifft außerdem die Schwäche des Ziels) {1} {2} [Dauer: {4} s] [Verl.: +{5} s]
+504281	Beim dritten Limit-Kombo-Treffer: 
+504282	{0} Verleiht LB Amp. [LB: Schaden +{4}%, bis zu {3}-mal] {1} {2} [Dauer: {5} s] [Verl.: +{6} s]

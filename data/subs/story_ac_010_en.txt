@@ -1,0 +1,23 @@
+## FF7AC_10
+2850,70,Aerith,Gehen wir，Cloud.,bottom
+3430,100,Kadaj,Bruder. Endlich bin ich bei ihr.,bottom
+3560,40,Cloud,Und was passiert jetzt?,bottom
+3690,60,Kadaj,Mutter wird es mir sagen.,bottom
+3800,90,Cloud,Ein Überrest weiß das wohl nicht wirklich.,bottom
+3980,80,Kadaj,Na und，wenn ich eine Marionette bin...,bottom
+4230,50,Kadaj,Es war einmal...,bottom
+4345,40,Kadaj,da warst du auch eine!,bottom
+6820,45,Kadaj,Meine Wiedervereinigung... ,bottom
+6890,60,Kadaj,Du brennst sicher darauf，zuzusehen.,bottom
+7570,100,Sephiroth,Schön，dich zu sehen...Cloud.,bottom
+8115,65,Sephiroth,Dein Geostigma ist verschwunden?,bottom
+8240,45,Sephiroth,Wie schade.,bottom
+8290,70,Cloud,Sephiroth，was willst du?,bottom
+8380,80,Sephiroth,Die letzten Gedanken der Geostigma-Toten. ,bottom
+8495,195,Sephiroth,Diese Überreste werden sich dem Lebensstrom anschließen\nund den Planeten umschlingen...ihn ersticken，zersetzen...,bottom
+8715,80,Sephiroth,Was ich will，Cloud...,bottom
+8815,120,Sephiroth,ist，mit diesem Planeten als meinem Schiff\ndurch die Dunkelheit des Kosmos zu segeln...,bottom
+8985,80,Sephiroth,So wie es meine Mutter vor langer Zeit tat.,bottom
+9285,190,Sephiroth,Und eines Tages finden wir einen neuen Planeten，\nund auf seinem Boden erschaffen wir eine strahlende Zukunft.,bottom
+9490,50,Cloud,Und was ist mit diesem Planeten?,bottom
+9555,105,Sephiroth,Nun...das liegt bei dir.,bottom

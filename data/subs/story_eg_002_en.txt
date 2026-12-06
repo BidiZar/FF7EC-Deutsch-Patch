@@ -1,0 +1,43 @@
+## 1-3
+30,150,Tifa,Komisch，dass sie noch nicht zurück sind.,bottom
+195,150,Tifa,Normalerweise dauert das nicht so lange.,bottom
+360,150,???,Hey，Praktikant! Komm raus!,bottom
+525,150,Tifa,Kommt das von draußen...!?,bottom
+755,150,Handlanger E,Wer von euch ist diese neue Lehrkraft，\nvon der wir gehört haben!?,bottom
+920,155,Handlanger C,Komm gefälligst unserer Chefin deinen Respekt erweisen!,bottom
+1165,135,Aerith,......,bottom
+1315,165,,<size=26pix>Du blickst aus dem Fenster auf den Schulhof\nund siehst ein paar Schüler，die dich\nunverschämt herausfordern.</size>,bottom
+1550,145,Tifa,Ich wusste es. Das ist Team Cetra...,bottom
+1710,155,Tifa,Die in der Mitte ist Aerith，\nihre Anführerin.,bottom
+1880,160,Tifa,<size=26pix>Sie sind eine Gruppe，die die Stadt terrorisiert.\nGerüchten zufolge steckt eine geheime\nOrganisation hinter ihnen.</size>,bottom
+2060,155,Tifa,Der letzte Lehrer，den sie herausgefordert haben，\nhat am nächsten Tag gekündigt.,bottom
+2230,150,Tifa,Oh，aber ich glaube nicht，dass sie wirklich böse sind.\nIch meine，sie—,bottom
+2395,160,Handlanger E & C,Ignorierst du uns!?\nKomm endlich runter，verdammt!,bottom
+2630,155,Tifa,Ich hole Herrn B!,bottom
+3065,150,Zack,Okay，das reicht.,bottom
+3230,145,Aerith,Halt dich da raus，Zack.,bottom
+3390,155,Zack,Eine neue Lehrkraft am ersten Tag zu schikanieren\nist nicht cool. Lasst sie in Ruhe.,bottom
+3560,145,Aerith,Das geht dich nichts an.,bottom
+3720,165,Zack,Warum sucht ihr euch nicht\njemand anderen zum Ärgern?,bottom
+3900,150,Aerith,Zum Beispiel dich?,bottom
+4150,160,Zack,Echt jetzt? Na gut，aber erwarte nicht，\ndass ich mich zurückhalte!,bottom
+4410,155,Barret,Zack!!! Da bist du ja，du kleiner—,bottom
+4580,150,Zack,Mist，er hat mich gefunden.,bottom
+4745,155,Aerith,Tss! Gerade als es spannend wurde.,bottom
+4955,175,Barret,Prügelt ihr euch etwa!?,bottom
+5150,145,Aerith,Nein.,bottom
+5310,195,Barret,Wenn ihr Dampf ablassen müsst，warum\nspielt ihr nicht lieber Baseball?,bottom
+5595,150,Aerith,...Gehen wir.,bottom
+5755,160,Handlanger E & C,Sicher，Chefin?,bottom
+5955,135,Barret,Hey! Wo zum Teufel wollt ihr\nhin!?,bottom
+6110,135,Zack,Das ist mein Stichwort!,bottom
+6265,200,Barret,Wage es ja nicht，Zack!,bottom
+6540,150,Barret,Haufen Querköpfe，die sich mit\njedem anlegen...,bottom
+6705,150,Barret,Wenn die so viel Energie haben，\nsollten sie lieber Ball spielen.,bottom
+6870,145,Barret,Baseball ist toll für Körper und Geist!,bottom
+7035,150,Barret,Mein Traum ist，die Shinra-Akademie zu schlagen\nund zur Landesmeisterschaft zu fahren!,bottom
+7200,150,Barret,Habt ihr gehört!? Ihr müsst ins Team!\nVor allem du，Cloud!,bottom
+7365,155,Barret,Ich warte!,bottom
+7600,145,Cloud,Kein Interesse.,bottom
+7850,145,,Und so ging dein turbulenter erster Tag\nals Praktikumslehrkraft zu Ende.,bottom
+8010,160,,<size=26pix>Aber wirst du mit solch wilden\nSchülern die ganze Woche\nüberstehen?</size>,bottom

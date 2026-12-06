@@ -1,0 +1,8 @@
+## dc_ケットシー零番魔晄炉
+850,60,Cait Sith,Was!?,bottom
+945,85,Cait Sith,Ach du meine Güte!,bottom
+1330,120,Cait Sith,Was um alles in der Welt wächst\nda unten?,bottom
+1460,85,???,Führer der Seelen.,bottom
+1625,45,???,Mein Bruder.,bottom
+1800,50,???,Omega.,bottom
+1930,140,Cait Sith,Das ist Nero der Schwarze. Oje...,bottom

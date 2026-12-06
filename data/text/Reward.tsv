@@ -1,0 +1,676 @@
+102000000002007	Drachenkönig Varvados
+500000000000001	Roter Kristall
+500000000000002	Blauer Kristall
+510000000001001	Panzerschwert
+510000000001015	Apokalypse
+510000000001037	Ultimatives Panzerschwert
+510000000006007	Windhieb
+510000000020002	Panzerschwert Origin
+510000000020033	Panzerschwert Origin
+510000000056022	Aufblasbares Panzerschwert
+530000002101001	Ruina
+530000002101003	Ruina-Hieb
+530000002111001	Feuer
+530000002111002	Feura
+530000002111003	Feuer-Hieb
+530000002111004	Feura-Hieb
+530000002112004	Verfeinertes Feura
+530000002112008	Verfeinerter Feura-Hieb
+530000002121001	Eis
+530000002121002	Eisra
+530000002121003	Eis-Hieb
+530000002121004	Eisra-Hieb
+530000002122004	Verfeinertes Eisra
+530000002122008	Verfeinerter Eisra-Hieb
+530000002131001	Blitz
+530000002131002	Blitzra
+530000002131003	Blitz-Hieb
+530000002131004	Blitzra-Hieb
+530000002132004	Verfeinertes Blitzra
+530000002132008	Verfeinerter Blitzra-Hieb
+530000002141001	Beben
+530000002141002	Beben-Hieb
+530000002141003	Bebra
+530000002141004	Bebra-Hieb
+530000002142003	Verfeinertes Bebra
+530000002142007	Verfeinerter Bebra-Hieb
+530000002151001	Wasser
+530000002151002	Wasser-Hieb
+530000002151003	Wassra
+530000002151004	Wassra-Hieb
+530000002152003	Verfeinertes Wassra
+530000002152007	Verfeinerter Wassra-Hieb
+530000002161001	Wind
+530000002161002	Wind-Hieb
+530000002161003	Windra
+530000002161004	Windra-Hieb
+530000002162003	Verfeinertes Windra
+530000002162007	Verfeinerter Windra-Hieb
+530000002200001	Vita
+530000002200002	Vitra
+530000002300001	Barriere
+530000002400001	Heil-Esuna (Gift)
+530000002400002	\u003csize=95%\u003eHeil-Esuna (Dunkelheit)\u003c/size\u003e
+530000002400003	Heil-Esuna (Schweigen)
+530000002400004	Heil-Esuna (Erschöpfung)
+530000002400005	Heil-Esuna (Nebel)
+530000002601001	Mutbruch
+530000002601002	Glaubensbruch
+530000002601003	Bresche
+530000002601004	Manabresche
+530000002601005	Feuerbresche
+530000002601006	Eisbresche
+530000002601007	Blitzbresche
+530000002601008	Wasserbresche
+530000002601009	Windbresche
+530000002601010	Erdbresche
+532000211100101	Rezept: Feuer
+532000211200102	Rezept: Feuer (<sprite=\"tmp_icon\" index=71>Kreis)
+532000211200103	Rezept: Feuer (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000211200104	Rezept: Feuer (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000211200302	Rezept: Feuer-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000211200303	Rezept: Feuer-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000211200304	Rezept: Feuer-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000211300101	Rezept: Feuer (Fortgeschritten)
+532000211300301	Rezept: Feuer-Hieb (Fortgeschritten)
+532000212100101	Rezept: Eis
+532000212200102	Rezept: Eis (<sprite=\"tmp_icon\" index=71>Kreis)
+532000212200103	Rezept: Eis (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000212200104	Rezept: Eis (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000212200302	Rezept: Eis-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000212200303	Rezept: Eis-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000212200304	Rezept: Eis-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000212300101	Rezept: Eis (Fortgeschritten)
+532000212300301	Rezept: Eis-Hieb (Fortgeschritten)
+532000213100101	Rezept: Blitz
+532000213200102	Rezept: Blitz (<sprite=\"tmp_icon\" index=71>Kreis)
+532000213200103	Rezept: Blitz (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000213200104	Rezept: Blitz (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000213200302	Rezept: Blitz-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000213200303	Rezept: Blitz-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000213200304	Rezept: Blitz-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000213300101	Rezept: Blitz (Fortgeschritten)
+532000213300301	Rezept: Blitz-Hieb (Fortgeschritten)
+532000214100101	Rezept: Beben
+532000214200102	Rezept: Beben (<sprite=\"tmp_icon\" index=71>Kreis)
+532000214200103	Rezept: Beben (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000214200202	Rezept: Beben-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000214200203	Rezept: Beben-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000214300101	Rezept: Beben (Fortgeschritten)
+532000214300201	Rezept: Beben-Hieb (Fortgeschritten)
+532000215100101	Rezept: Wasser
+532000215200102	Rezept: Wasser (<sprite=\"tmp_icon\" index=71>Kreis)
+532000215200103	Rezept: Wasser (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000215200104	Rezept: Wasser (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000215200202	Rezept: Wasser-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000215200203	Rezept: Wasser-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000215200204	Rezept: Wasser-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000215300101	Rezept: Wasser (Fortgeschritten)
+532000215300201	Rezept: Wasser-Hieb (Fortgeschritten)
+532000216100101	Rezept: Wind
+532000216200102	Rezept: Wind (<sprite=\"tmp_icon\" index=71>Kreis)
+532000216200103	Rezept: Wind (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000216200104	Rezept: Wind (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000216200202	Rezept: Wind-Hieb (<sprite=\"tmp_icon\" index=71>Kreis)
+532000216200203	Rezept: Wind-Hieb (<sprite=\"tmp_icon\" index=69>Dreieck)
+532000216200204	Rezept: Wind-Hieb (<sprite=\"tmp_icon\" index=67>Kreuz)
+532000216300101	Rezept: Wind (Fortgeschritten)
+532000216300201	Rezept: Wind-Hieb (Fortgeschritten)
+532000220300101	Rezept: Vita (Fortgeschritten)
+532000230000401	Rezept: Glaube
+532000260300501	Rezept: Feuerbresche (Fortgeschritten)
+532000260300601	Rezept: Eisbresche (Fortgeschritten)
+532000260300701	Rezept: Blitzbresche (Fortgeschritten)
+532000260300801	Rezept: Wasserbresche (Fortgeschritten)
+532000260300901	Rezept: Windbresche (Fortgeschritten)
+532000260301001	Rezept: Erdbresche (Fortgeschritten)
+550000000000091	Schlüssel
+550000000000101	Trank
+550000000000102	Hi-Trank
+550000000000103	Ergänzungsmittel
+550000000000104	Spezial-Ergänzungsmittel
+550000000000105	Zelt
+550000000000106	Hütte
+550000000000107	Elixier
+550000000000108	Megalixier
+550000000000201	Äther
+550000000000202	Turbo-Äther
+550000000000301	Stimulans
+550000000000401	Beschwörungsladung
+550000000000501	Kraft-Gelee
+550000000000502	Schutz-Gelee
+550000000000503	Magie-Gelee
+550000000000504	Weisheits-Gelee
+550000000000601	Feuer-Cocktail
+550000000000602	Eis-Cocktail
+550000000000603	Blitz-Cocktail
+550000000000604	Beben-Cocktail
+550000000000605	Wasser-Cocktail
+550000000000606	Wind-Cocktail
+550000000000701	Lockduft
+550000000001501	Kraft-Gelee+
+550000000001502	Schutz-Gelee+
+550000000001503	Magie-Gelee+
+550000000001504	Weisheits-Gelee+
+550000000001601	Feura-Cocktail
+550000000001602	Eisra-Cocktail
+550000000001603	Blitzra-Cocktail
+550000000001604	Bebra-Cocktail
+550000000001605	Wassra-Cocktail
+550000000001606	Windra-Cocktail
+551000000000014	Waffenmedaille
+551000000000017	Siegesziehungs-Ticket
+551000000000018	Silber-Siegesziehungs-Ticket
+551000000000019	Gold-Siegesziehungs-Ticket
+551000000000033	Siegesziehungs-Ticket
+551000000000034	Silber-Siegesziehungs-Ticket
+551000000000036	Schwarze Feder
+551000000000039	Siegesziehungs-Ticket
+551000000000040	Silber-Siegesziehungs-Ticket
+551000000000041	Gold-Siegesziehungs-Ticket
+551000000020004	Ausdauer-Pass
+551000000020005	Kristall-Pass
+551000000100030	Premium-Ziehungsticket
+551000001001001	Panzerschwert-Teile
+551000002020051	Siegesziehungs-Ticket
+551000002020052	Silber-Siegesziehungs-Ticket
+551000002020053	Gold-Siegesziehungs-Ticket
+551000002020061	Siegesziehungs-Ticket
+551000002020062	Silber-Siegesziehungs-Ticket
+551000002020063	Gold-Siegesziehungs-Ticket
+551000002020071	Siegesziehungs-Ticket
+551000002020072	Silber-Siegesziehungs-Ticket
+551000002020073	Gold-Siegesziehungs-Ticket
+551000002020081	Siegesziehungs-Ticket
+551000002020082	Silber-Siegesziehungs-Ticket
+551000002020083	Gold-Siegesziehungs-Ticket
+551000002020091	Siegesziehungs-Ticket
+551000002020092	Silber-Siegesziehungs-Ticket
+551000002020093	Gold-Siegesziehungs-Ticket
+551000002020101	Siegesziehungs-Ticket
+551000002020102	Silber-Siegesziehungs-Ticket
+551000002020103	Gold-Siegesziehungs-Ticket
+551000002020121	Siegesziehungs-Ticket
+551000002020122	Silber-Siegesziehungs-Ticket
+551000002020123	Gold-Siegesziehungs-Ticket
+551000002020131	Siegesziehungs-Ticket
+551000002020132	Silber-Siegesziehungs-Ticket
+551000002020133	Gold-Siegesziehungs-Ticket
+551000002020141	Siegesziehungs-Ticket
+551000002020142	Silber-Siegesziehungs-Ticket
+551000002020143	Gold-Siegesziehungs-Ticket
+551000002020151	Siegesziehungs-Ticket
+551000002020153	Gold-Siegesziehungs-Ticket
+551000002020161	Siegesziehungs-Ticket
+551000002020162	Silber-Siegesziehungs-Ticket
+551000002020163	Gold-Siegesziehungs-Ticket
+551000002020171	Siegesziehungs-Ticket
+551000002020172	Silber-Siegesziehungs-Ticket
+551000002020173	Gold-Siegesziehungs-Ticket
+551000002020181	Siegesziehungs-Ticket
+551000002020182	Silber-Siegesziehungs-Ticket
+551000002020183	Gold-Siegesziehungs-Ticket
+551000002020191	Siegesziehungs-Ticket
+551000002020192	Silber-Siegesziehungs-Ticket
+551000002020193	Gold-Siegesziehungs-Ticket
+551000002020201	Siegesziehungs-Ticket
+551000002020202	Silber-Siegesziehungs-Ticket
+551000002020203	Gold-Siegesziehungs-Ticket
+551000002020221	Siegesziehungs-Ticket
+551000002020222	Silber-Siegesziehungs-Ticket
+551000002020223	Gold-Siegesziehungs-Ticket
+551000002020231	Siegesziehungs-Ticket
+551000002020232	Silber-Siegesziehungs-Ticket
+551000002020233	Gold-Siegesziehungs-Ticket
+551000002020241	Siegesziehungs-Ticket
+551000002020242	Silber-Siegesziehungs-Ticket
+551000002020243	Gold-Siegesziehungs-Ticket
+551000002020251	Siegesziehungs-Ticket
+551000002020252	Silber-Siegesziehungs-Ticket
+551000002020253	Gold-Siegesziehungs-Ticket
+551000002020261	Siegesziehungs-Ticket
+551000002020262	Silber-Siegesziehungs-Ticket
+551000002020263	Gold-Siegesziehungs-Ticket
+551000002020271	Siegesziehungs-Ticket
+551000002020272	Silber-Siegesziehungs-Ticket
+551000002020273	Gold-Siegesziehungs-Ticket
+551000002020281	Siegesziehungs-Ticket
+551000002020282	Silber-Siegesziehungs-Ticket
+551000002020283	Gold-Siegesziehungs-Ticket
+551000002020291	Siegesziehungs-Ticket
+551000002020292	Silber-Siegesziehungs-Ticket
+551000002020293	Gold-Siegesziehungs-Ticket
+551000002020301	Siegesziehungs-Ticket
+551000002020302	Silber-Siegesziehungs-Ticket
+551000002020303	Gold-Siegesziehungs-Ticket
+551000002020321	Siegesziehungs-Ticket
+551000002020322	Silber-Siegesziehungs-Ticket
+551000002020323	Gold-Siegesziehungs-Ticket
+551000002020331	Siegesziehungs-Ticket
+551000002020332	Silber-Siegesziehungs-Ticket
+551000002020333	Gold-Siegesziehungs-Ticket
+551000002020341	Siegesziehungs-Ticket
+551000002020342	Silber-Siegesziehungs-Ticket
+551000002020343	Gold-Siegesziehungs-Ticket
+551000002020351	Siegesziehungs-Ticket
+551000002020352	Silber-Siegesziehungs-Ticket
+551000002020353	Gold-Siegesziehungs-Ticket
+551000002020361	Siegesziehungs-Ticket
+551000002020362	Silber-Siegesziehungs-Ticket
+551000002020363	Gold-Siegesziehungs-Ticket
+551000002030063	Silberrad
+551000002030122	Rotes Feuerwerk
+551000002030131	Schwarze Feder
+560000000100302	Zeichen des Starken
+560000000100502	Zeichen des Fleißigen
+560000000100602	Zeichen des Echten
+560000000100909	Koop-Enthusiast
+560000000101106	Zeichen des Kampfsuchenden
+560000000102201	Waffe
+560000000102901	Saisonpass 1
+560000000102902	Saisonpass 2
+560000000102903	Saisonpass 3
+560000000102904	Saisonpass 4
+560000000102905	Saisonpass 5
+560000000102906	Saisonpass 6
+560000000102907	Saisonpass 7
+560000000102908	Saisonpass 8
+560000000102909	Saisonpass 9
+560000000102910	Saisonpass 10
+560000000102911	Saisonpass 11
+560000000102912	Saisonpass 12
+560000000102913	Saisonpass 13
+560000000102914	Saisonpass 14
+560000000102915	Saisonpass 15
+560000000102916	Saisonpass 16
+560000000102917	Saisonpass 17
+560000000102918	Saisonpass 18
+560000000102919	Saisonpass 19
+560000000102920	Saisonpass 20
+560000000102921	Saisonpass 21
+560000000102922	Saisonpass 22
+560000000102923	Saisonpass 23
+560000000102924	Saisonpass 24
+560000000102925	Saisonpass 25
+560000000102926	Saisonpass 26
+560000000102927	Saisonpass 27
+560000000102928	Saisonpass 28
+560000000102929	Saisonpass 29
+560000000102930	Saisonpass 30
+560000000102931	Saisonpass 31
+560000000102932	Saisonpass 32
+560000000102933	Saisonpass 33
+560000000102934	Saisonpass 34
+560000000190102	Ass
+560000000190103	Beweis: Ass
+560000000190202	Zermalmer
+560000000190203	Beweis: Bezwinger
+560000000190402	Zerstörer
+560000000190403	Beweis: Zerstörer
+560000000190503	Beweis: Volltreffer
+560000000190602	Heiler
+560000000190603	Beweis: Heiler
+560000000190604	KP wiederherstellen
+560000000190703	Beweis: Sanitäter
+560000000190803	Beweis: Berserker
+560000000190903	Beweis: Fantasista
+560000000190904	Beschwörungen
+560000000191002	Kampfgefährte
+560000000191003	Beweis: Kriegskamerad
+560000000191103	Beweis: Allround-Schläger
+560000000191202	Kommandant
+560000000191203	Beweis: Kommandant
+560000000191303	Beweis: Cheerleader
+560000000191403	Beweis: Störer
+560000000191503	Beweis: Eisernes Herz
+560000000191603	Beweis: Intellektueller
+560000000191703	Beweis: Trickser
+560000000200402	Drache
+560000000201101	Erzürnt
+560000000202401	Wutai-Bewohner
+560000000202902	Verloren
+560000000310004	Freunde
+560000000310014	Heimat
+560000000310019	Das Gelobte Land
+560000000310020	Kopieren
+560000000310022	Lebensstrom
+560000000330007	Absteigend
+560000000330010	Einzeln
+560000000410031	Exemplar H0512
+560000000410041	Drache
+560000000410092	Dämonentor
+560000000410097	Wiedergängerin Mutter Alissa
+560000000410122	Stolz und Freude
+560000000410124	Ketzer Hojo
+560000000410132	Sephiroth wiedergeboren
+560000000430091	Schwertschmied Masamune
+560000000430094	Dämon Masamune
+560000000430095	Geisterdämon Masamune
+560000000430096	Verderbter Geist
+560000000500001	Sector 1 Reactor: Criterion-Bezwinger
+560000000500002	Fort Tamblin: Criterion-Bezwinger
+560000000500003	La'paina Coast: Criterion-Bezwinger
+560000000500100	Sector 1 Mako Reactor abgeschlossen
+560000000500101	Mako-Reaktor 1
+560000000500200	Fort Tamblin abgeschlossen
+560000000500300	Coast abgeschlossen
+560000000500801	Bergbrecher
+560000000501501	Sektor 5
+560000000600104	Erinnerungen an Cloud: Code 1
+560000000600112	Wiedervereinigung
+560000000600202	Anführer
+560000000600204	Erinnerungen an Barret: Code 1
+560000000600304	Erinnerungen an Tifa: Code 1
+560000000600404	Erinnerungen an Aerith: Code 1
+560000000602004	Erinnerungen an Zack: Code 1
+560000000605001	Anführer
+560000000700101	Klingenstrahl
+560000000700105	Omnischlag
+560000000700301	Wassertritt
+560000000700401	Böses versiegeln
+560000000700402	Atem der Erde
+560000000700601	Klare Ruhe
+560000000700602	Landschaftsgestalter
+560000000700701	Spielzeugkiste
+560000000700901	Dynamit
+560000000700902	Sprung
+560000000702002	Apokalypse
+560000000805202	Eis
+560000000900302	Flutwelle
+560000000901001	Urteilsblitz
+560000000901102	Kern
+560000000905202	Urteil
+560000001000012	B50-Eroberer
+560000001000013	B70-Eroberer
+560000001000014	B90-Eroberer
+560000001000015	B100-Eroberer
+560000001000101	Beschwörung Ifrit EX 3
+560000001000601	Beschwörung Bahamut EX 3
+560000001001001	Beschwörung Ramuh EX 3
+560000001001101	Beschwörung Titan EX 3
+560000001100012	Strandfest
+560000001100014	Wassermelonen-Stoß
+560000001100026	Kürbisfest
+560000001100033	Ein klangvoller Walzer
+560000001100043	Das Geschenk der heiligen Flamme
+560000001100051	Neujahrsgeschenk
+560000001100053	Frohes neues Jahr
+560000001100093	Eine Teeparty & festliche Eier
+560000001100103	Eine strahlend grüne Fata Morgana
+560000001100122	Der Sommer ist da! Feuerwerk am Strand
+560000001100131	Abschuss
+560000001100132	Ein Feuerwerks-Nocturne
+560000001100150	1. Jubiläum
+560000001100151	Glückwunsch
+560000001100152	Geburt des Zerstörers
+560000001100154	Danke
+560000001100173	Kichernder Hofmagier Kefka
+560000001100183	Die Gabe der heiligen Flamme
+560000001100223	Rache der Bunberry
+560000001100244	Zornig
+560000001100246	Portalkampf: Angeal Penance
+560000001100253	Piratenkönig
+560000001100255	Sprühen
+560000001100258	Die Herausforderung des Piratenkönigs
+560000001100261	Schleim
+560000001100262	Schleim
+560000001100295	Blitz des Schicksals
+560000001100309	Der 24. Wunsch
+560000001100310	Die Geschichte des Planeten
+560000001100313	Blind
+560000001100314	Shinra-Gebäude
+560000001100317	Donnerkeil
+560000001100320	Offenes Brautcasting
+560000001100329	Strandfest
+560000001200001	Mako Reactor 1: Komplett abgeschlossen
+560000001200003	Mako Reactor 1: Abgeschlossen
+560000001200009	Mako Reactor 1: Höchster Rang
+560000001200010	Mako Reactor 1: Hoher Rang
+560000001200011	La'paina Coast: Höchster Rang
+560000001200012	La'paina Coast: Hoher Rang
+560000001200013	La'paina Coast: Komplett abgeschlossen
+560000001200014	La'paina Coast: Abgeschlossen
+560000001200015	Shinra Building: Höchster Rang
+560000001200016	Shinra Building: Hoher Rang
+560000001200017	Shinra Building: Komplett abgeschlossen
+560000001200018	Shinra Building: Abgeschlossen
+560000001200019	Mt. Nibel: Höchster Rang
+560000001200020	Mt. Nibel: Hoher Rang
+560000001200021	Mt. Nibel: Komplett abgeschlossen
+560000001200022	Mt. Nibel: Abgeschlossen
+560000001200023	Cawpine Caverns: Höchster Rang
+560000001200024	Cawpine Caverns: Hoher Rang
+560000001200025	Cawpine Caverns: Komplett abgeschlossen
+560000001200026	Cawpine Caverns: Abgeschlossen
+560000001200027	Abandoned Factory: Höchster Rang
+560000001200028	Abandoned Factory: Hoher Rang
+560000001200029	Abandoned Factory: Komplett abgeschlossen
+560000001200030	Abandoned Factory: Abgeschlossen
+560000001200031	Mythril Mine: Höchster Rang
+560000001200032	Mythril Mine: Hoher Rang
+560000001200033	Mythril Mine: Komplett abgeschlossen
+560000001200034	Mythril Mine: Abgeschlossen
+560000001200035	1. Kampfrangliste: Höchster Rang
+560000001200036	1. Kampfrangliste: Hoher Rang
+560000001200038	2. Kampfrangliste: Höchster Rang
+560000001200039	2. Kampfrangliste: Hoher Rang
+560000001200040	EM-Bomber von Shinra
+560000001200041	3. Kampfrangliste: Höchster Rang
+560000001200042	3. Kampfrangliste: Hoher Rang
+560000001200043	Revanche am Tatort
+560000001200044	4. Kampfrangliste: Höchster Rang
+560000001200045	4. Kampfrangliste: Hoher Rang
+560000001200046	Jenseitige Bezwinger
+560000001200047	5. Kampfrangliste: Höchster Rang
+560000001200048	5. Kampfrangliste: Hoher Rang
+560000001200049	Gewaltige Flammen des Zorns
+560000001200050	6. Kampfrangliste: Höchster Rang
+560000001200051	6. Kampfrangliste: Hoher Rang
+560000001200052	Die Ninja und das Auge
+560000001200053	7. Kampfrangliste: Höchster Rang
+560000001200054	7. Kampfrangliste: Hoher Rang
+560000001200055	Donnernde Schrecken
+560000001200056	8. Kampfrangliste: Höchster Rang
+560000001200057	8. Kampfrangliste: Hoher Rang
+560000001200058	Richter des Urteils
+560000001200059	9. Kampfrangliste: Höchster Rang
+560000001200060	9. Kampfrangliste: Hoher Rang
+560000001200061	Bedrohliche Wächter
+560000001200062	10. Kampfrangliste: Höchster Rang
+560000001200063	10. Kampfrangliste: Hoher Rang
+560000001200064	Standhafte Gottheiten
+560000001200065	11. Kampfrangliste: Höchster Rang
+560000001200066	11. Kampfrangliste: Hoher Rang
+560000001200067	Blitz-Mahlstrom
+560000001200068	12. Kampfrangliste: Höchster Rang
+560000001200069	12. Kampfrangliste: Hoher Rang
+560000001200070	Widersacher aus einem fernen Land
+560000001200071	13. Kampfrangliste: Höchster Rang
+560000001200072	13. Kampfrangliste: Hoher Rang
+560000001200073	Abweichender Hybrid
+560000001200074	Corel Prison: Höchster Rang
+560000001200075	Corel Prison: Hoher Rang
+560000001200076	Corel Prison: Komplett abgeschlossen
+560000001200077	Corel Prison: Abgeschlossen
+560000001200078	Sector 5: Höchster Rang
+560000001200079	Sector 5: Hoher Rang
+560000001200080	Sector 5: Komplett abgeschlossen
+560000001200081	Sector 5: Abgeschlossen
+560000001200082	Sunsin Cave: Höchster Rang
+560000001200083	Sunsin Cave: Hoher Rang
+560000001200084	Sunsin Cave: Komplett abgeschlossen
+560000001200085	Sunsin Cave: Abgeschlossen
+560000001200086	Robio: Höchster Rang
+560000001200087	Robio: Hoher Rang
+560000001200088	Robio: Komplett abgeschlossen
+560000001200089	Robio: Abgeschlossen
+560000001200090	Da-chao Statue: Höchster Rang
+560000001200091	Da-chao Statue: Hoher Rang
+560000001200092	Da-chao Statue: Komplett abgeschlossen
+560000001200093	Da-chao Statue: Abgeschlossen
+560000001200094	Fort Tamblin: Höchster Rang
+560000001200095	Fort Tamblin: Hoher Rang
+560000001200096	Fort Tamblin: Komplett abgeschlossen
+560000001200097	Fort Tamblin: Abgeschlossen
+560000001200098	The Temple of the Ancients: Komplett abgeschlossen
+560000001200099	The Temple of the Ancients: Abgeschlossen
+560000001200100	The Temple of the Ancients: Höchster Rang
+560000001200101	The Temple of the Ancients: Hoher Rang
+560000001210003	14. Kampfrangliste: Höchster Rang
+560000001210004	14. Kampfrangliste: Hoher Rang
+560000001210007	15. Kampfrangliste: Höchster Rang
+560000001210008	15. Kampfrangliste: Hoher Rang
+560000001210009	Großer Fang der Inseln
+560000001210011	16. Kampfrangliste: Höchster Rang
+560000001210012	16. Kampfrangliste: Hoher Rang
+560000001210015	17. Kampfrangliste: Höchster Rang
+560000001210016	17. Kampfrangliste: Hoher Rang
+560000001300074	Meteorit
+560000001300082	Blitzangriff
+560000001300119	Herzloser Engel
+560000001400101	Gildenkampf #1: Höchster Rang
+560000001400102	Gildenkampf #1: Hoher Rang
+560000001400111	Gildenkampf #2: Höchster Rang
+560000001400112	Gildenkampf #2: Hoher Rang
+560000001400113	Gildenkampf #3: Höchster Rang
+560000001400114	Gildenkampf #3: Hoher Rang
+560000001400115	Gildenkampf #4: Höchster Rang
+560000001400116	Gildenkampf #4: Hoher Rang
+560000001400117	Gildenkampf #5: Höchster Rang
+560000001400118	Gildenkampf #5: Hoher Rang
+560000001400119	Gildenkampf #6: Höchster Rang
+560000001400120	Gildenkampf #6: Hoher Rang
+560000001400121	Gildenkampf #7: Höchster Rang
+560000001400122	Gildenkampf #7: Hoher Rang
+560000001400123	Gildenkampf #8: Höchster Rang
+560000001400124	Gildenkampf #8: Hoher Rang
+560000001400125	Gildenkampf #9: Höchster Rang
+560000001400126	Gildenkampf #9: Hoher Rang
+560000001400127	Gildenkampf #10: Höchster Rang
+560000001400128	Gildenkampf #10: Hoher Rang
+560000001400129	Gildenkampf #11: Höchster Rang
+560000001400130	Gildenkampf #11: Hoher Rang
+560000001400131	Gildenkampf #12: Höchster Rang
+560000001400132	Gildenkampf #12: Hoher Rang
+560000001400133	Gildenkampf #13: Höchster Rang
+560000001400134	Gildenkampf #13: Hoher Rang
+560000001400135	Gildenkampf #14: Höchster Rang
+560000001400136	Gildenkampf #14: Hoher Rang
+560000001400137	Gildenkampf #15: Höchster Rang
+560000001400138	Gildenkampf #15: Hoher Rang
+560000001400139	Gildenkampf #16: Höchster Rang
+560000001400140	Gildenkampf #16: Hoher Rang
+560000001400141	Gildenkampf #17: Höchster Rang
+560000001400142	Gildenkampf #17: Hoher Rang
+560000001400143	Gildenkampf #18: Höchster Rang
+560000001400144	Gildenkampf #18: Hoher Rang
+560000001400145	Gildenkampf #19: Höchster Rang
+560000001400146	Gildenkampf #19: Hoher Rang
+560000001400147	Gildenkampf #20: Höchster Rang
+560000001400148	Gildenkampf #20: Hoher Rang
+560000001400149	Gildenkampf #21: Höchster Rang
+560000001400150	Gildenkampf #21: Hoher Rang
+560000001400151	Gildenkampf #22: Höchster Rang
+560000001400152	Gildenkampf #22: Hoher Rang
+560000001400153	Gildenkampf #23: Höchster Rang
+560000001400154	Gildenkampf #23: Hoher Rang
+560000001400155	Gildenkampf #24: Höchster Rang
+560000001400156	Gildenkampf #24: Hoher Rang
+560000001400157	Gildenkampf #25: Höchster Rang
+560000001400158	Gildenkampf #25: Hoher Rang
+560000001400159	Gildenkampf #26: Höchster Rang
+560000001400160	Gildenkampf #26: Hoher Rang
+560000001400161	Gildenkampf #27: Höchster Rang
+560000001400162	Gildenkampf #27: Hoher Rang
+560000001500101	Chaos of the Corrupted: Bezwinger der untersten Ebene
+560000001500102	Chaos of the Corrupted (Brutal): Bezwinger der untersten Ebene
+560000001500104	Rampage of Ruin: Bezwinger der untersten Ebene
+560000001500105	Rampage of Ruin (Brutal): Bezwinger der untersten Ebene
+560000001500106	The First Clash: Bezwinger der untersten Ebene
+560000001500107	The Second Clash: Bezwinger der untersten Ebene
+560000001500108	The Third Clash: Bezwinger der untersten Ebene
+560000001500109	The Fourth Clash: Bezwinger der untersten Ebene
+560000001500110	The Fifth Clash: Bezwinger der untersten Ebene
+560000001500111	The Sixth Clash: Bezwinger der untersten Ebene
+560000001500112	Rancorous Assault: Bezwinger der Tiefen
+560000001510001	Schadensrangliste #1: Höchster Rang
+560000001510002	Schadensrangliste #1: Hoher Rang
+560000001510005	Schadensrangliste #2: Höchster Rang
+560000001510006	Schadensrangliste #2: Hoher Rang
+560000001510009	Schadensrangliste #3: Höchster Rang
+560000001510010	Schadensrangliste #3: Hoher Rang
+560000001600101	Torwächter
+560000001600111	Eiervoller Groll
+560000001600112	Lehrer
+560000016101121	Eskalation St. 21
+560000016101122	Eskalation St. 22
+560000016101123	Eskalation St. 23
+560000016101124	Eskalation St. 24
+560000016101125	Eskalation St. 25
+560000016101126	Eskalation St. 26
+560000016101127	Eskalation St. 27
+560000016101128	Eskalation St. 28
+560000016101129	Eskalation St. 29
+560000016101130	Eskalation St. 30
+560000016101131	Eskalation St. 31
+560000016101132	Eskalation St. 32
+560000016101133	Eskalation St. 33
+560000016101134	Eskalation St. 34
+560000016101135	Eskalation St. 35
+560000016101136	Eskalation St. 36
+560000016101137	Eskalation St. 37
+560000016101138	Eskalation St. 38
+560000016101139	Eskalation St. 39
+560000016101140	Eskalation St. 40
+560000016101141	Eskalation St. 41
+560000016101142	Eskalation St. 42
+560000016101143	Eskalation St. 43
+560000016101144	Eskalation St. 44
+560000016101145	Eskalation St. 45
+560000016101146	Eskalation St. 46
+560000016101147	Eskalation St. 47
+560000016101148	Eskalation St. 48
+560000016101149	Eskalation St. 49
+560000016101150	Eskalation St. 50
+568000000300101	Angreifer-Abstimmung
+568000000300201	Tank-Abstimmung
+568000000300301	Angreifer-Abstimmung
+568000000300401	Heiler-Abstimmung
+568000000300501	Heiler-Abstimmung
+568000000300601	Angreifer-Abstimmung
+568000000300701	Supporter-Abstimmung (\u003csprite=\"tmp_icon\" index=71\u003e)
+568000000300801	Angreifer-Abstimmung
+568000000300901	Supporter-Abstimmung (\u003csprite=\"tmp_icon\" index=67\u003e)
+568000000302001	Angreifer-Abstimmung
+568000000304901	Angreifer-Abstimmung
+568000000305001	Tank-Abstimmung
+568000000305101	Heiler-Abstimmung
+568000000305201	Supporter-Abstimmung (\u003csprite=\"tmp_icon\" index=69\u003e)
+568000000305601	Tank-Abstimmung
+568000000306001	Unbekannte Abstimmung
+570000000000003	Team Glenns erste Mission
+570000000010002	Vier SOLDATEN von Shinra
+570000000010030	Umarme deine Träume
+570000000030001	Spaß beim Strandfest!
+570000000030002	Kürbisfest
+570000000030003	Ein klangvoller Walzer
+570000000030004	Das Geschenk der heiligen Flamme
+570000000030006	Die heimliche Liebste
+570000000030009	Eine Teeparty & festliche Eier
+570000000030013	Geburt des Zerstörers
+570000000030015	Angriff des Generals der Dunklen Armee
+570000000030018	Die Gabe der heiligen Flamme
+570000000030019	Frohes neues Jahr: Riesiges Mochi-Chaos
+570000000030020	Drachenkönig Varvados
+570000000030024	Rache der Bunberry
+570000000030027	Portalkampf: Angeal Penance
+570000000030028	Die Herausforderung des Piratenkönigs
+570000000030029	Der allwissende Schleim und der schauspielernde SOLDAT
+570000000030040	Ruhm der Menschheit
+570000000030046	Kampf um den Planeten
+872000000200007	Panzerschwert
+872000000400004	Chocobo-Farm
+872000000400013	Koop-Kampf
+872000000400018	Lebwohl, Midgar
+872000000400020	Über den Ozean
+872000000400021	Hilfe von oben

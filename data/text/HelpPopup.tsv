@@ -1,0 +1,316 @@
+911000000000301	Solo-Inhalte
+911000000000303	Verstärkungsquests
+911000000000305	Tägliche Quests
+911000000000306	Beschwörungsquests
+911000000000307	Story-Quests
+911000000000308	Max.-Schaden-Herausforderung
+911000000000701	Krisen-Dungeons
+911000000000702	Dungeon-Schlüssel
+911000000000703	Trance-Fähigkeiten
+911000000000901	Chocobo-Farm
+911000000001401	Verstärken
+911000000001606	Unterstützungs-Materia
+911000000001801	Synthese
+911000000002010	Unterstützungs-Materia
+911000000002011	Hauptausrüstung
+911000000002014	Nebenwaffen
+911000000002016	Ultimative Waffen
+911000000002019	Nebenausrüstung
+911000000002101	Ziehungen
+911000000002104	Wunschliste
+911000000002301	Missionen
+911000000002901	Tägliche Quests
+911000000003001	Beschwörungsquests
+911000000003101	Story-Quests
+911000000003301	Verstärkungsquests
+911000000003401	Waffenmedaillen-Werkstatt
+911000000003402	Werkstatt seltene Waffenmedaillen
+911000000003403	Overboost+ entfernen
+911000000003802	Gildenboni
+911000000003803	Gildenmenü
+911000000003805	Gilde verlassen
+911000000003902	Gildenmitglieder
+911000000003903	Gildenaufzeichnungen
+911000000003904	Gildensuche
+911000000004101	Stempel
+911000000004201	Blockliste
+911000000004801	Die Highwind
+911000000004901	Luftschiff verstärken
+911000000005101	Highwind-Sammlung
+911000000006103	Gesamtpunkte
+911000000000201	Gruppenzusammenstellung 1
+911000000000202	Gruppenzusammenstellung 2
+911000000000302	Der Kampfturm
+911000000000401	Gruppenzusammenstellung 1
+911000000000402	Gruppenzusammenstellung 2
+911000000000801	Koop-Kämpfe spielen 1
+911000000000802	Koop-Kämpfe spielen 2
+911000000000803	Koop-Kämpfe spielen 3
+911000000000804	Erhöhen
+911000000001001	Chocobo-Expeditionen 1
+911000000001002	Chocobo-Expeditionen 2
+911000000001101	Charakterentwicklung
+911000000001502	Materia verbessern
+911000000001609	Anpassungen 1
+911000000001610	Anpassungen 2
+911000000001804	Zusätzliche Synthesematerialien
+911000000002020	Anpassungen wechseln
+911000000002105	Doppelte Waffen 1
+911000000002106	Doppelte Waffen 2
+911000000002701	Der Kampfturm
+911000000002702	Der Kampfturm
+911000000004301	Gildenkampf 1
+911000000004302	Gildenkampf 2
+911000000004303	Gildenkampf 3
+911000000004304	Gildenkampf 4
+911000000004306	Übungskämpfe
+911000000005001	Luftschiffkämpfe
+911000000005301	Maximalschadens-Herausforderung 1
+911000000005302	Maximalschadens-Herausforderung 2
+911000000005401	Freie Herausforderung 1
+911000000005402	Freie Herausforderung 2
+911000000005403	Freie Herausforderung 3
+911000000005501	Rollenstrom 1
+911000000005502	Rollenstrom 2
+911000000005603	M.-Fähigkeiten (Memoria-Fähigkeiten)
+911000000005801	Kämpfe überspringen 1
+911000000005802	Kämpfe überspringen 2
+911000000005803	Kämpfe überspringen 3
+911000000005901	Quests zum Überspringen auswählen
+911000000006001	Gegnerfähigkeitsströme
+911000000006101	Kampfeffekte der Schadensrangliste 1
+911000000006102	Kampfeffekte der Schadensrangliste 2
+912000000001609	\u003ccommand_color=common_03\u003eAnpassung\u003c/color\u003e ist eine besondere Verstärkung für bestimmte Waffen. Mit Items kannst du diese Waffen weiter verbessern.\n\nDie verfügbaren Anpassungen und Effekte unterscheiden sich je nach Waffe.
+912000000001610	Für angepasste Waffen kannst du durch den Einsatz von Items weitere Anpassungen freischalten und zwischen ihnen wechseln.\n\n\u003ccommand_color=common_02\u003e*Der Wechsel zwischen freigeschalteten Anpassungen kostet keine Items.\u003c/color\u003e
+912000000001804	<command_color=common_03>Zusätzliche Materialien</color> können jetzt bei der Synthese verwendet werden. Eine bestimmte Menge an Materialien beeinflusst das Ergebnis der Materia.\n \n<command_color=common_02>*Welche zusätzlichen Materialien verwendet werden können, hängt vom Materia-Typ ab.</color>
+912000000002020	Über „Anpassung wechseln“ kannst du die \u003ccommand_color=common_03\u003eAnpassungen\u003c/color\u003e deiner ausgerüsteten Waffen gesammelt ändern.\n\n\u003ccommand_color=common_02\u003e*Gesperrte Anpassungen können nicht ausgewählt werden.\u003c/color\u003e
+912000000002101	Auf dem <command_color=common_03>Ziehungsbildschirm</color> kannst du verschiedene Ziehungen mit <command_color=common_03>blauen Kristallen</color>, <command_color=common_03>roten Kristallen</color> und <command_color=common_03>Tickets</color> durchführen. Manche Ziehungen sind <command_color=common_03>kostenlos</color>.
+912000000002102	Bei <command_color=common_03>einem Teil der Ziehungen</color> bringt eine <command_color=common_03>10er-Ziehung</color> einen oder mehrere Stempel für deine <command_color=common_03>Stempelkarte</color>.\nSobald ein Feld gestempelt ist, erhältst du die Belohnung dieses Feldes.\n<command_color=common_02>*Stempelkarten kannst du in den Stempelkarten-Details ansehen.</color>
+912000000003401	In der Waffenmedaillen-Werkstatt können Waffenteile in <command_color=common_03>Waffenmedaillen</color> umgewandelt werden, die du dann beim Tausch einsetzen kannst.
+912000000003402	In der Werkstatt für seltene Waffenmedaillen kannst du Waffenteile von <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198>-Waffen in <command_color=common_03>seltene Waffenmedaillen</color> umwandeln. Diese Funktion ist nur für Waffen aus Ziehungen verfügbar. Seltene Waffenmedaillen können beim Tausch gegen verschiedene Gegenstände eingetauscht werden.
+912000000003403	Mit <command_color=common_03>Overboost+ entfernen</color> kannst du den \"+\"-Wert von Overboost+-Waffen entfernen und in eine entsprechende Menge Waffenteile umwandeln. Diese Funktion ist nur für Waffen aus Ziehungen verfügbar. Waffen, die mit <command_color=common_03>charakterspezifischen Waffenteilen</color> overboostet wurden, liefern weiterhin <command_color=common_03>Waffenteile für die entsprechende Waffe</color>.
+912000000004301	In <command_color=common_03>Gildenkämpfen</color> wird die Gildenrangliste durch <command_color=common_03>die Gesamtpunktzahl jeder Gilde</color> während des Events bestimmt.\n<command_color=common_02>*Die Anzahl der Gildenkämpfe pro Spieler und Tag ist begrenzt.</color>
+912000000004302	Gildenkampf-Bosse haben enorm viele KP, und jeder verursachte Schaden <command_color=common_03>wird in den nächsten Kampf übernommen</color>. \n<command_color=common_03>Schaden anderer Gildenmitglieder</color> wirkt sich ebenfalls auf die KP der Bosse aus.
+912000000004303	Wenn du die KP des Bosses um einen bestimmten Wert senkst, <command_color=common_03>erhältst du einen zusätzlichen Punktebonus</color>. \nBei Kämpfen mit mehreren Bossen bringt es einen Punktebonus, die <command_color=common_03>Gesamt-KP der Bosse um einen bestimmten Wert</color> zu senken. \nDas Besiegen der Bosse in jedem Kampf <command_color=common_03>bringt allen Gildenmitgliedern Belohnungen.</color>\n<command_color=common_02>*Hat ein Kampf mehrere Bosse, müssen alle besiegt werden, um die Belohnung zu erhalten.</color>
+912000000004304	Besiegte Bosse werden <command_color=common_03>zu einer bestimmten Zeit wiederbelebt.</color> Das Besiegen aller Bosse <command_color=common_03>belebt alle Bosse sofort wieder</color>.\n<command_color=common_02>*Die KP unbesiegter Bosse werden bei der Wiederbelebung nicht wiederhergestellt.</color>
+912000000004306	<command_color=common_03>Übungskämpfe</color> bringen weder Punkte noch Belohnungen, ermöglichen es aber, <command_color=common_03>Gildenkämpfe ohne Verbrauch von Versuchen anzugehen</color>.\n<command_color=common_02>*Während der Strategiephase sind nur Übungskämpfe verfügbar.\n*Die KP der Bosse in Übungskämpfen werden nicht unter den Gildenmitgliedern geteilt.</color>
+912000000004801	Die Highwind bricht zu automatischen Expeditionen auf und <command_color=common_03>ermöglicht es dir, nach einer bestimmten Zeit Gegenstände einzusammeln</color>. Diese Gegenstände können für <command_color=common_03>Luftschiff verstärken</color> verwendet werden, und beim Sammeln entdeckst du vielleicht Gegner, was <command_color=common_03>Luftschiffkämpfe</color> auslöst. Mit <command_color=common_03>Highwind-Boostern</color> kannst du Gegenstände sofort einsammeln.
+912000000004901	Mit Luftschiff verstärken kannst du <command_color=common_03>die Highwind und ihre Teile mit gesammelten Gegenständen verstärken</color>. Dadurch <command_color=common_03>steigen die Sammeleffizienz und die Entdeckungsrate seltener Gegenstände</color>.
+912000000005001	Das Verstärken des Luftschiffs schaltet Luftschiffkämpfe frei, und Siege in diesen Kämpfen bringen <command_color=common_03>Sammelobjekte und seltene Gegenstände</color>.\n<command_color=common_02>*Manche Luftschiffkämpfe sind nur für begrenzte Zeit verfügbar.</color>
+912000000005101	Sammelobjekte haben Effekte, die <command_color=common_03>deine Charaktere stärken</color>, allein dadurch, dass du sie besitzt. <command_color=common_03>Wenn du bestimmte Bedingungen erfüllst, kannst du diese Gegenstände verstärken</color> und ihre Effekte steigern.
+912000000005301	Ziel dieser Herausforderung ist es, in der vorgegebenen Zeit so viel Schaden wie möglich zu verursachen. Manche Leisten sind zu Kampfbeginn teilweise gefüllt, und für jede Stage werden Höchstpunktzahlen gespeichert.
+912000000005302	Jede Stage hat ihre eigene Rangliste. Die Ranglisten werden nicht zurückgesetzt und spiegeln die Ergebnisse über den gesamten Zeitraum wider.
+912000000005401	In der <command_color=common_03>freien Herausforderung</color> kannst du <command_color=common_03>Kampfeffekte</color> nach Wahl festlegen. Diese Effekte erhöhen das <command_color=common_03>Stage-Level</color>, was <command_color=common_03>Boni auf Kampfpunktzahl und Punkte</color> bringt.
+912000000005402	<command_color=common_03>Kampfeffekte</color> können vor dem Start einer Quest festgelegt werden.
+912000000005403	Art und Stärke der Effekte unterscheiden sich je nach Kampf, also <command_color=common_03>finde die beste Kombination</color> für jede Situation.
+912000000005501	In Rollen-Streams kannst du neue <command_color=common_03>Überschall-Fähigkeiten</color> erlernen. Außerdem kannst du <command_color=common_03>Knoten freischalten</color>, um verschiedene Werte zu verbessern.\n <command_color=common_02>*Zum Freischalten von Knoten werden bestimmte Gegenstände benötigt.</color>
+912000000005502	Neue Überschall-Fähigkeiten erhältst du, indem du alle <command_color=common_03>Freischaltmissionen</color> abschließt. Pro Charakter kann <command_color=common_03>jeweils nur eine Mission</color> <command_color=common_03>gleichzeitig</color> angegangen werden.
+912000000005801	Du kannst in bestimmten Quests jetzt \u003ccommand_color=common_03\u003eKämpfe überspringen\u003c/color\u003e. Auf diesem Bildschirm findest du eine \u003ccommand_color=common_03\u003eListe der Quests, in denen das möglich ist\u003c/color\u003e.
+912000000005802	Kämpfe lassen sich in Premium-, Tages- und Eventquests mit einem Kampf pro Tag überspringen. In Premium- und Tagesquests ist das \u003ccommand_color=common_03\u003emöglich, sobald du sie mit Rang S abgeschlossen hast\u003c/color\u003e.
+912000000005803	Ein übersprungener Kampf zählt als \u003ccommand_color=common_03\u003emit Rang S abgeschlossen\u003c/color\u003e. Außerdem werden \u003ccommand_color=common_03\u003eEP gleichmäßig auf alle Charaktere und Memoria verteilt\u003c/color\u003e. Der \u003ccommand_color=common_03\u003eEvent-Bonus-Effekt\u003c/color\u003e wird \u003ccommand_color=common_03\u003eautomatisch optimal ausgewählt\u003c/color\u003e.
+912000000005901	Du kannst bestimmte Premiumquests auf dem Bildschirm zum Überspringen registrieren. Aktiviere das \u003ccommand_color=common_03\u003eKästchen der jeweiligen Quest\u003c/color\u003e, damit sie dort erscheint. So erreichst du deine \u003ccommand_color=common_03\u003eLieblingsquests\u003c/color\u003e schnell über den \u003ccommand_color=common_03\u003eBildschirm zum Überspringen\u003c/color\u003e.
+912000000006101	In der \u003ccommand_color=common_03\u003eSchadensrangliste\u003c/color\u003e kannst du vor einer Quest \u003ccommand_color=common_03\u003eKampfeffekte\u003c/color\u003e festlegen. Diese \u003ccommand_color=common_03\u003eKampfeffekte\u003c/color\u003e stärken deine Verbündeten zu Kampfbeginn.\n\u003ccommand_color=common_02\u003e*Anders als bei der Kampfrangliste gibt es keine Stufen oder Boni für Kampfeffekte.\u003c/color\u003e
+912000000006102	Jeder Kampfeffekt der Schadensrangliste hat \u003ccommand_color=common_03\u003eKosten\u003c/color\u003e. Die Summe darf das \u003ccommand_color=common_03\u003eKostenlimit\u003c/color\u003e nicht überschreiten. Das \u003ccommand_color=common_03\u003eKostenlimit\u003c/color\u003e steigt mit deinem Fortschritt im Event.
+912000000006103	In der \u003ccommand_color=common_03\u003eSchadensrangliste\u003c/color\u003e erhältst du anhand deines Kampfergebnisses \u003ccommand_color=common_03\u003eGesamtpunkte für das Event\u003c/color\u003e. Vor dem Kampf kannst du den \u003ccommand_color=common_03\u003ePunktebonus\u003c/color\u003e aktivieren, um \u003ccommand_color=common_03\u003emehr Gesamtpunkte zu erhalten\u003c/color\u003e.\n\u003ccommand_color=common_02\u003e*Der Punktebonus ist nur begrenzt oft verfügbar.\u003c/color\u003e
+911000000000101	Die Story
+911000000000203	Kampfdetails und empfohlene Gruppe
+911000000000204	Story-Gruppenaufstellungen
+911000000000304	Dungeons
+911000000000403	Kampfdetails und empfohlene Gruppe
+911000000000501	Koop-Gruppenaufstellungen
+911000000000502	Erforderliche Stärke für zufällige Matches
+911000000000601	Criterion-Dungeons 1
+911000000000602	Criterion-Dungeons 2
+911000000000603	Dungeonspezifische Gegenstände
+911000000000704	Krisenstufen
+911000000000805	Koop-Kampfbelohnungen
+911000000000806	Belohnungen für das erste Match
+911000000001201	Charakter-Streams 1
+911000000001202	Charakter-Streams 2
+911000000001203	Missionen ansehen
+911000000001301	Beschwörungs-Streams 1
+911000000001302	Beschwörungs-Streams 2
+911000000001303	Missionen ansehen
+911000000001501	Materia verstärken
+911000000001601	Waffen verstärken 1
+911000000001602	Waffen verstärken 2
+911000000001603	Waffenwerte 1
+911000000001604	Waffenwerte 2
+911000000001605	Waffenfähigkeiten
+911000000001607	Von den Waffendetails zur Waffenverstärkung
+911000000001608	Waffen verstärken 3
+911000000001701	Das Arsenal
+911000000001803	Synthesedauer verkürzen
+911000000001901	Aufstellungen
+911000000002001	Solo-Aufstellung
+911000000002002	Werte 1
+911000000002003	Werte 2
+911000000002004	C-Fähigkeiten (Befehlsfähigkeiten)
+911000000002005	L-Fähigkeiten (Limitfähigkeiten) 1
+911000000002006	L-Fähigkeiten (Limitfähigkeiten) 2
+911000000002007	R-Fähigkeiten (Verstärkungsfähigkeiten)
+911000000002008	S-Fähigkeiten (Unterstützungsfähigkeiten)
+911000000002009	Hauptwaffen
+911000000002012	Fähigkeitswaffen
+911000000002013	Materia
+911000000002015	U-C-Fähigkeiten (Ultimative Befehlsfähigkeiten)
+911000000002017	Ü-Fähigkeiten (Überschall-Fähigkeiten)
+911000000002018	C-Fähigkeiten der Ausrüstung ein-/ausschalten
+911000000002102	Stempelkarten 1
+911000000002103	Stempelkarten 2
+911000000002201	Events
+911000000002302	Tägliche und wöchentliche Missionen
+911000000002401	Shops
+911000000002402	Sortiment auffüllen
+911000000002501	Der Tausch
+911000000002601	Gegenstände im Besitz
+911000000002902	Belohnungen täglicher Quests
+911000000003201	Chocobo-Werte 1
+911000000003202	Chocobo-Werte 2
+911000000003501	Story-Fortschritt
+911000000003502	Gruppenmodi in Story-Kämpfen
+911000000003801	Gildenlevel
+911000000003804	Gildenchat
+911000000003901	Gildeneinstellungen
+911000000004001	Belohnungen für Gildenmissionen
+911000000004102	Einladungen zu Koop-Kämpfen
+911000000004305	Zusatzausrüstung 1
+911000000004308	Zusatzausrüstung 2
+911000000004601	Spieldaten verknüpfen
+911000000004602	Die Steam-Version (oder App) spielen
+911000000005201	Ultimative Waffen verstärken 1
+911000000005202	Ultimative Waffen verstärken 2
+911000000005203	Ultimative Waffen verstärken 3
+911000000005503	Missionen ansehen
+911000000005601	Memoria ausrüsten
+911000000005602	Memoria-Werte
+911000000005701	Memoria verstärken 1
+911000000005702	Memoria verstärken 2
+911000000010001	Crash-Kämpfe
+911000000010002	Raserei-Kämpfe
+912000000000101	Erlebe die <command_color=common_03> Episoden von Final Fantasy VII</color> noch einmal. \nIm Verlauf der Story schaltest du Episoden anderer Titel der FFVII-Reihe frei.
+912000000000201	Eine Gruppe besteht aus <command_color=common_03>bis zu drei Charakteren.</color> Tippe, um Charaktere und ihre Ausrüstung zu wechseln.\n<command_color=common_02>*Der Charakter in der Mitte ist der Gruppenanführer, den du zu Kampfbeginn steuerst.</color>
+912000000000202	Die <command_color=common_03>Stärke</color> eines Charakters ergibt sich aus seinen Attributen und seiner Ausrüstung, \ndie <command_color=common_03>Gesamtstärke</color> einer Gruppe aus der Summe der Stärke aller Charaktere. \nJeder Kampf hat einen <command_color=common_03>empfohlenen Stärkewert</color>, der seinen Schwierigkeitsgrad angibt.\n<command_color=common_02>*Die empfohlene Stärke wird nur vor dem Kampf angezeigt.</color>
+912000000000203	Du kannst die <command_color=common_03>Details eines Kampfes vorab prüfen.</color> \nTippe auf <command_color=common_03>Empfohlene Gruppe</color>, um automatisch eine optimale Gruppe für diesen Kampf zu erstellen.
+912000000000204	Im Story-Gruppenmodus <command_color=common_03>werden Gruppen automatisch erstellt,</color> du kannst aber die Ausrüstung der Charaktere ändern.
+912000000000301	In den <command_color=common_03>Solo-Inhalten</color> kannst du Quests angehen, um Waffenverstärkungsmaterialien zu sammeln, \noder dich mit einer stärkeren Gruppe an schweren Kämpfen versuchen.
+912000000000302	Komm im <command_color=common_03>Kampfturm</color> voran, um <command_color=common_03>neue Funktionen freizuschalten</color>. \nDer <command_color=common_03>Kampfeffekt</color> des Turms <command_color=common_03>beeinflusst die Leistung deiner Gruppe</color>. \nDeshalb ist es wichtig, diesen Effekt bei der Strategie zu berücksichtigen.
+912000000000303	<command_color=common_03>Verstärkungsquests</color> bringen Materialien und viele EP und sind damit <command_color=common_03>unverzichtbar, um \nWaffen zu verstärken, Materia zu synthetisieren und Charaktere zu stärken.</color>\n<command_color=common_02>*Verstärkungsquests erfordern <sprite=\"tmp_icon\" index=782>(Ausdauer).</color>
+912000000000304	Du kannst die <command_color=common_03>Dungeons</color> aus der Story erneut besuchen und erkunden. Mit deinem Fortschritt werden weitere freigeschaltet.
+912000000000305	<command_color=common_03>Tägliche Quests</color> bestehen aus verschiedenen Auftragsarten, die Belohnungen bringen.\n<command_color=common_02>*Aufträge werden jeden Tag zurückgesetzt.</color>
+912000000000306	In <command_color=common_03>Beschwörungsquests</color> kämpfst du gegen verschiedene Beschwörungen\nund kannst danach ihre <command_color=common_03>Beschwörungs-Streams</color> freischalten.\n<command_color=common_02>*Beschwörungsquests erfordern <sprite=\"tmp_icon\" index=782>(Ausdauer).</color>
+912000000000307	In <command_color=common_03>Story-Quests</color> erfährst du mehr über den Hintergrund der Charaktere.
+912000000000308	Ziel dieser Herausforderung ist es, in der vorgegebenen Zeit so viel Schaden wie möglich zu verursachen. Für jede Stage werden Höchstpunktzahlen gespeichert.
+912000000000401	Eine Gruppe besteht aus <command_color=common_03>bis zu 3 Charakteren.</color>\nTippe, um Charaktere und ihre Ausrüstung zu wechseln.\n<command_color=common_02>*Der Charakter in der Mitte ist der Gruppenanführer, den du zu Kampfbeginn steuerst.</color>
+912000000000402	Die <command_color=common_03>Stärke</color> ergibt sich aus den Werten und der Ausrüstung eines Charakters, die <command_color=common_03>Gesamtstärke</color> aus der Summe aller Stärke. \nJeder Kampf hat eine <command_color=common_03>empfohlene Stärke</color>, die seinen Schwierigkeitsgrad angibt.\n<command_color=common_02>*Die empfohlene Stärke wird nur vor dem Kampf angezeigt.</color>
+912000000000403	Du kannst <command_color=common_03>die Details eines Kampfes</color> vorab prüfen. \nTippe auf <command_color=common_03>Empf. Gruppe</color>, um automatisch eine optimale Gruppe für diesen Kampf zu erstellen.
+912000000000501	Im Koop steuern Spieler je einen Charakter und bilden Gruppen mit anderen.\n<command_color=common_03>Zufällige Matches erfordern 3 Charaktere für eine Gruppe</color>, private Matches <command_color=common_03>nur 2.</color>
+912000000000502	Für zufällige Matches musst du einen <command_color=common_03>erforderlichen Stärkewert</color> erreichen.\n<command_color=common_02>*Für private Matches ist das nicht nötig.</color>
+912000000000601	Mit dieser Funktion kannst du <command_color=common_03>Dungeons aus der Story</color> erneut erkunden.\nSchließe den Dungeon für Belohnungen ab und erfülle dungeonspezifische Missionen für zusätzliche Belohnungen.
+912000000000602	In <command_color=common_03>Criterion-Dungeons</color> gibt es Symbolgegner. Triffst du auf sie, <command_color=common_03>beginnt ein Kampf.</color>\nIm Kampf erlittener Schaden <command_color=common_03>wirkt sich auf deine max. KP aus.</color>\nEingesetzte U-C-Fähigkeiten werden nicht zurückgesetzt.
+912000000000603	<command_color=common_03>Dungeonspezifische Gegenstände</color> können nur <command_color=common_03>im jeweiligen Dungeon</color> verwendet werden.\n\n<command_color=common_02>*Dungeonspezifische Gegenstände können nicht mitgenommen werden.</color>
+912000000000701	<command_color=common_03>Krisen-Dungeons</color> sind Criterion-Dungeons mit höherem Schwierigkeitsgrad.
+912000000000702	Krisen-Dungeons erfordern <command_color=common_03><sprite=\"tmp_icon\" index=775>(Dungeon-Schlüssel).</color>\n3<sprite=\"tmp_icon\" index=775> werden <command_color=common_03>wöchentlich aufgefüllt, du kannst sie aber auch <command_color=common_03>mit Kristallen erhalten.</color>
+912000000000703	Jeder Dungeon hat<command_color=common_03> Trance-Fähigkeiten</color> mit verschiedenen Effekten. \nNach dem Besiegen eines Symbolgegners <command_color=common_03>erhältst du eine zusätzliche Trance-Fähigkeit.</color>\n <command_color=common_02>*Nach dem Besiegen eines Symbolgegners kannst du 1 Trance-Fähigkeit wählen.</color>
+912000000000704	Das Besiegen eines Symbolgegners <command_color=common_03>erhöht die Krisenstufe,</color> wodurch die Gegner stärker werden.
+912000000000801	Um an Koop-Kämpfen teilzunehmen, kannst du <command_color=common_03>eine Lobby erstellen, um nach anderen Spielern zu suchen,</color> \noder <command_color=common_03>per Einladung oder Lobby-ID-Suche der Lobby eines anderen Spielers beitreten.</color>
+912000000000802	Es gibt zwei Arten von Koop-Kämpfen: <command_color=common_03>private Matches und zufällige Matches.</color>\nTu dich in privaten Matches mit Freunden zusammen oder tritt automatisch einer Gruppe bei, indem du zufällig mit anderen Spielern zusammengebracht wirst.
+912000000000803	Um an <command_color=common_03>zufälligen Matches</color> teilzunehmen, muss deine Stärke den in den Stage-Details angezeigten erforderlichen Wert erreichen.\n\nAußerdem kannst du in <command_color=common_03>Koop-Kämpfen</color> ohne Verbrauch von <sprite=\"tmp_icon\" index=782>(Ausdauer) antreten,\nbis du sie zum ersten Mal abschließt.
+912000000000804	In Koop-Kämpfen kannst du die Spezialfähigkeit <command_color=common_03>Leben</color> einsetzen.\nLeben <command_color=common_03>belebt gefallene Verbündete wieder</color>.\n<command_color=common_02>*Jeder Charakter kann pro Spieler nur einmal wiederbelebt werden.</color>
+912000000000805	Nach Koop-Kämpfen erhältst du <command_color=common_03><sprite=\"tmp_icon\" index=771>Koop-Medaillen</color>.\n<sprite=\"tmp_icon\" index=771>Koop-Medaillen können beim Tausch eingesetzt werden.\nMit Freunden erhältst du mehr Medaillen pro Kampf.\n<command_color=common_02>*Die Anzahl der <sprite=\"tmp_icon\" index=771>Koop-Medaillen, die pro Woche erhalten werden können, ist begrenzt.</color>
+912000000000806	Wenn du dich zum 1. Mal mit einem anderen Spieler zusammentust, erhältst du eine <command_color=common_03>Belohnung für das erste Match.</color>\n<command_color=common_03>1-30 Spieler: Blauer Kristall x100\n31-50 Spieler: Blauer Kristall x50\n51-200 Spieler: Blauer Kristall x10\nAb 201 Spieler: Koop-Medaillen</color>
+912000000000901	Auf der <command_color=common_03>Chocobo-Farm</color> betreut Bill die <command_color=common_03>Chocobo-Expeditionen</color>, Chloe führt <command_color=common_03>den Tausch</color>, \nund Billy kümmert sich um die Ställe, in denen du <command_color=common_03>deine Chocobos ansehen und in den Ruhestand schicken</color> kannst.
+912000000001001	Bei <command_color=common_03>Chocobo-Expeditionen</color> <command_color=common_03>entdeckst du nach einer bestimmten Zeit Gegenstände</color>. \nZeit und Gegenstände hängen von den Fähigkeiten des Chocobos ab.\nCharaktere auf Expedition <command_color=common_03>erhalten EP</color>.
+912000000001002	Expeditionsgebiete haben verschiedenes Gelände, und nur Chocobos, <command_color=common_03>die das entsprechende Gelände durchqueren können</color>, können entsandt werden. Tippe auf einen Chocobo und halte gedrückt, um seine <command_color=common_03>Geländeeignung</color> zu sehen.
+912000000001101	Unter <command_color=common_03>Charaktere</color> kannst du <command_color=common_03>die Werte der Charaktere steigern oder Limit Breaks und Überschall erlernen und verstärken.</color> \nUnter <command_color=common_03>Beschwörungen</color> kannst du <command_color=common_03>Beschwörungen binden sowie ihre Fähigkeiten erlernen und verstärken.</color>\nUnter <command_color=common_03>Gegnerfähigkeiten</color> kannst du <command_color=common_03>Gegnerfähigkeiten verstärken</color>.
+912000000001201	<command_color=common_03>Das Freischalten von Knoten</color> erhöht den auf dem Knoten angezeigten Wert. Auf diese Weise kannst du auch <command_color=common_03>neue Limit Breaks</color> erlernen.\n\n<command_color=common_02>*Zum Freischalten von Knoten werden charakterspezifische oder allgemeine Erinnerungen benötigt.</color>
+912000000001202	Neue Limit Breaks erhältst du, indem du <command_color=common_03>alle nötigen Freischaltmissionen abschließt.</color>\n<command_color=common_03>Pro Charakter kann jeweils nur eine Mission angegangen werden.</color>\n<command_color=common_02>*Das Starten einer Mission löst einen Abklingtimer aus. Du musst warten, bevor du eine andere Mission wählen kannst.</color>
+912000000001203	Missionen kannst du auch über <command_color=common_03>Stream-Missionen</color> im Menübildschirm ansehen.
+912000000001301	Beschwörungen werden durch Abschließen der jeweiligen <command_color=common_03>Paktmissionen</color> gebunden und durch das Freischalten ihrer Knoten verstärkt. \nDas Abschließen der entsprechenden <command_color=common_03>Freischaltmissionen</color> bringt neue Fähigkeiten.\n\n<command_color=common_02>*Zum Freischalten von Knoten werden Beschwörungserinnerungen benötigt.</color>
+912000000001302	<command_color=common_03>Über alle Beschwörungen hinweg kann jeweils nur eine</color> Pakt- und Freischaltmission angegangen werden.\n<command_color=common_02>*Das Starten einer Mission löst einen Abklingtimer aus. Du musst warten, bevor du eine andere Mission wählen kannst.</color>
+912000000001303	Missionen kannst du auch über <command_color=common_03>Stream-Missionen</color> im Menübildschirm ansehen.
+912000000001401	Mit <command_color=common_03>Waffen verstärken und Ultimative Waffen verstärken</color> kannst du <command_color=common_03>deine Waffen stärken.</color>\nMit <command_color=common_03>Memoria verstärken</color> kannst du <command_color=common_03>deine Memoria stärken und verkaufen.</color>\nMit <command_color=common_03>Materia verstärken</color> kannst du <command_color=common_03>deine Materia stärken und verkaufen.</color>\nMit <command_color=common_03>Synthese</color> kannst du <command_color=common_03>mit deinen Rezepten Materia erschaffen.</color>
+912000000001501	Mit <command_color=common_03>Materia verstärken</color> kannst du <command_color=common_03>deine Materia mit Materialien und anderer Materia stärken und aufleveln.</color>\nSteigt eine Materia im Level, <command_color=common_03>werden die Effekte ihrer Fähigkeit verstärkt,</color> und auf bestimmten Leveln <command_color=common_03>werden Nebenwerte freigeschaltet oder verstärkt.</color>
+912000000001502	Erreicht eine Materia das Höchstlevel, kann sie zu einer mächtigeren Materia <command_color=common_03>aufgewertet</color> werden. \n<command_color=common_03>Das Aufwerten kann auch ihre Seltenheit erhöhen.</color>
+912000000001601	Mit <command_color=common_03>Waffen verstärken</color> kannst du deine Waffen stärken und aufleveln. \nErreicht eine Waffe das Höchstlevel, kann ihre Levelgrenze <command_color=common_03>aufgehoben</color> werden. \nDas Aufheben der Levelgrenze <command_color=common_03>schaltet R-Fähigkeiten frei und stärkt sie, außerdem werden Unterstützungs-Materia freigeschaltet.</color>
+912000000001602	Die Seltenheit von Waffen mit <sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192><sprite=\"tmp_icon\" index=192> oder weniger kann erhöht werden, <command_color=common_03>was ihr Höchstlevel anhebt</color>.\n  \nWaffen mit <sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196><sprite=\"tmp_icon\" index=196> können <command_color=common_03>overboostet</color> werden, was Werte, C-Fähigkeiten und R-Fähigkeiten verstärkt.\n\n<command_color=common_02>*Ab der 11. Stufe erscheint ein + neben <sprite=\"tmp_icon\" index=198>.</color>
+912000000001603	<command_color=common_03>KP:</color> Die Gesundheit eines Charakters. Fällt sie auf 0, ist der Charakter K.O.\n<command_color=common_03>PANG:</color> Beeinflusst verursachten physischen Schaden.\n<command_color=common_03>MANG:</color> Beeinflusst verursachten magischen Schaden.\n<command_color=common_02>*Die Werte von Waffenplätzen, Nebenwaffen und Materia werden zu den Werten der Charaktere addiert.\n*Werte von Nebenwaffen werden zu 50 % angerechnet.</color>
+912000000001604	<command_color=common_03>PVER:</color> Beeinflusst erlittenen physischen Schaden.\n<command_color=common_03>MVER:</color> Beeinflusst erlittenen magischen Schaden.\n<command_color=common_03>HEIL:</color> Beeinflusst die Menge wiederhergestellter KP.\n<command_color=common_02>*Die Werte von Waffenplätzen, Nebenwaffen und Materia werden zu den Werten der Charaktere addiert.\n*Werte von Nebenwaffen werden zu 50 % angerechnet.</color>
+912000000001605	<command_color=common_03>C-Fähigkeiten (Befehlsfähigkeiten):</color> Im Kampf eingesetzte Fähigkeiten, die ATB verbrauchen.\n<command_color=common_03>R-Fähigkeiten (Verstärkungsfähigkeiten):</color> Passive Fähigkeiten, die immer wirken.
+912000000001606	Jede Waffe hat drei <command_color=common_03>Unterstützungs-Materia</color>, die auf bestimmten Leveln freigeschaltet werden.\nDie <command_color=common_03>S-Fähigkeiten (Unterstützungsfähigkeiten) der Unterstützungs-Materia wirken auf die Materia, mit der sie gekoppelt sind.</color>\nJe nach Kopplung haben diese Fähigkeiten eventuell keine Wirkung.
+912000000001607	Wenn du eine Waffe verstärken möchtest, kannst du vom Bildschirm Waffendetails zu Waffen verstärken wechseln.
+912000000001608	Mit <command_color=common_03>Prägesteinen</color> kannst du Waffen <command_color=common_03>prägen</color> und ihnen <command_color=common_03>bis zu drei zufällige Effekte</color> verleihen.
+912000000001701	<command_color=common_03>Doppelte Waffen können im Arsenal gelagert</color> und auch <command_color=common_03>in Waffenteile umgewandelt</color> werden, mit denen du die Seltenheit von Waffen erhöhst oder sie overboostest.\n<command_color=common_02>*Ist die automatische Umwandlung aktiviert, werden alle ins Arsenal geschickten Waffen automatisch umgewandelt.</color>
+912000000001801	Du kannst <command_color=common_03>eine Materia zur Erschaffung auswählen</color>, und nach einer bestimmten Zeit <command_color=common_03>ist die Materia fertig.</color>\n<command_color=common_03>Zum Erschaffen von Materia wird ein Rezept benötigt.</color>\n \n<command_color=common_03>Seltenheit und Nebenwerte</color> einer Materia <command_color=common_03>werden bei Fertigstellung bestimmt.</color>\nTippe auf Rezepte und halte gedrückt, um Details zu sehen, etwa wo es sie gibt.
+912000000001803	Die Erschaffung von Materia kann mit <command_color=common_03>Dauer verkürzen</color> beschleunigt werden.\n<command_color=common_02>*Dafür wird ein Synthese-Lesezeichen benötigt.</color>
+912000000001901	Du kannst verschiedene Gruppen für Solo und Koop erstellen. <command_color=common_03>Solo-Aufstellungen</color> bestehen aus einer Gruppe von bis zu drei Charakteren.\n<command_color=common_03>Koop-Aufstellungen</color> enthalten einen einzelnen Charakter für den Kampf.
+912000000002001	Die Ausrüstung beeinflusst <command_color=common_03>Stärke, Werte, C-Fähigkeiten (Befehlsfähigkeiten), \nU-C-Fähigkeiten (Ultimative Befehlsfähigkeiten), L-Fähigkeiten (Limitfähigkeiten) und R-Fähigkeiten (Verstärkungsfähigkeiten)</color> eines Charakters.
+912000000002002	<command_color=common_03>KP:</color> Die Gesundheit eines Charakters. Fällt sie auf 0, ist der Charakter K.O.\n<command_color=common_03>PANG:</color> Beeinflusst verursachten physischen Schaden.\n<command_color=common_03>MANG:</color> Beeinflusst verursachten magischen Schaden.\n<command_color=common_02>*Die Werte der verschiedenen Waffenplätze, Nebenwaffen und Materia werden angerechnet.</color>\n<command_color=common_02>*50 % der Werte einer Nebenwaffe werden angerechnet.</color>
+912000000002003	<command_color=common_03>PVER:</color> Beeinflusst erlittenen physischen Schaden.\n<command_color=common_03>MVER:</color> Beeinflusst erlittenen magischen Schaden.\n<command_color=common_03>HEIL:</color> Beeinflusst die Menge wiederhergestellter KP.\n<command_color=common_02>*Die Werte der verschiedenen Waffenplätze, Nebenwaffen und Materia werden angerechnet.</color>\n<command_color=common_02>*50 % der Werte einer Nebenwaffe werden angerechnet.</color>
+912000000002004	Diese Fähigkeiten werden im Kampf eingesetzt und verbrauchen die ATB-Leiste.\n<command_color=common_02>*Die C-Fähigkeiten von Hauptwaffen, Fähigkeitswaffen, Materia und Hauptausrüstung werden angerechnet.</color>
+912000000002005	Diese mächtigen Fähigkeiten werden im Kampf eingesetzt und verbrauchen die Limitleiste. \nAusgerüstet werden kann entweder ein <command_color=common_03>Limit Break</color>, eine <command_color=common_03>Beschwörungsfähigkeit</color> oder eine <command_color=common_03>Gegnerfähigkeit</color>.
+912000000002006	<command_color=common_03>Limit Break:</color> Eine charakterspezifische Fähigkeit. \n<command_color=common_03>Beschwörungsfähigkeit:</color> Eine Fähigkeit, die nach dem Binden einer Beschwörung verfügbar ist. \n<command_color=common_03>Gegnerfähigkeit:</color> Damit kannst du Fähigkeiten bestimmter Gegner einsetzen.\n<command_color=common_02>*Jede Beschwörungsfähigkeit kann nur von einem Charakter einer Gruppe ausgerüstet werden.</color>\n<command_color=common_02>*Jede Gegnerfähigkeit kann nur von einem Charakter einer Gruppe ausgerüstet werden.</color>
+912000000002007	Diese Fähigkeiten wirken im Kampf immer. Steigt ihre Punktesumme, steigen sie im Level und werden stärker.\n<command_color=common_02>*Die R-Fähigkeiten von Hauptwaffen, Hauptausrüstung, Fähigkeitswaffen, ultimativen Waffen, Nebenwaffen und Nebenausrüstung werden angerechnet.\n*Punkte von Fähigkeitswaffen, Nebenwaffen und Nebenausrüstung werden zu 50 % angerechnet.</color>
+912000000002008	Diese Fähigkeiten wirken auf die Materia, mit der sie gekoppelt sind, und verstärken deren Effekte.\n<command_color=common_02>*Je nach Kopplung haben die Fähigkeiten eventuell keine Wirkung.</color>
+912000000002009	Werte, C-Fähigkeiten, R-Fähigkeiten, Prägungen und <command_color=common_03>Unterstützungs-Materia</color> von Hauptwaffen werden angerechnet, ebenso das Aussehen der Waffe.\n<command_color=common_02>*Nur charakterspezifische Waffen können ausgerüstet werden.</color>
+912000000002010	Die <command_color=common_03>Effekte von Unterstützungs-Materia werden abhängig vom Höchstlevel der Waffe ausgelöst.</color> Die <command_color=common_03>S-Fähigkeiten der Unterstützungs-Materia wirken auf die Materia, mit der sie gekoppelt sind.</color> Je nach Kopplung haben diese Fähigkeiten eventuell keine Wirkung.
+912000000002011	Aussehen und R-Fähigkeiten der <command_color=common_03>Hauptausrüstung</color> werden angerechnet. Wird sie als <command_color=common_03>Kostüm</color> getragen, <command_color=common_03>wird jedoch nur ihr Aussehen übernommen.</color>
+912000000002012	<command_color=common_03>Werte, C-Fähigkeiten, R-Fähigkeiten und Prägungen von Fähigkeitswaffen werden angerechnet.</color>\n<command_color=common_02>*Nur charakterspezifische Waffen können ausgerüstet werden.\n*Diese Waffen wirken sich nicht auf das Aussehen des Charakters aus.\n*50 % der Werte werden angerechnet.\n*50 % der R-Fähigkeitspunkte werden angerechnet.</color>
+912000000002013	C-Fähigkeiten und Nebenwerte von <command_color=common_03>Materia</color> werden angerechnet. Ihre Effekte steigen je nach gekoppelter Unterstützungs-Materia.
+912000000002014	Werte, Prägungen und R-Fähigkeiten von <command_color=common_03>Nebenwaffen</color> werden angerechnet.\n<command_color=common_02>*Ultimative Waffen können nicht als Nebenwaffen ausgerüstet werden.\n*Diese Waffen wirken sich nicht auf das Aussehen des Charakters aus.\n*50 % der Werte werden angerechnet.\n*50 % der R-Fähigkeitspunkte werden angerechnet.</color>
+912000000002015	Diese Fähigkeiten kannst du im Kampf einsetzen, wenn du ultimative Waffen ausrüstest. \nSie verbrauchen kein ATB, doch <color=#95C7FF>die Anzahl der Einsätze</color> pro Kampf \nist begrenzt, und sie müssen sich eventuell erst <color=#95C7FF>wieder aufladen</color>.
+912000000002016	Werte, U-C-Fähigkeiten, R-Fähigkeiten und Prägungen von <command_color=common_03>ultimativen Waffen</color> werden angerechnet.\n<command_color=common_02>*Ultimative Waffen sind charakterspezifisch und wirken sich nicht auf das Aussehen aus.</color>
+912000000002017	Ü-Fähigkeiten verleihen Charakteren beim Einsatz <command_color=common_03>vorübergehende Verstärkungen</color>. Diese Fähigkeiten laden sich mit der Zeit auf, und die Dauer der Verstärkungen hängt <command_color=common_03>von der Ladezeit</color> ab.
+912000000002018	C-Fähigkeiten der Ausrüstung <command_color=common_03>können mit der Schaltfläche \"Effekt anwenden\" ein- oder ausgeschaltet werden. So wechselst du zu den C-Fähigkeiten der Materia</color>. 
+912000000002019	Bei <command_color=common_03>Nebenausrüstung</color> werden die R-Fähigkeiten angerechnet.\n*Das Aussehen des Charakters ändert sich nicht.\n*50 % der R-Fähigkeitspunkte werden angerechnet.
+912000000002103	Stempelkarten haben manchmal <command_color=common_03>Auswahlfelder</color>, auf denen du <command_color=common_03>eine von mehreren Belohnungen wählen kannst.</color>\n<command_color=common_02>*Bevor das Feld gestempelt ist, kannst du die Belohnung in den Stempelkarten-Details ändern.</color>
+912000000002104	Ziehungen mit neuen Waffen im Fokus haben eine <command_color=common_03>Wunschliste</color>. \nWaffen auf der Wunschliste <command_color=common_03>erhältst du mit höherer Chance.</color>\n\nDie Fokuswaffen der laufenden Ziehung sind vorab festgelegt. \nDie Chancen sind sowohl für diese<command_color=common_03> Fokuswaffen als auch für gewählte Waffen</color> erhöht.
+912000000002105	Erhältst du <command_color=common_03>eine doppelte Waffe höherer Seltenheit</color>, <command_color=common_03>steigt die Seltenheit derselben Waffe in deinem Besitz entsprechend.</color>
+912000000002106	Außerdem <command_color=common_03>werden alle erhaltenen doppelten Waffen ins Arsenal geschickt</color>. Ihre Seltenheit richtet sich nach <command_color=common_03>der Seltenheit vor der Aufwertung</color>, falls eine Aufwertung stattfand. Andernfalls gilt die <command_color=common_03>ursprüngliche Seltenheit der erhaltenen Waffe</color>.
+912000000002201	Events sind <command_color=common_03>besondere, zeitlich begrenzte Inhalte.</color> Für manche Events <command_color=common_03>gibt es Teilnahmevoraussetzungen.</color>
+912000000002301	Das Abschließen von <command_color=common_03>Missionen</color> bringt <command_color=common_03>verschiedene Belohnungen</color>. Du findest sie unter Missionen im Startbildschirm oder im Menübildschirm.
+912000000002302	In täglichen und wöchentlichen Missionen erhältst du <command_color=common_03>Punkte für deren Abschluss</color>. Jedes Mal, wenn du bestimmte Punktestände erreichst, erhältst du Belohnungen.\n<command_color=common_02>*Punkte und Missionsdetails der täglichen Missionen werden täglich zurückgesetzt, die der wöchentlichen Missionen wöchentlich.</color>
+912000000002401	Im <command_color=common_03>Shop</color> <command_color=common_03>kannst du mit Kristallen und Gil verschiedene Gegenstände kaufen.</color> Manche Shops und Gegenstände sind nur zeitlich begrenzt oder in begrenzter Menge verfügbar.
+912000000002402	In manchen Shops wird <command_color=common_03>das Sortiment nach einer bestimmten Zeit automatisch aufgefüllt.</color> Teilweise kannst du Gegenstände auch nach Belieben auffüllen.\n<command_color=common_02>*Wie oft Gegenstände pro Tag aufgefüllt werden können, ist begrenzt.\n*Manche Tauschangebote oder Gegenstände sind nur zeitlich begrenzt oder in begrenzter Menge verfügbar.</color> 
+912000000002501	Beim <command_color=common_03>Tausch</color> können Gegenstände wie Medaillen <command_color=common_03>gegen andere Gegenstände eingetauscht werden.</color>\n <command_color=common_02>*Manche Shops und Gegenstände sind nur zeitlich begrenzt oder in begrenzter Menge verfügbar.</color>
+912000000002601	Unter <command_color=common_03>Gegenstände</color> kannst du die Gegenstände in deinem Inventar ansehen. Über \"Erhältlich durch\" kannst du auch <command_color=common_03>direkt zu den Orten springen, an denen es Gegenstände gibt.</color>
+912000000002701	Im <command_color=common_03>Kampfturm</color> hat jede Etage eigene <command_color=common_03>Kampfeffekte</color>, die im Kampf aktiv sind. Berücksichtige diese Effekte bei deiner Strategie.
+912000000002702	Ziel des <command_color=common_03>Kampfturms</color> ist es, die Gegner jeder Etage zu bekämpfen und dich bis nach unten vorzuarbeiten. Es gibt verschiedene Türme, und jeder erfordert eine passende Strategie.
+912000000002901	<command_color=common_03>Tägliche Quests</color> bestehen aus Aufträgen, die Belohnungen bringen.\n <command_color=common_02>*Aufträge werden jeden Tag um 5 Uhr zurückgesetzt.</color>
+912000000002902	Bei manchen Aufträgen kannst du <command_color=common_03>die gewünschten Belohnungen wählen.</color> Beim Abschluss <command_color=common_03>wird eine davon zufällig vergeben.</color>\n \nEs gibt <command_color=common_03>Sonderaufträge</color> mit mehr Belohnungen und manche mit zusätzlichen Belohnungen.
+912000000003001	In <command_color=common_03>Beschwörungsquests</color> kämpfst du gegen verschiedene Beschwörungen und kannst danach ihre jeweiligen Beschwörungs-Streams freischalten.\n <command_color=common_02>*Beschwörungsquests erfordern <sprite=\"tmp_icon\" index=782>(Ausdauer).</color>
+912000000003101	In <command_color=common_03>Story-Quests</color> <command_color=common_03>erfährst du mehr über den Hintergrund der Charaktere.</color>
+912000000003201	<command_color=common_03>Geschlecht</color>: Das Geschlecht des Chocobos.\n<command_color=common_03>Rang</color>: Die Leistung des Chocobos.\n<command_color=common_03>Geländeeignung</color>: Das Gelände, das der Chocobo gut durchqueren kann.
+912000000003202	<command_color=common_03>Tempo</color>: Beeinflusst die Dauer einer Expedition.\n<command_color=common_03>Ausdauer</color>: Beeinflusst die Menge der Expeditionsbelohnungen.\n<command_color=common_03>Intellekt</color>: Beeinflusst die Chance auf seltene Gegenstände oder Chocobo-Medaillen auf Expeditionen.\n<command_color=common_03>Anpassung</color>: Beeinflusst die Menge der Charakter-EP auf Expeditionen.
+912000000003301	In jeder Quest erhältst du <command_color=common_03>EP, Verstärkungsmaterialien</color> und <command_color=common_03>Synthesematerialien</color>.\n \n<command_color=common_02>*Für diese Quests wird <sprite=\"tmp_icon\" index=782>(Ausdauer) benötigt.</color>
+912000000003501	Die Story ist in EP (Episoden) unterteilt, von denen manche Dungeons und Kämpfe enthalten.
+912000000003502	Story-Kämpfe kannst du im <command_color=common_03>Story-Gruppenmodus</color> bestreiten, der die Aufstellung auf für die Story relevante Charaktere beschränkt, oder im <command_color=common_03>freien Gruppenmodus</color>, in dem du Gruppen nach Wahl bildest.\n \nDer Story-Gruppenmodus bringt <command_color=common_03>Bonusbelohnungen.</color>\n<command_color=common_02>*Der freie Gruppenmodus wird im Verlauf der Story verfügbar.</color>
+912000000003801	Eine Gilde steigt im Level, wenn ihre Mitglieder eine bestimmte Menge Gilden-EP sammeln. Gilden-EP erhältst du z. B. durch <command_color=common_03>Gilden-Login-Boni und Gildenmissionen</color>.
+912000000003802	<command_color=common_03>Gildenboni</color> sind Effekte, die automatisch allen in der Gilde gewährt werden. Gildenmeister und Untermeister können mit Bonuspunkten diese Boni <command_color=common_03>freischalten oder verstärken</color>.\n<command_color=common_02>*Gildenbonuspunkte können von Gildenmitgliedern gesammelt werden.</color>
+912000000003803	<command_color=common_03>Mitgliederliste und Aufzeichnungen der Gilde</color> kannst du im Menü ansehen. Gildenmeister und Untermeister können außerdem <command_color=common_03>Emblem, Hintergrund und Suchbedingungen der Gilde ändern</color>.
+912000000003804	Mit der Funktion <command_color=common_03>Chat</color> kannst du per Text und Stempeln mit Gildenmitgliedern kommunizieren und sogar Einladungen zu Koop-Kämpfen erhalten.
+912000000003805	Verlässt du an einem Tag zweimal eine Gilde, wird eine <command_color=common_03>24-stündige Sperre</color> ausgelöst. In dieser Zeit kannst du keine Gilde gründen und keine Anfragen an andere Gilden senden.\n<command_color=common_02>*Meldest du dich 14 Tage lang nicht in der Gilde an, wirst du automatisch aus ihr entfernt.</color>
+912000000003901	<command_color=common_03>Emblem, Hintergrund und Suchbedingungen</color> der Gilde können über Einstellungen im Gildenmenü geändert werden.\n<command_color=common_02>*Die Option Einstellungen wird nur Gildenmeister und Untermeistern angezeigt.</color>
+912000000003902	Unter Mitglieder kannst du die Mitgliederliste der Gilde ansehen. Untermeister <command_color=common_03>verwalten die Liste und können Beitrittsanfragen von Spielern annehmen</color>. Der Gildenmeister hat <command_color=common_03>Verwaltungsrechte</color>, etwa das Ernennen von Untermeistern.
+912000000003903	Gilden-Eventaufzeichnungen, persönliche Aufzeichnungen sowie Emblem und Hintergrund der Gilde findest du unter Gildenaufzeichnungen.\n<command_color=common_02>*Erhaltene Gildenembleme und -hintergründe werden automatisch mit der Gilde geteilt.</color>
+912000000003904	Mit der Gildensuche kannst du nach <command_color=common_03>Gilden-ID oder bestimmten Bedingungen</color> suchen. Du kannst Gilden auch auf deiner <command_color=common_03>Beobachtungsliste</color> speichern.
+912000000004001	Gildenmissionen bringen <command_color=common_03>Gilden-EP und Gildenbonuspunkte</color>, die beide mit der Gilde geteilt werden.
+912000000004101	Mit der Funktion <command_color=common_03>Chat</color> kannst du mit Mitgliedern deiner Gilde kommunizieren. Stempel kannst du aus der Liste auswählen und ebenfalls verwenden.
+912000000004102	Beim privaten Matching für Koop-Kämpfe kannst du <command_color=common_03>Gilde einladen</color> wählen, um Mitgliedern deiner Gilde eine Nachricht zu senden und sie einzuladen.
+912000000004201	Nachrichten blockierter Spieler im Chat werden nicht angezeigt.\n<command_color=common_02>*Einen Spieler kannst du über sein Profil blockieren.\n*Das hat keinen Einfluss auf das Matching für Koop-Kämpfe.</color>
+912000000004305	In Gildenkämpfen kann <command_color=common_03>Zusatzausrüstung</color> verwendet werden: Dort kannst du übrige Waffen und Ausrüstung einsetzen, um <command_color=common_03>die Stärke von Fähigkeiten zu erhöhen</color>. \nDiese Waffen und Ausrüstungsteile haben Punkte, und <command_color=common_03>der Effekt steigt mit der Punktesumme</color>.\n<command_color=common_02>*Waffenpunkte hängen von der Waffenverstärkung ab.\n*Die aktuelle Ausrüstung der Charaktere kann nicht als Zusatzausrüstung eingesetzt werden.\n*Ultimative Waffen können nicht als Zusatzausrüstung eingesetzt werden.</color>
+912000000004308	Waffen und Ausrüstung haben Punkte, und <command_color=common_03>die Effekte steigen mit der Punktesumme</color>.\n<command_color=common_02>*Waffenpunkte hängen von der Waffenverstärkung ab.</color>
+912000000004601	<command_color=common_03>Verknüpfe (sichere) deine Spieldaten</color> mit deinem Square Enix Members-Konto.\n<command_color=common_02>*Erscheint keine Meldung \"Mission abgeschlossen\", kehre bitte zum Datenverknüpfungsbildschirm zurück oder starte das Spiel neu.</color>
+912000000004602	Wähle nach der Installation des Spiels auf Steam im Titelbildschirm <command_color=common_03>\"Daten verknüpfen\"</color> und schließe den Vorgang ab, um dein Spiel mit der Steam-Version fortzusetzen.\n<command_color=common_02>*Hast du mit der Steam-Version begonnen, verknüpfe (sichere) deine Spieldaten und folge den obigen Schritten im Titelbildschirm der App, um dein Spiel in der App fortzusetzen.</color>
+912000000005201	Ultimative Waffen können über die <command_color=common_03>Waffenverstärkung</color> gestärkt werden.\n<command_color=common_02>*Anders als normale Waffen können sie weder overboostet noch in ihrer Seltenheit aufgewertet werden.</color>
+912000000005202	Mit <command_color=common_03>Prägesteinen</color> kannst du Waffen <command_color=common_03>prägen</color> und ihnen <command_color=common_03>bis zu drei zufällige Effekte</color> verleihen.
+912000000005203	<command_color=common_03>U-C-Fähigkeiten (Ultimative Befehlsfähigkeiten)</color>: Im Kampf eingesetzte Fähigkeiten. Sie verbrauchen kein ATB.
+912000000005503	Missionen kannst du auch über <command_color=common_03>Stream-Missionen</color> im Menübildschirm ansehen.
+912000000005601	Durch das Ausrüsten einer <command_color=common_03>Memoria</color> erhält die Gruppe deren Werte und M-Fähigkeiten, wodurch ihre Gesamtstärke steigt.
+912000000005602	Die <command_color=common_03>Werte</color> einer Memoria gelten für alle Charaktere der Gruppe.\n<command_color=common_02>*In Koop-Kämpfen wirken Memoria nur auf deinen Charakter.</color>
+912000000005603	<command_color=common_03>M-Fähigkeiten</color> verleihen Effekte, die <command_color=common_03>die gesamte Gruppe stärken</color>. Das Level einer M-Fähigkeit richtet sich nach ihrer Gesamtpunktzahl (P.). Je höher das Level, desto stärker der Effekt.\n<command_color=common_02>*In Koop-Kämpfen wirken Memoria nur auf deinen Charakter.</color>
+912000000005701	Mit der Memoria-Verstärkung kannst du deine Memoria mit <command_color=common_03>Memoria-Verstärkungsmaterialien</color> stärken.\n<command_color=common_02>*Memoria werden durch Duplikate weder verstärkt noch beeinflusst, und es gibt keine Seltenheitsaufwertungen oder Overboosts.</color>
+912000000005702	Deine aktuell ausgerüstete Memoria kann auch durch abgeschlossene Kämpfe und gesammelte Memoria-EP verstärkt werden.\n*Manche Kämpfe bringen keine Memoria-EP.
+912000000006001	Das Erhalten von Gegnerfähigkeiten schaltet den <command_color=common_03>Gegnerfähigkeits-Stream</color> frei. Dort kannst du <command_color=common_03>Knoten freischalten</color>, um verschiedene Werte zu verbessern.\n<command_color=common_02>*Zum Freischalten von Knoten werden Gegnerfähigkeits-Erinnerungen benötigt.</color>\n<command_color=common_02>*Die im Bild gezeigte Gegnerfähigkeit unterscheidet sich von den im Spiel erhältlichen.</color>
+912000000010001	<command_color=common_03>Crash-Kämpfe</color> sind extrem herausfordernde Stages.\n<command_color=common_02>*In Crash-Kämpfen kann der beschleunigte Modus nicht verwendet werden.</color>
+912000000010002	Schließt auch nur ein Spieler einen Crash-Kampf ab, <command_color=common_03>können alle an einem Raserei-Kampf teilnehmen</color>, der zu einem späteren Zeitpunkt stattfindet. Je mehr Spieler den Kampf abschließen, desto besser die Belohnungen.

@@ -1,0 +1,19 @@
+## 
+2525,165,Alphreid,Flügellos und gebrochen übergebe ich dich dem Abgrund.,bottom
+2750,90,Rosa,Ein wahrlich inspirierender Sieg.,bottom
+2850,130,Rosa,Der Beweis，dass die Liebe alles besiegt，nicht wahr?,bottom
+3160,205,Varvados,Was dich wohl am Ende deiner Reise erwartet?\nWird die Göttin dir Ihren Segen gewähren?,bottom
+3375,110,Varvados,Oder werden dich die Flammen der Rache verzehren?,bottom
+3500,220,Varvados,Alles wird sich offenbaren，o Marionette des Schicksals，\nalso tanze，solange du noch Zeit hast...,bottom
+3730,260,Varvados,Tanze，bis deine ausgefransten Fäden reißen...\nund du...nicht mehr tanzen kannst...,bottom
+4220,70,Rosa,Alphreid，sieh nur!,bottom
+4580,70,Rosa,Musst du gehen?,bottom
+4660,80,Alphreid,Die，die mir teuer sind，warten.,bottom
+4755,185,Rosa,Ich verstehe es nicht.\nIch <i>kann</i> nicht... Aber...,bottom
+4970,70,Rosa,Bitte pass auf dich auf.,bottom
+5080,100,Alphreid,Sei gewiss，ich kehre zurück.,bottom
+5200,180,Alphreid,Du musst nicht versprechen，zu warten.\nDenn ich weiß，dass ich dich hier finden werde.,bottom
+8270,120,Aerith,Was für ein Erlebnis...\nMan könnte sagen，es hat mein Leben verändert.,bottom
+8400,110,Cloud,Schätze schon. Vielleicht solltest du Profi werden?,bottom
+8530,60,Aerith,Weißt du was...vielleicht mache ich das!,bottom
+8600,175,Riesenrad-Mitarbeiter,Achtung! Das Riesenrad schließt bald.\nBitte anstellen und Ticket bereithalten!,bottom

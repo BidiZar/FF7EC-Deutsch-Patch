@@ -1,0 +1,5 @@
+## 闇の中でもがくヴィンセント
+50,290,Vincent,Ngh... Graaahhh!,bottom
+525,110,,Nein. Lass dich nicht von Chaos beherrschen.,bottom
+670,270,,Diese Dunkelheit kann dich nicht fassen，\ndenn ein Teil von dir ist aus ihr geboren.,bottom
+970,140,,Finde dich selbst. Gewinne die Kontrolle zurück.,bottom

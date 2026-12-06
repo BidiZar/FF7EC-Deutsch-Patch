@@ -1,0 +1,211 @@
+704120031510101	Login-Bonus
+704140020000101	Täglicher Missionsbonus Pkt. 1
+704140020000102	Täglicher Missionsbonus Pkt. 2
+704140020000103	Täglicher Missionsbonus Pkt. 3
+704140030000101	Wöchentlicher Missionsbonus Pkt. 1
+704140030000102	Wöchentlicher Missionsbonus Pkt. 2
+704140030000103	Wöchentlicher Missionsbonus Pkt. 3
+705120031510101	Eine Belohnung aus dem Login-Bonus.
+705130900901003	Ein Gildenstempel aus dem Missionsbonus.
+705140020000101	Der erste tägliche Missionspunkte-Bonus.
+705140020000102	Der zweite tägliche Missionspunkte-Bonus.
+705140020000103	Der dritte tägliche Missionspunkte-Bonus.
+705140030000101	Der erste wöchentliche Missionspunkte-Bonus.
+705140030000102	Der zweite wöchentliche Missionspunkte-Bonus.
+705140030000103	Der dritte wöchentliche Missionspunkte-Bonus.
+705140090040101	Ein Gildenstempel aus dem Missionsbonus.
+705140090040103	Eine Belohnung aus dem Missionsbonus.
+705151000301709	Schließe die Mission ab, um folgende Belohnungen zu erhalten.
+705160101001000	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Cloud</color>.
+705160101001001	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Aerith</color>.
+705160101001002	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Cloud</color>.
+705160101001003	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Tifa</color>.
+705160101001020	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Zack</color>.
+705160101001021	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Zack</color>.
+705160101001040	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Glenn, Matt, or Lucia</color>.
+705160101001041	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Glenn, Matt, or Lucia</color>.
+705160101001042	Ein Paket mit <color=#FF9292>einem 5<sprite=\"tmp_icon\" index=196>-Waffengutschein</color>.
+705160101001043	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Glenn, Matt, or Lucia</color>.
+705160101001044	Ein Paket mit <color=#FF9292>einer 5<sprite=\"tmp_icon\" index=196>-Waffe von Glenn, Matt, or Lucia</color>.
+705160101001201	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Cloud</color>.
+705160101001202	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Zack</color>.
+705160101001203	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Barret</color>.
+705160101001204	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Aerith</color>.
+705160101001205	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Red XIII</color>.
+705160101001206	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Tifa</color>.
+705160101001207	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Matt</color>.
+705160101001208	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Glenn</color>.
+705160101001209	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe von Lucia</color>.
+705160101001210	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color> und <color=#FF9292>einer Waffe</color>.
+705160101001401	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101001402	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101001403	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101001404	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101001405	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101001406	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101001407	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101001501	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Cloud</color>.
+705160101001502	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Cloud</color>.
+705160101001503	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Cloud</color>.
+705160101001511	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Barret</color>.
+705160101001512	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Barret</color>.
+705160101001513	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Barret</color>.
+705160101001521	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Tifa</color>.
+705160101001522	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Tifa</color>.
+705160101001523	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Tifa</color>.
+705160101001531	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Aerith</color>.
+705160101001532	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Aerith</color>.
+705160101001533	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Aerith</color>.
+705160101001541	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Red XIII</color>.
+705160101001542	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Red XIII</color>.
+705160101001543	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Red XIII</color>.
+705160101001551	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Zack</color>.
+705160101001552	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Zack</color>.
+705160101001553	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Zack</color>.
+705160101001561	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Glenn</color>.
+705160101001562	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Glenn</color>.
+705160101001563	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Glenn</color>.
+705160101001571	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Matt</color>.
+705160101001572	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Matt</color>.
+705160101001573	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Matt</color>.
+705160101001581	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Lucia</color>.
+705160101001582	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Lucia</color>.
+705160101001583	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Werte von Lucia</color>.
+705160101003001	Ein Paket mit <color=#FF9292>einem Ausrüstungsgutschein</color>.
+705160101003002	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte und einer 5<sprite=\"tmp_icon\" index=196>-Waffe</color>.
+705160101003003	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen und Erhöhen der Waffen-Level-Grenze</color>.
+705160101003004	Ein <color=#FF9292>Gratis</color>-Paket, das täglich gekauft werden kann.
+705160101003011	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen</color>.
+705160101003012	Ein Paket mit <color=#FF9292>Gegenständen zum Verstärken von Waffen</color>.
+705160101003021	Ein Paket mit Gegenständen, um die Level-Grenze von Waffen bis Lv. 30 zu erhöhen.
+705160101003022	Ein Paket mit Gegenständen, um die Level-Grenze von Waffen auf Lv. 50 zu erhöhen.
+705160101003023	Ein Paket mit Gegenständen, um die Level-Grenze von Waffen zwischen Lv. 50 und 70 zu erhöhen.
+705160101003024	Ein Paket mit Gegenständen, um die Level-Grenze von Waffen auf Lv. 80 zu erhöhen.
+705160101003031	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color>.
+705160101003032	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color>.
+705160101003033	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color>.
+705160101003041	Ein Paket mit Gegenständen zum Verstärken von Materia.
+705160101003051	Ein Paket mit Gegenständen zur Materia-Synthese.
+705160101003052	Ein Paket mit Gegenständen zur Materia-Synthese.
+705160101003053	Ein Paket mit Gegenständen zur Materia-Synthese.
+705160101003054	Ein Paket mit Gegenständen zur Materia-Synthese.
+705160101004001	Ein Paket mit <color=#FF9292>Roten Kristallen</color>.
+705160101004002	Ein Paket mit <color=#FF9292>Roten Kristallen</color>.
+705160101004003	Ein Paket mit <color=#FF9292>Roten Kristallen</color>.
+705160101004004	Ein Paket mit <color=#FF9292>Roten Kristallen</color>.
+705160101004005	Ein Paket mit <color=#FF9292>Roten Kristallen</color>.
+705160101004006	Ein Paket mit <color=#FF9292>Roten Kristallen</color>.
+705160101005001	Ein Paket mit <color=#FF9292>Murasame</color>.
+705160101005002	Ein Paket mit <color=#FF9292>Murasame</color>.
+705160101005003	Ein Paket mit <color=#FF9292>Heavy Hauser</color>.
+705160101005004	Ein Paket mit <color=#FF9292>Heavy Hauser</color>.
+705160101005005	Ein Paket mit <color=#FF9292>Lifeguard Wraps</color>.
+705160101005006	Ein Paket mit <color=#FF9292>Lifeguard Wraps</color>.
+705160101005007	Ein Paket mit <color=#FF9292>Seaside Collar</color>.
+705160101005008	Ein Paket mit <color=#FF9292>Seaside Collar</color>.
+705160101005009	Ein Paket mit <color=#FF9292>Maritime Sword</color>.
+705160101005010	Ein Paket mit <color=#FF9292>Maritime Sword</color>.
+705160101005011	Ein Paket mit <color=#FF9292>Sun Umbrella</color>.
+705160101005012	Ein Paket mit <color=#FF9292>Sun Umbrella</color>.
+705160101007001	Ein Paket mit <color=#FF9292>vergünstigten Gegenständen zur Wiederherstellung von Ausdauer</color>.
+705160101007011	Ein Paket mit Gegenständen zum Verstärken von Waffen.
+705160101007012	Ein Paket mit Gegenständen zum Verstärken von Waffen.
+705160101007021	Ein Paket mit Gegenständen, <color=#FF9292>um die Level-Grenze von Waffen auf Lv. 20 zu erhöhen</color>.
+705160101007022	Ein Paket mit Gegenständen, <color=#FF9292>um die Level-Grenze von Waffen auf Lv. 30 zu erhöhen</color>.
+705160101007023	Ein Paket mit Gegenständen, <color=#FF9292>um die Level-Grenze von Waffen auf Lv. 40 zu erhöhen</color>.
+705160101007031	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color>.
+705160101007032	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color>.
+705160101007033	Ein Paket mit <color=#FF9292>Gegenständen zur Stärkung der Charakterwerte</color>.
+705160101007051	Ein Paket mit <color=#FF9292>Gegenständen zur Verkürzung von Expeditionszeiten</color>.
+705160101007061	Ein Paket mit <color=#FF9292>Gil</color>.
+705160101007062	Ein Paket mit <color=#FF9292>Gil</color>.
+705160101007063	Ein Paket mit <color=#FF9292>Gil</color>.
+705160301001001	Ein Set aus Battlefiend Garb und Organics 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001002	Ein Set aus Fiery Cape und Flame Projector 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001003	Ein Set aus Metalfoot und Motor Drive <sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001004	Ein Set aus Rosy Battle Suit und Striking Staff 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001005	Ein Set aus Rubber Harness und Rubber Collar 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001006	Ein Set aus Valiant Suit und Arc Sword 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001007	Ein Set aus Cake Breaker und Piece of Cake 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001008	Ein Set aus Elite Uniform und Espee Rapiere Next-G 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001009	Ein Set aus Black Stealth und Black Rifle 3<sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001010	Ein Set aus Aeroglider und Glaireid <sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001011	Ein Set aus Puckish Lion und Boomerang <sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001012	Ein Set aus Marching Jacket und Marching Horn <sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001013	Ein Set aus Bouncer Suit und Gilded Age <sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001014	Ein Set aus Shinra Expedition Wear und Type-91 Two-Hander <sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+705160301001015	Ein Set aus Flying Captain und Flayer <sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193><sprite=\"tmp_icon\" index=193>.\n*Waffen aus diesem Paket können auch durch Tausch erhalten werden.
+802000101001000	FINAL FANTASY VII\nStory-Unterstützungspaket
+802000101001001	FINAL FANTASY VII\nAbschlusspaket 1st
+802000101001002	FINAL FANTASY VII\nAbschlusspaket 2nd
+802000101001003	FINAL FANTASY VII\nAbschlusspaket 3rd
+802000101001020	CRISIS CORE\nStory-Unterstützungspaket
+802000101001021	CRISIS CORE\nAbschlusspaket 1st
+802000101001040	THE FIRST SOLDIER\nStory-Unterstützungspaket
+802000101001041	THE FIRST SOLDIER\nAbschlusspaket 1st
+802000101001042	THE FIRST SOLDIER\nAbschlusspaket 2nd
+802000101001043	THE FIRST SOLDIER\nAbschlusspaket 3rd
+802000101001044	THE FIRST SOLDIER\nAbschlusspaket 4th
+802000101001201	Midgar Falls\nB5-Komplett-Erkundungspaket
+802000101001202	Midgar Falls\nB10-Komplett-Erkundungspaket
+802000101001203	Midgar Falls\nB15-Komplett-Erkundungspaket
+802000101001204	Midgar Falls\nB20-Komplett-Erkundungspaket
+802000101001205	Midgar Falls\nB25-Komplett-Erkundungspaket
+802000101001206	Midgar Falls\nB30-Komplett-Erkundungspaket
+802000101001207	Midgar Falls\nB35-Komplett-Erkundungspaket
+802000101001208	Midgar Falls\nB40-Komplett-Erkundungspaket
+802000101001209	Midgar Falls\nB45-Komplett-Erkundungspaket
+802000101001210	Midgar Falls\nB50-Komplett-Erkundungspaket
+802000101001401	Waffenverstärkung\nBonuspaket LV 30
+802000101001402	Waffenverstärkung\nBonuspaket LV 40
+802000101001403	Waffenverstärkung\nBonuspaket LV 50
+802000101001404	Waffenverstärkung\nBonuspaket LV 60
+802000101001405	Waffenverstärkung\nBonuspaket LV 70
+802000101001406	Waffenverstärkung\nBonuspaket LV 80
+802000101001407	Waffenverstärkung\nBonuspaket LV 90
+802000101001501	Charakterstrom\nTrainingspaket I für Cloud
+802000101001502	Charakterstrom\nTrainingspaket II für Cloud
+802000101001503	Charakterstrom\nTrainingspaket III für Cloud
+802000101001511	Charakterstrom\nTrainingspaket I für Barret
+802000101001512	Charakterstrom\nTrainingspaket II für Barret
+802000101001513	Charakterstrom\nTrainingspaket III für Barret
+802000101001521	Charakterstrom\nTrainingspaket I für Tifa
+802000101001522	Charakterstrom\nTrainingspaket II für Tifa
+802000101001523	Charakterstrom\nTrainingspaket III für Tifa
+802000101001531	Charakterstrom\nTrainingspaket I für Aerith
+802000101001532	Charakterstrom\nTrainingspaket II für Aerith
+802000101001533	Charakterstrom\nTrainingspaket III für Aerith
+802000101001541	Charakterstrom\nTrainingspaket I für Red XIII
+802000101001542	Charakterstrom\nTrainingspaket II für Red XIII
+802000101001543	Charakterstrom\nTrainingspaket III für Red XIII
+802000101001551	Charakterstrom\nTrainingspaket I für Zack
+802000101001552	Charakterstrom\nTrainingspaket II für Zack
+802000101001553	Charakterstrom\nTrainingspaket III für Zack
+802000101001561	Charakterstrom\nTrainingspaket I für Glenn
+802000101001562	Charakterstrom\nTrainingspaket II für Glenn
+802000101001563	Charakterstrom\nTrainingspaket III für Glenn
+802000101001571	Charakterstrom\nTrainingspaket I für Matt
+802000101001572	Charakterstrom\nTrainingspaket II für Matt
+802000101001573	Charakterstrom\nTrainingspaket III für Matt
+802000101001581	Charakterstrom\nTrainingspaket I für Lucia
+802000101001582	Charakterstrom\nTrainingspaket II für Lucia
+802000101001583	Charakterstrom\nTrainingspaket III für Lucia
+802000101004001	Rote Kristalle<sprite=\"tmp_icon\" index=785> x480
+802000101004002	Rote Kristalle<sprite=\"tmp_icon\" index=785> x1.200
+802000101004003	Rote Kristalle<sprite=\"tmp_icon\" index=785> x2.400
+802000101004004	Rote Kristalle<sprite=\"tmp_icon\" index=785> x6.200
+802000101004005	Rote Kristalle<sprite=\"tmp_icon\" index=785> x8.800
+802000101004006	Rote Kristalle<sprite=\"tmp_icon\" index=785> x10.800
+802000101005001	5<sprite=\"tmp_icon\" index=196> Murasame-Paket I
+802000101005002	5<sprite=\"tmp_icon\" index=196> Murasame-Paket II
+802000101005003	5<sprite=\"tmp_icon\" index=196> Heavy Hauser-Paket I
+802000101005004	5<sprite=\"tmp_icon\" index=196> Heavy Hauser-Paket II
+802000101005005	5<sprite=\"tmp_icon\" index=196> Lifeguard Wraps-Paket I
+802000101005006	5<sprite=\"tmp_icon\" index=196> Lifeguard Wraps-Paket II
+802000101005007	5<sprite=\"tmp_icon\" index=196> Seaside Collar-Paket I
+802000101005008	5<sprite=\"tmp_icon\" index=196> Seaside Collar-Paket II
+802000101005009	5<sprite=\"tmp_icon\" index=196> Maritime Sword-Paket I
+802000101005010	5<sprite=\"tmp_icon\" index=196> Maritime Sword-Paket II
+802000101005011	5<sprite=\"tmp_icon\" index=196> Sun Umbrella-Paket I
+802000101005012	5<sprite=\"tmp_icon\" index=196> Sun Umbrella-Paket II
+991000000000016	Eine Belohnung für den Abschluss einer Mission.

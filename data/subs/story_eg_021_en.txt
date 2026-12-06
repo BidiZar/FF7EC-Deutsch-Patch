@@ -1,0 +1,31 @@
+## 3-2
+5,10,,......,bottom
+30,15,,............,bottom
+60,30,,..................,bottom
+365,195,Zack,Oh，hey.,bottom
+575,160,Zack,Aerith ist noch nicht da.,bottom
+835,165,,Du fragst，woher er sie kennt.,bottom
+1050,145,Zack,Das ist kompliziert.,bottom
+1210,150,Zack,Wir sind seit der Grundschule\nin derselben Klasse.,bottom
+1375,155,Zack,<size=26pix>Sie hatte nicht gerade das，was man eine\nnormale Kindheit nennt. Ich glaube，deshalb\nhaben wir uns so gut verstanden.</size>,bottom
+1545,160,Zack,<size=26pix>Sie ist nur Anführerin von Team Cetra\ngeworden，um meinen Titel\nSchläger First Class herauszufordern.</size>,bottom
+1720,150,Zack,Aber dann bin ich sitzen geblieben，\nund das hat sie echt sauer gemacht.,bottom
+1885,150,Zack,Sie spuckt große Töne，aber eigentlich ist sie ein\neinsames Mädchen，das gern Blumen pflegt.,bottom
+2050,160,Zack,Ich wünschte，sie würde mal locker werden\nund das zugeben.,bottom
+2320,160,Aerith,Du bist also nicht weggelaufen. Gut.,bottom
+2530,155,Aerith,Für gestern wirst du bezahlen.,bottom
+2780,150,Handlanger E,Keiner zerstört das Heiligtum der Chefin\nund kommt damit davon!,bottom
+2950,145,Handlanger C,Hoffentlich bist du bereit für eine Abreibung!,bottom
+3105,155,Aerith,Da kommst du nicht raus.,bottom
+3355,170,,Du versuchst dich zu entschuldigen，aber sie\nscheinen nicht zuhören zu wollen.,bottom
+3595,140,Zack,Was gestern passiert ist，ist teilweise meine Schuld.,bottom
+3760,160,Zack,Ich hab gesehen，wie sie da hingingen，\naber ich konnte sie nicht rechtzeitig aufhalten.,bottom
+3930,150,Zack,Also kämpfst du gegen mich，nicht gegen sie.,bottom
+4095,140,Aerith,Was!?,bottom
+4250,145,Handlanger E,Halt dich raus，Zack!,bottom
+4410,160,Handlanger C,Das geht dich nichts an!,bottom
+4590,150,Zack,Dann lass uns wetten，Aerith.,bottom
+4755,160,Zack,Wenn du gewinnst，lass ich dich in Ruhe.,bottom
+4995,170,Zack,Aber wenn ich gewinne，musst du tun，was ich sage.\nEinverstanden?,bottom
+5230,150,Aerith,Ha! Abgemacht.,bottom
+5395,160,Aerith,Das wirst du bereuen!,bottom

@@ -1,0 +1,8 @@
+## 目覚めるヴァイスと倒されるネロ
+350,45,Nero,Bruder...,bottom
+440,150,Nero,Mein geliebter Bruder... Es ist Zeit.,bottom
+870,330,Weiss,Heh... Heh heh heh heh...\nGrah ha ha ha ha ha ha ha!,bottom
+1215,265,Nero,<size=26pix>Endlich vereint...\nIch verlasse dich nie wieder.\nNiemals... Weiss.</size>,bottom
+1635,20,Nero,Urgh!,bottom
+1725,55,Nero,Weiss...?,bottom
+1820,65,Weiss,Ich bin fertig mit dir.,bottom

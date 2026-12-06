@@ -1,0 +1,5 @@
+## ミッドガルへ
+460,25,Tifa,Ich sehe es.,bottom
+845,55,Cloud,Zeit zu fahren，Fenrir.,bottom
+1180,35,Barret,Alles klar!,bottom
+1230,30,Tifa,Ja!,bottom

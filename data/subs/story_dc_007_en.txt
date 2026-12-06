@@ -1,0 +1,5 @@
+## シエラ号到着
+530,70,Yuffie,Wow!,bottom
+790,70,Cid,Ha! Worauf zum Teufel warten wir!?,bottom
+865,65,Cid,Zeit aufzubrechen!,bottom
+935,65,Cid,Los，steigt ein!,bottom

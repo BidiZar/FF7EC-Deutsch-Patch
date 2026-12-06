@@ -1,0 +1,140 @@
+221000	Missionen
+221001	Story
+221002	Werte-Stream
+221003	Sonstiges
+221004	Missionsbelohnungen abholen
+221011	Abholen
+221012	Alle abholen
+221016	Antreten
+221017	Belohnungen abgeholt.
+221018	*Belohnungen nach Ablauf des Abholzeitraums werden in die Geschenkbox geschickt.
+221020	Wochenpunkte
+221029	Abgeholt
+221031	Tagespunkte
+221032	Punkte:
+221033	Fortschr.
+221034	Ablauf:
+221035	Verfügbarkeitszeitraum
+221037	Starten
+221038	Freischalten
+221039	Fortsetzen
+221041	Abgeben
+221042	Item-Abgabe
+221045	Paktmission starten?
+221046	Du bearbeitest bereits eine andere Mission zum Freischalten einer Beschwörung oder eines Beschwörungsskills.\\nAktuelle Mission unterbrechen und gewählte Mission starten?
+221047	Du bearbeitest bereits eine andere Mission zum Freischalten einer Beschwörung oder eines Beschwörungsskills.\\nAktuelle Mission unterbrechen und gewählte Mission fortsetzen?
+221050	*Es kann nur eine Paktmission gleichzeitig bearbeitet werden.\\n*Ein Missionswechsel löst eine Abklingzeit aus.
+221051	*Pro Charakter kann nur eine Limit-Break-Freischaltmission gleichzeitig bearbeitet werden.\\n*Nach dem Start unterliegt ein Missionswechsel einer Abklingzeit.
+221052	Folgendes abgeben?
+221054	Limit Break erhalten.\\nNeue Freischaltmission verfügbar.
+221055	Du hast einen Pakt mit Beschwörungen geschlossen.\\nNeue Freischaltmission verfügbar.
+221058	Aktiv
+221059	Unterwegs
+221060	Abgeschlossen
+221061	Beschwörungsskill freigeschaltet.\\nNeue Mission verfügbar.
+221062	Derzeit keine Limit-Break-Freischaltmission festgelegt.\\nFortfahren?
+221063	Derzeit keine Pakt-/Freischaltmission festgelegt.\\nFortfahren?
+221064	Neue Limit-Break-Missionen verfügbar.
+221065	Neue Beschwörungsmissionen verfügbar.
+221066	Gewählten Knoten freischalten?
+221067	Gewählten Knoten freischalten?
+221070	Freigeschaltet
+221072	Beschwörungs-Streams
+221076	Alles abgeschlossen
+221077	Nicht verfügbar.
+221078	Abschluss
+221080	Paktmission Beschwörungs-Stream
+221086	Abgeschlossen
+221088	Diese Mission wurde abgeschlossen.
+221090	Diese Freischaltmission läuft nicht.
+221091	Nicht genug Items.
+221092	Limit-Break-Mission: {0}
+221093	{0} abschließen
+221094	Alle Missionen abgeschlossen
+221095	Missionswechsel in:
+221096	Missionen
+221097	Limit Break
+221098	Eine Limit-Break-Mission läuft bereits.
+221099	Eine Beschwörungsmission läuft bereits.
+221100	Du hast unvollendete Missionen.
+221101	Die Abklingzeit läuft noch.
+221102	Derzeit nicht verfügbar.
+221103	Belohnungen für Missionsabschluss
+221104	Gesamtpunkte-Belohnungen
+221105	{0} Pkt.
+221106	Stream-Missionen
+221107	Event-Missionen
+221108	Event endet:
+221109	Außerhalb des festgelegten Zeitraums.
+221110	Kampagnen
+221111	Missionen
+221112	Stream-Missionen
+221113	Season-Pass
+221114	Chocobo-Missionen
+221115	Keine Events verfügbar.
+221116	Werte-Stream ist nicht freigeschaltet.
+221117	Keine Belohnungen zum Abholen
+221118	Freischaltmission starten
+221119	Diese Limit-Break-Freischaltmission starten?
+221120	*Pro Charakter kann nur 1 Freischaltmission gleichzeitig bearbeitet werden.\n*Ein Wechsel der aktuellen Mission verursacht eine Wartezeit.
+221121	Starten
+221122	Paktmission starten
+221123	Diese Paktmission starten?
+221124	Es kann nur 1 Pakt-/Freischaltmission gleichzeitig bearbeitet werden.\n*Ein Wechsel der aktuellen Mission verursacht eine Wartezeit.
+221125	Starten
+221126	Freischaltmission starten
+221127	Freischaltmission für die Beschwörungsfähigkeit starten?
+221128	Es kann nur 1 Pakt-/Freischaltmission gleichzeitig bearbeitet werden.\n*Ein Wechsel der aktuellen Mission verursacht eine Wartezeit.
+221129	Starten
+221130	Freischaltmission wechseln
+221131	Du bearbeitest gerade eine andere Freischaltmission.\n\\nUnterbrechen und die gewählte Mission starten?
+221132	*Pro Charakter kann nur 1 Freischaltmission gleichzeitig bearbeitet werden.\n*Ein Wechsel der aktuellen Mission verursacht eine Wartezeit.
+221133	Wechseln
+221134	Pakt-/Freischaltmission wechseln
+221135	Du bearbeitest gerade eine andere Paktmission.\n\\nUnterbrechen und die gewählte Mission starten?
+221136	*Es kann nur eine Pakt-/Freischaltmission gleichzeitig bearbeitet werden.\n\\nEin Missionswechsel verursacht eine Wartezeit.
+221137	Wechseln
+221138	Pakt-/Freischaltmission wechseln
+221139	Du bearbeitest gerade eine andere Paktmission.\n\\nUnterbrechen und die gewählte Mission starten?
+221140	*Es kann nur eine Pakt-/Freischaltmission gleichzeitig bearbeitet werden.\n\\nEin Missionswechsel verursacht eine Wartezeit.
+221141	Wechseln
+221142	Bestätigen
+221143	Bestätigen
+221144	Beschwörungsmission: {0}
+221145	Diese Paktmission läuft nicht.
+221146	Diese Freischaltmission läuft nicht.
+221147	Alle Missionen müssen abgeschlossen sein.
+221148	Alle Missionen müssen abgeschlossen sein.
+221149	Ziel
+221150	Beschwörung
+221151	Missionen
+221152	ABGESCHLOSSEN
+221153	Fortschr. {0}
+221154	TAFEL ABGESCHLOSSEN
+221155	TAFEL {0} ABGESCHLOSSEN
+221156	Missionsdetails
+221157	Beschreibung
+221158	Abschlussbelohnung
+221159	Starten
+221160	Antreten
+221161	GESCHAFFT
+221163	So verknüpfst du Daten
+221164	Tafel
+221166	TAFEL ABGESCHLOSSEN
+221167	In Gildenkämpfen bestreitbar.
+221168	Abgeschlossene Missionen
+221169	Belohnungen für Missionsabschluss
+221170	Belohnungen für abgeschlossene Missionen.
+221171	Belohnungen
+221172	Abgeschlossene Missionen
+221173	Tafel {0}
+221174	Abgeschlossene Missionen
+221175	Keine Missionen abgeschlossen.
+221177	Erhaltene Fortschrittsbelohnungen
+221178	Charaktere
+221179	Limit Break
+221180	Overspeed
+221181	Overspeed-Freischaltung noch nicht versucht.
+221184	Overspeed-Mission: {0}
+221185	Alle Missionen müssen abgeschlossen sein.
+221186	Die Mission ist derzeit nicht verfügbar.\nNicht abgeholte Belohnungen erhältst du nach Rückkehr zum Titelbildschirm.

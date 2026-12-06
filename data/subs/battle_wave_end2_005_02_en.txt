@@ -1,0 +1,6 @@
+## END2
+50,25,Sephiroth,Mir nach.,bottom
+249,21,Sephiroth,Fertig?,bottom
+685,50,Sephiroth,Du hechelst ja förmlich.,bottom
+760,40,Cloud,Ich bin aufgeregt.,bottom
+840,30,Sephiroth,Wie ein Welpe.,bottom

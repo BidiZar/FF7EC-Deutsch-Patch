@@ -1,0 +1,494 @@
+545000010101101	KP +{0} / +{1}%
+545000010201101	PANG +{0} / +{1}%
+545000010301101	MANG +{0} / +{1}%
+545000010401101	PVER +{1}%
+545000010501101	MVER +{1}%
+545000010601101	Heilstärke +{0} / +{1}%
+545000010801101	Krit.-Schaden +{0}%
+545000010803101	Krit.-Schaden +{0}%
+545000011001101	PANG +{0} / +{1}%
+545000011001201	MANG +{0} / +{1}%
+545000011101101	Alle Verbündeten: KP +{0} / +{1}%
+545000011103101	Alle Verbündeten: KP +{1}%
+545000011201101	Alle Verbündeten: PANG +{0} / +{1}%
+545000011301101	Alle Verbündeten: MANG +{0} / +{1}%
+545000011401101	Alle Verbündeten: PVER +{1}%
+545000011501101	Alle Verbündeten: MVER +{1}%
+545000011901101	Alle Verbündeten: PVER +{1}%
+545000011901201	Alle Verbündeten: MVER +{1}%
+545000012001101	Alle Verbündeten: PANG +{0} / +{1}%
+545000012001201	Alle Verbündeten: MANG +{0} / +{1}%
+545000020201101	Schaden von Feuer-Fähigkeiten +{1}%
+545000020202101	Schaden von Feuer-Fähigkeiten +{1}%
+545000020203101	Schaden von Feuer-Fähigkeiten +{1}%
+545000020208101	Alle Verbündeten: Schaden von Feuer-Fähigkeiten +{1}%
+545000020301101	Schaden von Eis-Fähigkeiten +{1}%
+545000020302101	Schaden von Eis-Fähigkeiten +{1}%
+545000020303101	Schaden von Eis-Fähigkeiten +{1}%
+545000020305101	Schaden von Eis-Fähigkeiten +{1}%
+545000020305201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000020307101	Schaden von Eis-Fähigkeiten +{1}%
+545000020307201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000020307301	KP +{1}%
+545000020308101	Alle Verbündeten: Schaden von Eis-Fähigkeiten +{1}%
+545000020401101	Schaden von Blitz-Fähigkeiten +{1}%
+545000020403101	Schaden von Blitz-Fähigkeiten +{1}%
+545000020405101	Schaden von Blitz-Fähigkeiten +{1}%
+545000020405201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000020408101	Alle Verbündeten: Schaden von Blitz-Fähigkeiten +{1}%
+545000020501101	Schaden von Erde-Fähigkeiten +{1}%
+545000020503101	Schaden von Erde-Fähigkeiten +{1}%
+545000020508101	Alle Verbündeten: Schaden von Erde-Fähigkeiten +{1}%
+545000020601101	Schaden von Wasser-Fähigkeiten +{1}%
+545000020602101	Schaden von Wasser-Fähigkeiten +{1}%
+545000020603101	Schaden von Wasser-Fähigkeiten +{1}%
+545000020608101	Alle Verbündeten: Schaden von Wasser-Fähigkeiten +{1}%
+545000020701101	Schaden von Wind-Fähigkeiten +{1}%
+545000020702101	Schaden von Wind-Fähigkeiten +{1}%
+545000020703101	Schaden von Wind-Fähigkeiten +{1}%
+545000020707101	Schaden von Wind-Fähigkeiten +{1}%
+545000020707201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000020707301	KP +{1}%
+545000020708101	Alle Verbündeten: Schaden von Wind-Fähigkeiten +{1}%
+545000021101101	Gegner unterbrochen: Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000021102101	Gegner unterbrochen: Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000021103101	Gegner unterbrochen: Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000021103201	Gegner unterbrochen: Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000021201101	Gegner unterbrochen: Alle Verbündeten: Schaden von Feuer-Fähigkeiten +{1}%
+545000021301101	Gegner unterbrochen: Alle Verbündeten: Schaden von Eis-Fähigkeiten +{1}%
+545000021401101	Gegner unterbrochen: Alle Verbündeten: Schaden von Blitz-Fähigkeiten +{1}%
+545000021501101	Gegner unterbrochen: Alle Verbündeten: Schaden von Erde-Fähigkeiten +{1}%
+545000021601101	Gegner unterbrochen: Alle Verbündeten: Schaden von Wasser-Fähigkeiten +{1}%
+545000021701101	Gegner unterbrochen: Alle Verbündeten: Schaden von Wind-Fähigkeiten +{1}%
+545000022201101	Selbst: max. ATB +{0}
+545000022201201	Alle Verbündeten: Schaden von Feuer-Fähigkeiten +{1}%
+545000022301101	Selbst: max. ATB +{0}
+545000022301201	Alle Verbündeten: Schaden von Eis-Fähigkeiten +{1}%
+545000022401101	Selbst: max. ATB +{0}
+545000022401201	Alle Verbündeten: Schaden von Blitz-Fähigkeiten +{1}%
+545000022501101	Selbst: max. ATB +{0}
+545000022501201	Alle Verbündeten: Schaden von Erde-Fähigkeiten +{1}%
+545000022701101	Selbst: max. ATB +{0}
+545000022701201	Alle Verbündeten: Schaden von Wind-Fähigkeiten +{1}%
+545000023201101	Selbst: Heilstärke +{1}%
+545000023201201	Alle Verbündeten: Schaden von Feuer-Fähigkeiten +{1}%
+545000023601101	Selbst: Heilstärke +{1}%
+545000023601201	Alle Verbündeten: Schaden von Wasser-Fähigkeiten +{1}%
+545000024201101	Alle Verbündeten: Schaden von Feuer-Fähigkeiten +{1}%
+545000024201201	Selbst: Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000024501101	Alle Verbündeten: Schaden von Erde-Fähigkeiten +{1}%
+545000024501201	Selbst: Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000024701101	Alle Verbündeten: Schaden von Wind-Fähigkeiten +{1}%
+545000024701201	Selbst: Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000025401101	Selbst: PVER/MVER +{1}%
+545000025401201	Alle Verbündeten: Schaden von Blitz-Fähigkeiten +{1}%
+545000025701101	Selbst: PVER/MVER +{1}%
+545000025701201	Alle Verbündeten: Schaden von Wind-Fähigkeiten +{1}%
+545000026201101	Alle Verbündeten: Schaden von Feuer-Fähigkeiten +{1}%
+545000026201201	Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000026202101	Alle Verbündeten: Schaden von Feuer-Fähigkeiten +{1}%
+545000026202201	Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000026301101	Alle Verbündeten: Schaden von Eis-Fähigkeiten +{1}%
+545000026301201	Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000026302101	Alle Verbündeten: Schaden von Eis-Fähigkeiten +{1}%
+545000026302201	Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000026401101	Alle Verbündeten: Schaden von Blitz-Fähigkeiten +{1}%
+545000026401201	Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000026402101	Alle Verbündeten: Schaden von Blitz-Fähigkeiten +{1}%
+545000026402201	Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000026502101	Alle Verbündeten: Schaden von Erde-Fähigkeiten +{1}%
+545000026502201	Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000026601101	Alle Verbündeten: Schaden von Wasser-Fähigkeiten +{1}%
+545000026601201	Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000026602101	Alle Verbündeten: Schaden von Wasser-Fähigkeiten +{1}%
+545000026602201	Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000026701101	Alle Verbündeten: Schaden von Wind-Fähigkeiten +{1}%
+545000026701201	Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000026702101	Alle Verbündeten: Schaden von Wind-Fähigkeiten +{1}%
+545000026702201	Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000030201101	Feuer-Resistenz +{0}%
+545000030301101	Eis-Resistenz +{0}%
+545000030401101	Blitz-Resistenz +{0}%
+545000030501101	Erde-Resistenz +{0}%
+545000030601101	Wasser-Resistenz +{0}%
+545000030701101	Wind-Resistenz +{0}%
+545000040101101	Gift-Resistenz +{0}%
+545000051301101	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000051301201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000051401101	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000051501101	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000051701101	Limit-Break-Schaden +{1}%
+545000051801101	ATB +{0} bei Kampfbeginn
+545000051803101	ATB +{0} bei Kampfbeginn
+545000051811101	Alle Verbündeten: ATB +{0} bei Kampfbeginn
+545000051901101	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000051903101	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%\nWirkdauerverlängerung von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000051911101	Alle Verbündeten: Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000052102101	Wirkdauer von Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000052501101	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000052601101	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000052701101	Schaden von Feuer-/Eis-Fähigkeiten +{1}%
+545000052701301	Feuer-/Eis-Resistenz +{0}%
+545000052901101	Schaden von Feuer-/Eis-Fähigkeiten +{1}%
+545000052901301	Feuer-/Eis-Resistenz +{0}%
+545000053001101	PANG/MANG +{1}%
+545000053001301	PVER/MVER +{1}%
+545000053101101	Verleiht sich selbst Aufschub bei Kampfbeginn\n(Wirkdauer: 999 s / Verlängerung: +0 s)\nBei Auslösung: stellt 5 % der max. KP wieder her und verleiht Unverwundbar\n(Wirkdauer: 1 s / Verlängerung: +0 s)
+545000053101102	Verleiht sich selbst Aufschub bei Kampfbeginn\n(Wirkdauer: 999 s / Verlängerung: +0 s)\nBei Auslösung: stellt 15 % der max. KP wieder her und verleiht Unverwundbar\n(Wirkdauer: 5 s / Verlängerung: +0 s)
+545000053101103	Verleiht sich selbst Aufschub bei Kampfbeginn\n(Wirkdauer: 999 s / Verlängerung: +0 s)\nBei Auslösung: stellt 25 % der max. KP wieder her und verleiht Unverwundbar\n(Wirkdauer: 10 s / Verlängerung: +0 s)
+545000053102101	Verleiht allen Verbündeten Aufschub bei Kampfbeginn\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 25 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 1 s / Verlängerung: +0 s)
+545000053102102	Verleiht allen Verbündeten Aufschub bei Kampfbeginn\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 50 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 3 s / Verlängerung: +0 s)
+545000053102103	Verleiht allen Verbündeten Aufschub bei Kampfbeginn\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 75 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 5 s / Verlängerung: +0 s)
+545000053102104	Verleiht allen Verbündeten Aufschub bei Kampfbeginn\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 100 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 10 s / Verlängerung: +0 s)
+545000053201101	KP +{1}%
+545000053201201	PVER +{1}%
+545000053301101	KP +{1}%
+545000053301201	MVER +{1}%
+545000053302101	KP +{1}%
+545000053302201	PVER +{1}%
+545000053303101	PVER/MVER +{1}%
+545000053401101	PANG/MANG +{1}%
+545000053401301	PVER/MVER +{1}%
+545000053501101	PANG +{1}%
+545000053501201	Schaden phys. Fähigkeiten +{1}%
+545000053502101	PVER/MVER +{1}%
+545000053502301	Heilstärke +{1}%
+545000053503101	MANG +{1}%
+545000053503201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000053601101	Gegner unterbrochen: Fähigkeitsschaden +{1}%
+545000053602101	Gegner unterbrochen: Alle Verbündeten: Fähigkeitsschaden +{1}%
+545000053701101	KP +{1}%
+545000053701201	MVER +{1}%
+545000053801101	Alle Verbündeten: ATB +{0} bei Unterbrechung eines Gegners
+545000053901101	Verleiht allen Verbündeten Regena bei Kampfbeginn\n(Wirkdauer: 15 s / Verlängerung: +0 s)
+545000053901102	Verleiht allen Verbündeten Regena bei Kampfbeginn\n(Wirkdauer: 30 s / Verlängerung: +0 s)
+545000053901103	Verleiht allen Verbündeten Regena bei Kampfbeginn\n(Wirkdauer: 45 s / Verlängerung: +0 s)
+545000053901104	Verleiht allen Verbündeten Regena bei Kampfbeginn\n(Wirkdauer: 60 s / Verlängerung: +0 s)
+545000054001101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000054101101	KP +{1}%
+545000054101201	Heilstärke +{1}%
+545000054201101	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 15 s / Verl.: +15 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000054201102	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 30 s / Verl.: +30 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000054201103	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 45 s / Verl.: +45 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000054201104	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 60 s / Verl.: +60 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000054301101	Schaden von Feuer-/Eis-Fähigkeiten +{1}%
+545000054301301	Feuer-/Eis-Resistenz +{0}%
+545000054401101	PANG/MANG +{1}%
+545000054401301	PVER/MVER +{1}%
+545000054501101	KP +{1}%
+545000054501201	PVER/MVER +{1}%
+545000054601101	Heilstärke +{1}%
+545000054601201	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000054701101	Verleiht sich selbst Schleier bei Unterbrechung eines Gegners\n(Stärke: 10 % der max. KP des Betroffenen / Dauer: 60 s / Verl.: +60 s)
+545000054701102	Verleiht sich selbst Schleier bei Unterbrechung eines Gegners\n(Stärke: 15 % der max. KP des Betroffenen / Dauer: 60 s / Verl.: +60 s)
+545000054701103	Verleiht sich selbst Schleier bei Unterbrechung eines Gegners\n(Stärke: 20 % der max. KP des Betroffenen / Dauer: 60 s / Verl.: +60 s)
+545000054701104	Verleiht sich selbst Schleier bei Unterbrechung eines Gegners\n(Stärke: 25 % der max. KP des Betroffenen / Dauer: 60 s / Verl.: +60 s)
+545000054801101	Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Resistenz +{0}%
+545000054901101	Alle Verbündeten: ATB +{0} bei Aktivierung der Stream-Phase
+545000055001101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000055101101	Schaden von Eis-Fähigkeiten +{1}%
+545000055101201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000055201101	Beim Verleihen von PVER +: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000055301101	Schaden von Erde-Fähigkeiten +{1}%
+545000055301201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000055401101	Verleiht sich selbst Schwäche ausnutzen bei Unterbrechung eines Gegners\n(Stärke: 20 % / Dauer: 30 s / Verl.: +30 s)
+545000055401102	Verleiht sich selbst Schwäche ausnutzen bei Unterbrechung eines Gegners\n(Stärke: 25 % / Dauer: 30 s / Verl.: +30 s)
+545000055401103	Verleiht sich selbst Schwäche ausnutzen bei Unterbrechung eines Gegners\n(Stärke: 30 % / Dauer: 30 s / Verl.: +30 s)
+545000055401104	Verleiht sich selbst Schwäche ausnutzen bei Unterbrechung eines Gegners\n(Stärke: 40 % / Dauer: 30 s / Verl.: +30 s)
+545000055501101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000055601101	Schaden von Erde-Fähigkeiten +{1}%
+545000055601201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000055701101	Beim Verleihen von PANG -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000055801101	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000055801301	Angriffshaltung mit voller Befehlsleiste: Schaden phys./mag. Fähigkeiten +{1}%
+545000055901101	Schaden von Wind-Fähigkeiten +{1}%
+545000055901201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000055901301	KP +{1}%
+545000056001101	Schaden von Wind-Fähigkeiten +{1}%
+545000056001201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000056001301	KP +{1}%
+545000056101101	Schaden von Wasser-Fähigkeiten +{1}%
+545000056101201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000056101301	PVER/MVER +{1}%
+545000056301101	PVER/MVER +{1}%
+545000056301301	KP +{1}%
+545000056401101	PVER und MVER steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 15 s / Verl.: +15 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000056401102	PVER und MVER steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 30 s / Verl.: +30 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000056401103	PVER und MVER steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 45 s / Verl.: +45 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000056401104	PVER und MVER steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Selbst / Dauer: 60 s / Verl.: +60 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000056501101	PVER/MVER +{1}%
+545000056501301	Heilstärke +{1}%
+545000056701101	MVER +{1}%
+545000056701102	Heilstärke +{1}%
+545000056801101	Schaden von Wasser-Fähigkeiten +{1}%
+545000056801102	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000056801103	KP +{1}%
+545000056901101	Schaden von Blitz-Fähigkeiten +{1}%
+545000056901201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000056901301	KP +{1}%
+545000057001101	Heilstärke +{1}%
+545000057001201	PVER/MVER +{1}%
+545000057101101	Schaden von Blitz-Fähigkeiten +{1}%
+545000057101201	MVER +{1}%
+545000057201101	Schaden von Feuer-Fähigkeiten +{1}%
+545000057201201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000057201301	KP +{1}%
+545000057301101	Schaden von Blitz-Fähigkeiten +{1}%
+545000057301201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000057301301	KP +{1}%
+545000057401101	KP +{1}%
+545000057401102	MVER +{1}%
+545000057501101	Schaden von Feuer-Fähigkeiten +{1}%
+545000057501201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000057501301	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%\nWirkdauerverlängerung von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000057601101	Beim Verleihen von PANG +: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000057601201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000057701101	Verleiht allen Verbündeten Hast bei Kampfbeginn\n(Wirkdauer: 3 s / Verlängerung: +0 s)
+545000057701201	Verleiht allen Verbündeten Hast bei Kampfbeginn\n(Wirkdauer: 5 s / Verlängerung: +0 s)
+545000057701301	Verleiht allen Verbündeten Hast bei Kampfbeginn\n(Wirkdauer: 10 s / Verlängerung: +0 s)
+545000057701401	Verleiht allen Verbündeten Hast bei Kampfbeginn\n(Wirkdauer: 15 s / Verlängerung: +0 s)
+545000057801101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000057801201	KP +{1}%
+545000057901101	Verleiht allen Verbündeten Verstärkt (phys.) und Verstärkt (mag.) bei Unterbrechung eines Gegners\n(Schaden phys./mag. C-/U-C-Fähigkeiten +15 % (bis zu 1-mal) / Dauer: 25 s / Verl.: +25 s)
+545000057901102	Verleiht allen Verbündeten Verstärkt (phys.) und Verstärkt (mag.) bei Unterbrechung eines Gegners\n(Schaden phys./mag. C-/U-C-Fähigkeiten +20 % (bis zu 1-mal) / Dauer: 30 s / Verl.: +30 s)
+545000057901103	Verleiht allen Verbündeten Verstärkt (phys.) und Verstärkt (mag.) bei Unterbrechung eines Gegners\n(Schaden phys./mag. C-/U-C-Fähigkeiten +25 % (bis zu 1-mal) / Dauer: 35 s / Verl.: +35 s)
+545000057901104	Verleiht allen Verbündeten Verstärkt (phys.) und Verstärkt (mag.) bei Unterbrechung eines Gegners\n(Schaden phys./mag. C-/U-C-Fähigkeiten +30 % (bis zu 1-mal) / Dauer: 40 s / Verl.: +40 s)
+545000058001101	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000058001201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000058101101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000058101201	KP +{1}%
+545000058201101	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Alle Verbündeten / Dauer: 10 s / Verl.: +10 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000058201102	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Alle Verbündeten / Dauer: 20 s / Verl.: +20 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000058201103	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Alle Verbündeten / Dauer: 30 s / Verl.: +30 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000058201104	PANG und MANG steigen bei Kampfbeginn. (Stärke: Hoch / Ziel: Alle Verbündeten / Dauer: 40 s / Verl.: +40 s / Max. Stärke: Hoch / Nicht von Erhöhung oder Senkung der Wirkdauer betroffen.)
+545000058301101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000058301201	KP +{1}%
+545000058401101	Schaden von Eis-Fähigkeiten +{1}%
+545000058401201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000058401301	KP +{1}%
+545000058501101	Schaden von Erde-Fähigkeiten +{1}%
+545000058501201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000058501301	KP +{1}%
+545000058601101	Schaden von Erde-Fähigkeiten +{1}%
+545000058601201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000058601301	KP +{1}%
+545000058701101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000058701201	KP +{1}%
+545000058801101	Heilstärke +{1}%
+545000058801201	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%\nWirkdauerverlängerung von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000058901101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000058901201	KP +{1}%
+545000059001101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000059001201	KP +{1}%
+545000059101101	PVER/MVER +{1}%
+545000059101201	Beim Verleihen von MANG +: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000059201101	Alle Verbündeten: KP +{1}%
+545000059201201	Angriffshaltung mit voller Befehlsleiste: Selbst: Schaden phys./mag. Fähigkeiten +{1}%
+545000059201301	Selbst: PVER/MVER +{1}%
+545000059301101	KP +{1}%
+545000059301201	Schaden von Eis-Fähigkeiten +{1}%
+545000059301301	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000059401101	Heilstärke +{1}%
+545000059401201	Alle Verbündeten: ATB +{0} bei Kampfbeginn
+545000059501101	Schaden von Wasser-Fähigkeiten +{1}%
+545000059501201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000059501301	KP +{1}%
+545000059601101	Beim Verleihen von MANG -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000059601201	Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Resistenz +{0}%
+545000059701101	Beim Verleihen von MVER -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000059701201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000059801101	Beim Verleihen von PANG -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000059901101	Verleiht allen Verbündeten KP-Zuwachs bei Kampfbeginn\n(Wirkdauer: 60 s / Verlängerung: +60 s / Bei Auslösung: stellt 3 % der max. KP des Ziels wieder her)
+545000059901102	Verleiht allen Verbündeten KP-Zuwachs bei Kampfbeginn\n(Wirkdauer: 60 s / Verlängerung: +60 s / Bei Auslösung: stellt 4 % der max. KP des Ziels wieder her)
+545000059901103	Verleiht allen Verbündeten KP-Zuwachs bei Kampfbeginn\n(Wirkdauer: 60 s / Verlängerung: +60 s / Bei Auslösung: stellt 6 % der max. KP des Ziels wieder her)
+545000059901104	Verleiht allen Verbündeten KP-Zuwachs bei Kampfbeginn\n(Wirkdauer: 60 s / Verlängerung: +60 s / Bei Auslösung: stellt 8 % der max. KP des Ziels wieder her)
+545000060001101	Beim Verleihen von PVER -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000060101101	Beim Verleihen von PANG +: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000060201101	PVER/MVER +{1}%
+545000060201201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000060301101	Verleiht allen Verbündeten Hast bei Aktivierung der Stream-Phase\n[Wirkdauer: 3 s] [Verlängerung: +3 s]
+545000060301102	Verleiht allen Verbündeten Hast bei Aktivierung der Stream-Phase\n[Wirkdauer: 5 s] [Verlängerung: +5 s]
+545000060301103	Verleiht allen Verbündeten Hast bei Aktivierung der Stream-Phase\n[Wirkdauer: 10 s] [Verlängerung: +10 s]
+545000060301104	Verleiht allen Verbündeten Hast bei Aktivierung der Stream-Phase\n[Wirkdauer: 15 s] [Verlängerung: +15 s]
+545000060401101	Angriffshaltung mit voller Befehlsleiste: Schaden phys./mag. Fähigkeiten +{1}%
+545000060401201	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000060601101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000060601201	KP +{1}%
+545000060701101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000060701201	KP +{1}%
+545000060801101	Alle Verbündeten: Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000060901101	Verleiht allen Verbündeten KP-Zuwachs bei Aktivierung der Stream-Phase\n(Wirkdauer: 30 s / Verlängerung: +30 s / Bei Auslösung: stellt 3 % der max. KP des Ziels wieder her)
+545000060901102	Verleiht allen Verbündeten KP-Zuwachs bei Aktivierung der Stream-Phase\n(Wirkdauer: 30 s / Verlängerung: +30 s / Bei Auslösung: stellt 5 % der max. KP des Ziels wieder her)
+545000060901103	Verleiht allen Verbündeten KP-Zuwachs bei Aktivierung der Stream-Phase\n(Wirkdauer: 30 s / Verlängerung: +30 s / Bei Auslösung: stellt 7 % der max. KP des Ziels wieder her)
+545000060901104	Verleiht allen Verbündeten KP-Zuwachs bei Aktivierung der Stream-Phase\n(Wirkdauer: 30 s / Verlängerung: +30 s / Bei Auslösung: stellt 10 % der max. KP des Ziels wieder her)
+545000061001101	Schaden von Feuer-Fähigkeiten +{1}%
+545000061001201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000061001301	KP +{1}%
+545000061101101	Beim Verleihen von PVER +: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000061101201	PVER/MVER +{1}%
+545000061201101	Beim Verleihen von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Resistenz -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000061201201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000061301101	Schaden von Wind-Fähigkeiten +{1}%
+545000061301201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000061301301	KP +{1}%
+545000061401101	Schaden von Wind-Fähigkeiten +{1}%
+545000061401201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000061401301	KP +{1}%
+545000061501101	Schaden von Blitz-Fähigkeiten +{1}%
+545000061501201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000061501301	KP +{1}%
+545000061601101	Verleiht allen Verbündeten Phys. Waffen-Boost und Mag. Waffen-Boost bei Unterbrechung eines Gegners\n(Schaden phys./mag. Waffen-C-/U-C-Fähigkeiten +10 % / Dauer: 30 s / Verl.: +30 s)
+545000061601102	Verleiht allen Verbündeten Phys. Waffen-Boost und Mag. Waffen-Boost bei Unterbrechung eines Gegners\n(Schaden phys./mag. Waffen-C-/U-C-Fähigkeiten +20 % / Dauer: 30 s / Verl.: +30 s)
+545000061601103	Verleiht allen Verbündeten Phys. Waffen-Boost und Mag. Waffen-Boost bei Unterbrechung eines Gegners\n(Schaden phys./mag. Waffen-C-/U-C-Fähigkeiten +30 % / Dauer: 30 s / Verl.: +30 s)
+545000061601104	Verleiht allen Verbündeten Phys. Waffen-Boost und Mag. Waffen-Boost bei Unterbrechung eines Gegners\n(Schaden phys./mag. Waffen-C-/U-C-Fähigkeiten +40 % / Dauer: 30 s / Verl.: +30 s)
+545000061701101	Beim Verleihen von PANG -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000061801101	Heilstärke +{1}%
+545000061801201	PVER/MVER +{1}%
+545000061901101	Beim Verleihen von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Resistenz -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000061901201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000062001101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000062001201	KP +{1}%
+545000062101101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000062101201	KP +{1}%
+545000062201101	Angriffshaltung mit voller Befehlsleiste: Alle Verbündeten: Schaden phys. Fähigkeiten +{1}%
+545000062201201	Angriffshaltung mit voller Befehlsleiste: Alle Verbündeten: Schaden mag. Fähigkeiten +{1}%
+545000062301101	Verleiht sich selbst Phys./Mag. ATB-Ersparnis bei Unterbrechung eines Gegners (ATB-Kosten phys./mag. Waffen-/Ausrüstungs-C-Fähigkeiten: -1 / Dauer: 5 s / Verl.: +5 s)
+545000062301102	Verleiht sich selbst Phys./Mag. ATB-Ersparnis bei Unterbrechung eines Gegners (ATB-Kosten phys./mag. Waffen-/Ausrüstungs-C-Fähigkeiten: -1 / Dauer: 7 s / Verl.: +7 s)
+545000062301103	Verleiht sich selbst Phys./Mag. ATB-Ersparnis bei Unterbrechung eines Gegners (ATB-Kosten phys./mag. Waffen-/Ausrüstungs-C-Fähigkeiten: -1 / Dauer: 11 s / Verl.: +11 s)
+545000062301104	Verleiht sich selbst Phys./Mag. ATB-Ersparnis bei Unterbrechung eines Gegners (ATB-Kosten phys./mag. Waffen-/Ausrüstungs-C-Fähigkeiten: -1 / Dauer: 15 s / Verl.: +15 s)
+545000062401101	Alle Verbündeten: MVER +{1}%
+545000062401201	Selbst: Heilstärke +{1}%
+545000062501101	Verleiht sich selbst Verstärkte Heilfähigkeit bei Aktivierung der Stream-Phase (C-/U-C-Fähigkeiten: Heilung +30 % (bis zu 1-mal) / Dauer: 60 s / Verl.: +0 s)
+545000062501102	Verleiht sich selbst Verstärkte Heilfähigkeit bei Aktivierung der Stream-Phase (C-/U-C-Fähigkeiten: Heilung +40 % (bis zu 2-mal) / Dauer: 60 s / Verl.: +0 s)
+545000062501103	Verleiht sich selbst Verstärkte Heilfähigkeit bei Aktivierung der Stream-Phase (C-/U-C-Fähigkeiten: Heilung +50 % (bis zu 3-mal) / Dauer: 60 s / Verl.: +0 s)
+545000062601101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000062601201	KP +{1}%
+545000062701101	Verleiht sich selbst Verstärkt (phys./mag.) bei Unterbrechung eines Gegners (Schaden phys./mag. C-/U-C-Fähigkeiten +25 % (bis zu 1-mal) / Dauer: 30 s / Verl.: +0 s)
+545000062701102	Verleiht sich selbst Verstärkt (phys./mag.) bei Unterbrechung eines Gegners (Schaden phys./mag. C-/U-C-Fähigkeiten +30 % (bis zu 1-mal) / Dauer: 40 s / Verl.: +0 s)
+545000062701103	Verleiht sich selbst Verstärkt (phys./mag.) bei Unterbrechung eines Gegners (Schaden phys./mag. C-/U-C-Fähigkeiten +35 % (bis zu 2-mal) / Dauer: 50 s / Verl.: +0 s)
+545000062701104	Verleiht sich selbst Verstärkt (phys./mag.) bei Unterbrechung eines Gegners (Schaden phys./mag. C-/U-C-Fähigkeiten +40 % (bis zu 3-mal) / Dauer: 60 s / Verl.: +0 s)
+545000062801101	Alle Verbündeten: Schaden von Beschwörungsfähigkeiten +{1}%
+545000062901101	Erhöht bei Aktivierung der Stream-Phase die eigene Phys.-Resistenz um 20 %\n(Dauer: 10 s / Verl.: +10 s)
+545000062901102	Erhöht bei Aktivierung der Stream-Phase die eigene Phys.-Resistenz um 25 %\n(Dauer: 20 s / Verl.: +20 s)
+545000062901103	Erhöht bei Aktivierung der Stream-Phase die eigene Phys.-Resistenz um 30 %\n(Dauer: 30 s / Verl.: +30 s)
+545000063001101	Erhöht bei Aktivierung der Stream-Phase die eigene Mag.-Resistenz um 20 %\n(Dauer: 10 s / Verl.: +10 s)
+545000063001102	Erhöht bei Aktivierung der Stream-Phase die eigene Mag.-Resistenz um 25 %\n(Dauer: 20 s / Verl.: +20 s)
+545000063001103	Erhöht bei Aktivierung der Stream-Phase die eigene Mag.-Resistenz um 30 %\n(Dauer: 30 s / Verl.: +30 s)
+545000063101101	Schaden von Erde-Fähigkeiten +{1}%
+545000063101201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000063101301	KP +{1}%
+545000063201101	Schaden von Wasser-Fähigkeiten +{1}%
+545000063201201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000063201301	KP +{1}%
+545000063301101	Heilstärke +{1}%
+545000063301201	PVER/MVER +{1}%
+545000063401101	Alle Verbündeten: KP +{1}%
+545000063401201	Alle Verbündeten: PVER/MVER +{1}%
+545000063501101	Verleiht allen Verbündeten Phys./Mag. Schadensbonus bei Unterbrechung eines Gegners (Phys./Mag. Schadensbonus: 15 % des verursachten Schadens bei phys./mag. Fähigkeiten / Dauer: 30 s / Verl.: +30 s)
+545000063501102	Verleiht allen Verbündeten Phys./Mag. Schadensbonus bei Unterbrechung eines Gegners (Phys./Mag. Schadensbonus: 20 % des verursachten Schadens bei phys./mag. Fähigkeiten / Dauer: 30 s / Verl.: +30 s)
+545000063501103	Verleiht allen Verbündeten Phys./Mag. Schadensbonus bei Unterbrechung eines Gegners (Phys./Mag. Schadensbonus: 25 % des verursachten Schadens bei phys./mag. Fähigkeiten / Dauer: 30 s / Verl.: +30 s)
+545000063501104	Verleiht allen Verbündeten Phys./Mag. Schadensbonus bei Unterbrechung eines Gegners (Phys./Mag. Schadensbonus: 30 % des verursachten Schadens bei phys./mag. Fähigkeiten / Dauer: 30 s / Verl.: +30 s)
+545000063601101	Beim Verleihen von Feuer-/Eis-/Blitz-/Erd-/Wasser-/Windschaden +: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000063601201	PVER/MVER +{1}%
+545000063701101	Verleiht allen Verbündeten Schleier bei Aktivierung der Stream-Phase (Stärke: 4 % der max. KP des Betroffenen / Dauer: 30 s / Verl.: +30 s)
+545000063701102	Verleiht allen Verbündeten Schleier bei Aktivierung der Stream-Phase (Stärke: 7 % der max. KP des Betroffenen / Dauer: 40 s / Verl.: +40 s)
+545000063701103	Verleiht allen Verbündeten Schleier bei Aktivierung der Stream-Phase (Stärke: 10 % der max. KP des Betroffenen / Dauer: 50 s / Verl.: +50 s)
+545000063801101	Schaden von Erde-Fähigkeiten +{1}%
+545000063801201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000063801301	KP +{1}%
+545000063901101	Alle Verbündeten: KP +{1}%
+545000063901201	Selbst: Heilstärke +{1}%
+545000064001101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000064001201	KP +{1}%
+545000064101101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000064101201	KP +{1}%
+545000064201101	Alle Verbündeten: Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000064201201	Alle Verbündeten: Wirkdauerverlängerung von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000064301101	Verleiht allen Verbündeten Beleben bei Kampfbeginn (Wirkdauer: 30 s / Verlängerung: +30 s)
+545000064301102	Verleiht allen Verbündeten Beleben bei Kampfbeginn (Wirkdauer: 40 s / Verlängerung: +40 s)
+545000064301103	Verleiht allen Verbündeten Beleben bei Kampfbeginn (Wirkdauer: 50 s / Verlängerung: +50 s)
+545000064301104	Verleiht allen Verbündeten Beleben bei Kampfbeginn (Wirkdauer: 60 s / Verlängerung: +60 s)
+545000064401101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000064401201	KP +{1}%
+545000064501101	Alle Verbündeten: PANG/MANG +{1}%
+545000064501201	Angriffshaltung mit voller Befehlsleiste: Selbst: Schaden phys./mag. Fähigkeiten +{1}%
+545000064601101	Schaden von Eis-Fähigkeiten +{1}%
+545000064601201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000064601301	KP +{1}%
+545000064701101	Schaden von Wind-Fähigkeiten +{1}%
+545000064701201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000064701301	KP +{1}%
+545000064801101	Beim Verleihen von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Resistenz -: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000064801201	Beim Verleihen von Feuer-/Eis-/Blitz-/Erd-/Wasser-/Windschaden +: Max. Stärkestufe +1\n(Betrifft nur die max. Stufe)
+545000064801301	Alle Verbündeten: Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000064901101	Schaden von Wasser-Fähigkeiten +{1}%
+545000064901201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000064901301	KP +{1}%
+545000065001101	Alle Verbündeten: KP +{1}%
+545000065001201	Selbst: MANG +{1}%
+545000065101101	Alle Verbündeten: PANG +{1}%
+545000065101201	Selbst: MVER +{1}%
+545000065201101	Selbst: Heilstärke +{1}%
+545000065201201	Alle Verbündeten: ATB +{0} bei Kampfbeginn
+545000065301101	Alle Verbündeten: PVER/MVER +{1}%
+545000065401101	Alle Verbündeten: Resistenz gegen PVER/MVER - +{0}%
+545000065501101	Verleiht allen Verbündeten Regena bei Aktivierung der Stream-Phase [Wirkdauer: 9 s] [Verlängerung: +9 s]
+545000065501102	Verleiht allen Verbündeten Regena bei Aktivierung der Stream-Phase [Wirkdauer: 18 s] [Verlängerung: +18 s]
+545000065501103	Verleiht allen Verbündeten Regena bei Aktivierung der Stream-Phase [Wirkdauer: 27 s] [Verlängerung: +27 s]
+545000065601101	Schaden von Feuer-Fähigkeiten +{1}%
+545000065601201	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000065601301	KP +{1}%
+545000065701101	Schaden von Feuer-Fähigkeiten +{1}%
+545000065701201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000065701301	KP +{1}%
+545000065801101	Alle Verbündeten: MANG +{1}%
+545000065801201	Selbst: KP +{1}%
+545000065901101	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000065901201	Wirkdauer von Buffs/Debuffs (Werte/Stärke/Resistenz) +{1}%
+545000066001101	Alle Verbündeten: Schaden von Beschwörungsfähigkeiten +{1}%
+545000066101101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000066101201	KP +{1}%
+545000066201101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000066201201	KP +{1}%
+545000066301101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000066301201	KP +{1}%
+545000066401101	Selbst: Heilstärke +{1}%
+545000066401201	Alle Verbündeten: KP +{1}%
+545000066501101	Verleiht allen Verbündeten Aufschub bei Unterbrechung eines Gegners\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 25 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 1 s / Verlängerung: +0 s)
+545000066501102	Verleiht allen Verbündeten Aufschub bei Unterbrechung eines Gegners\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 50 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 3 s / Verlängerung: +0 s)
+545000066501103	Verleiht allen Verbündeten Aufschub bei Unterbrechung eines Gegners\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 75 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 5 s / Verlängerung: +0 s)
+545000066501104	Verleiht allen Verbündeten Aufschub bei Unterbrechung eines Gegners\n(Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 100 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar\n(Wirkdauer: 10 s / Verlängerung: +0 s)
+545000066601101	Verleiht sich selbst Aufschub bei Kampfbeginn (Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 30 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar (Wirkdauer: 1 s / Verlängerung: +0 s)
+545000066601102	Verleiht sich selbst Aufschub bei Kampfbeginn (Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 60 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar (Wirkdauer: 5 s / Verlängerung: +0 s)
+545000066601103	Verleiht sich selbst Aufschub bei Kampfbeginn (Wirkdauer: 999 s / Verlängerung: +0 s / Bei Auslösung: stellt 100 % der max. KP des Ziels wieder her)\nBei Auslösung: verleiht Unverwundbar (Wirkdauer: 10 s / Verlängerung: +0 s)
+545000066601201	Alle Verbündeten: PANG/MANG +{1}%
+545000066701101	Resistenz gegen PANG/MANG - +{0}%
+545000066701201	Limit-Break-Schaden +{1}%
+545000066701301	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000120201101	Schaden von Feuer-Fähigkeiten +{1}%
+545000120301101	Schaden von Eis-Fähigkeiten +{1}%
+545000120401101	Schaden von Blitz-Fähigkeiten +{1}%
+545000120501101	Schaden von Erde-Fähigkeiten +{1}%
+545000120601101	Schaden von Wasser-Fähigkeiten +{1}%
+545000120701101	Schaden von Wind-Fähigkeiten +{1}%
+545000120801101	Schaden von Feuer-/Eis-/Blitz-/Erde-/Wasser-/Wind-Fähigkeiten +{1}%
+545000151101101	Angriffshaltung mit voller Befehlsleiste: Schaden phys. Fähigkeiten +{1}%
+545000151101201	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000151301101	Angriffshaltung mit voller Befehlsleiste: Schaden mag. Fähigkeiten +{1}%
+545000161101101	Schaden phys. Fähigkeiten gegen Beschwörungen +{1}%
+545000161101201	Schaden mag. Fähigkeiten gegen Beschwörungen +{1}%
+545000161201101	Schaden phys. Fähigkeiten gegen Vierbeiner +{1}%
+545000161201201	Schaden mag. Fähigkeiten gegen Vierbeiner +{1}%
+545000161301101	Schaden phys. Fähigkeiten gegen Humanoide +{1}%
+545000161301201	Schaden mag. Fähigkeiten gegen Humanoide +{1}%
+545000161401101	Schaden phys. Fähigkeiten gegen Landwesen +{1}%
+545000161401201	Schaden mag. Fähigkeiten gegen Landwesen +{1}%
+545000161501101	Schaden phys. Fähigkeiten gegen Maschinen +{1}%
+545000161501201	Schaden mag. Fähigkeiten gegen Maschinen +{1}%
+545000161601101	Schaden phys. Fähigkeiten gegen Geflügelte +{1}%
+545000161601201	Schaden mag. Fähigkeiten gegen Geflügelte +{1}%
+545000161701101	Schaden phys. Fähigkeiten gegen Luftwesen +{1}%
+545000161701201	Schaden mag. Fähigkeiten gegen Luftwesen +{1}%
+545000162001101	Schaden phys. Fähigkeiten gegen Weapons (Große Jagd) +{1}%
+545000162001201	Schaden mag. Fähigkeiten gegen Weapons (Große Jagd) +{1}%
+545000170101101	Limit-Break-Schaden +{1}%

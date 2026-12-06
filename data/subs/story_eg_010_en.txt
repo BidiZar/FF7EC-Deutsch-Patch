@@ -1,0 +1,13 @@
+## 2-1
+5,140,,Tag 2,center
+160,155,,Anders als gestern verlief der\nMorgenunterricht reibungslos.,center
+330,160,Barret,Gut，das war's für die erste Stunde. Könntest du\nbitte die Materialien wegräumen?,bottom
+575,145,Tifa,Ich helfe!,bottom
+735,145,Tifa,Ganz schön viel，was?,bottom
+895,150,Tifa,Hey，Cloud，hilf uns mal!,bottom
+1090,145,Cloud,Warum ich?,bottom
+1250,155,Tifa,Weil ich die Klassensprecherin bin\nund es sage. Komm schon，bitte?,bottom
+1420,150,Cloud,Kein Interesse.,bottom
+1695,150,Tifa,*seufz*\nFrüher hat er alles gemacht，worum ich ihn bat...,bottom
+1860,145,Tifa,Na ja.,bottom
+2020,165,Tifa,Wir beide schaffen das bestimmt.,bottom

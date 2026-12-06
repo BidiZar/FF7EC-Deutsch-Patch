@@ -1,0 +1,18 @@
+## 6-2
+65,150,Matt,Ich wünschte，er würde mal kurz überlegen，\nwie seine Pläne uns betreffen.,bottom
+235,165,Lucia,<size=26pix>Eigentlich könnte das eine tolle Gelegenheit\nsein，verborgenes Potenzial bei ihnen\nzu entdecken.</size>,bottom
+405,165,Matt,Ich weiß，ich weiß... Und genau deshalb fällt\nes schwer，Nein zu sagen.,bottom
+575,165,Angeal,Wenn du das ernst nimmst，\ndann tue ich das auch.,bottom
+745,165,Sephiroth,<size=26pix>Pass nur auf，dass du nicht zu viel Zeit\nmit Helfen verbringst und dein eigenes\nTraining vernachlässigst.</size>,bottom
+915,155,Sephiroth,Vergiss nicht，dass du beim Baseball\nein absoluter Anfänger bist.,bottom
+1075,165,Angeal,Solange du deine Mitspieler\nnicht abhängst.,bottom
+1245,155,Angeal,Sobald du etwas Neues lernst，\nbeherrschst du es fast sofort.,bottom
+1405,155,Sephiroth,...Ich gebe mein Bestes.,bottom
+1565,165,Angeal,Haha，du musst etwas lockerer werden.\nKeine Sorge，zusammen gewinnen wir.,bottom
+1735,165,Sephiroth,Wenn du das sagst，glaube ich fast，\nwir haben eine Chance.,bottom
+1905,165,Glenn,Hey，seid ihr bereit?\nDas Training fängt gleich an!,bottom
+2185,180,,<size=26pix>Und so wurde Barrets Brief schnell zum\nFunken，der das Feuer von Midgards\nBaseballkriegen entfachte.</size>,center
+2405,130,,<size=26pix>Doch wer holt den Titel\nSchlagmann First Class，und welche\nSchule fährt zur Meisterschaft!?</size>,bottom
+2565,140,,Die Geschichte geht weiter in der nächsten Folge\n„Play Ball“.,bottom
+2735,110,,...Oder doch nicht?,bottom
+2885,265,,Ever Crisis Academy Seven Episode - Brawler\nENDE,bottom

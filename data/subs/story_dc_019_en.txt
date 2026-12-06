@@ -1,0 +1,20 @@
+## 草原ルクレツィア
+530,115,Lucrecia,Die warme Brise auf unserer Haut...,bottom
+770,120,Lucrecia,Ich weiß，dass es sie nicht mehr gibt.,bottom
+1070,50,Lucrecia,Dinge vergehen mit der Zeit.,bottom
+1150,65,Lucrecia,Viele Dinge...\nSo ist der Lauf der Welt.,bottom
+1250,150,Lucrecia,Aber manche Dinge dürfen wir nicht\nverschwinden lassen.,bottom
+1645,50,Lucrecia,Ich habe endlich...,bottom
+1740,80,Lucrecia,Ich habe endlich meine wahren Gefühle erkannt.,bottom
+1840,90,Lucrecia,Auch wenn du sie vielleicht nie verstehen wirst.,bottom
+2125,75,Lucrecia,Nicht，dass es mich stört.,bottom
+2230,50,Lucrecia,Hehe...,bottom
+2380,50,Lucrecia,Aber...,bottom
+2500,145,Lucrecia,So hätte es nicht kommen sollen.,bottom
+2665,145,Lucrecia,Ich habe zu viele Fehler gemacht.,bottom
+2850,120,Lucrecia,Und ich habe dir so，so wehgetan.,bottom
+3105,140,Lucrecia,Ugh! Warum habe ich das nur getan?,bottom
+3280,50,Lucrecia,Es tut mir so leid.,bottom
+3522,58,Lucrecia,Aber ich bin so froh...,bottom
+3635,60,Lucrecia,...dass du überlebt hast.,bottom
+3950,60,Vincent,Lucrecia!,bottom

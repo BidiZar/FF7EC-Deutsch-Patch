@@ -1,0 +1,170 @@
+501001	KP
+501007	Krit.-Rate
+501043	Punkte
+501066	Gift
+501068	Stumm
+501069	Blind
+501070	Betäubung
+501002	Heilstärke
+501003	PANG
+501004	MANG
+501005	PVER
+501006	MVER
+501008	Krit.-Stärke
+501009	Nicht-elem.-Resistenz
+501010	Feuer-Resistenz
+501011	Eis-Resistenz
+501012	Blitz-Resistenz
+501013	Erde-Resistenz
+501014	Wasser-Resistenz
+501015	Wind-Resistenz
+501016	Licht-Resistenz
+501017	Dunkel-Resistenz
+501018	Gift-Resistenz
+501019	Sedierung-Resistenz
+501020	Schweigen-Resistenz
+501021	Dunkelheit-Resistenz
+501022	Betäubung-Resistenz
+501023	Erschöpfung-Resistenz
+501024	Nebel-Resistenz
+501025	Gift-Dauer
+501026	Sedierung-Dauer
+501027	Schweigen-Dauer
+501028	Dunkelheit-Dauer
+501029	Betäubung-Dauer
+501030	Erschöpfung-Dauer
+501031	Nebel-Dauer
+501032	Gestapelte Gift-Dauer
+501033	Gestapelte Sedierung-Dauer
+501034	Gestapelte Schweigen-Dauer
+501035	Gestapelte Dunkelheit-Dauer
+501036	Gestapelte Betäubung-Dauer
+501037	Gestapelte Erschöpfung-Dauer
+501038	Gestapelte Nebel-Dauer
+501039	ATB-Tempo
+501040	PANG/MANG
+501041	PVER/MVER
+501042	Resistenz gg. Statusveränderungen
+501044	Resistenz gg. PANG -
+501045	Resistenz gg. PVER -
+501046	Resistenz gg. MANG -
+501047	Resistenz gg. MVER -
+501048	Dauer von PANG -
+501049	Dauer von PVER -
+501050	Dauer von MANG -
+501051	Dauer von MVER -
+501052	Gestapelte Dauer von PANG -
+501053	Gestapelte Dauer von PVER -
+501054	Gestapelte Dauer von MANG -
+501055	Gestapelte Dauer von MVER -
+501056	Debuff-Resistenz
+501057	Nicht-elem.
+501058	Feuer
+501059	Eis
+501060	Blitz 
+501061	Erde
+501062	Wasser
+501063	Wind
+501064	Licht
+501065	Dunkel
+501067	Sedierung
+501071	Erschöpfung
+501072	Nebel
+501073	Max.-KP-Reduktionsrate
+501075	Nicht-elem. Schaden
+501076	Feuerschaden
+501077	Eisschaden
+501078	Blitzschaden
+501079	Erdschaden
+501080	Wasserschaden
+501081	Windschaden
+501082	Lichtschaden
+501083	Dunkelschaden
+501092	Kostensenkung für Beschwörungen
+501093	Fähigkeitsstärke +
+501094	Alle Werte
+501095	KP/Heilstärke
+501096	PANG/MANG
+501097	PVER/MVER
+501098	PANG/PVER
+501099	MANG/MVER
+501100	{0} Level-Up
+501101	Dauer von PANG-Buffs
+501102	Gestapelte Dauer von PANG-Buffs
+501103	Dauer von MANG-Buffs
+501104	Gestapelte Dauer von MANG-Buffs
+501105	Dauer von PVER-Buffs
+501106	Gestapelte Dauer von PVER-Buffs
+501107	Dauer von MVER-Buffs
+501108	Gestapelte Dauer von MVER-Buffs
+501109	Dauer von PANG-Debuffs
+501110	Gestapelte Dauer von PANG-Debuffs
+501111	Dauer von MANG-Debuffs
+501112	Gestapelte Dauer von MANG-Debuffs
+501113	Dauer von PVER-Debuffs
+501114	Gestapelte Dauer von PVER-Debuffs
+501115	Dauer von MVER-Debuffs
+501116	Gestapelte Dauer von MVER-Debuffs
+501117	Angriff verstärken
+501118	Krit.-Stärke verstärken
+501119	Elementarangriff verstärken
+501120	Verteidigung verstärken
+501121	Punkte-Boost
+501122	KP-Limit-Lockerung
+501123	Haltung verstärken
+501124	Licht-Resistenz
+501125	Schlaf-Resistenz
+501126	Schlaf-Dauer
+501127	Gestapelte Schlaf-Dauer
+501128	Schlaf
+501129	Verwirrung-Resistenz
+501130	Verwirrung-Dauer
+501131	Gestapelte Verwirrung-Dauer
+501132	Verwirrung
+501136	Heilblock
+501140	Gemach
+501141	Furcht
+501142	Toxin
+501143	Schmerz
+501144	Qual
+501145	Schwächung
+501146	Stopp
+501147	Feuer-Stärke
+501148	Eis-Stärke
+501149	Blitz-Stärke
+501150	Wasser-Stärke
+501151	Wind-Stärke
+501152	Erde-Stärke
+501153	Licht-Stärke
+501154	Dunkel-Stärke
+501155	LB-Stärke
+501156	Beschwörungsstärke
+501157	<sprite=\"tmp_icon\" index=135> Schwäche
+501158	<sprite=\"tmp_icon\" index=133> Schwäche
+501159	<sprite=\"tmp_icon\" index=131> Schwäche
+501160	<sprite=\"tmp_icon\" index=136> Schwäche
+501161	<sprite=\"tmp_icon\" index=130> Schwäche
+501162	<sprite=\"tmp_icon\" index=129> Schwäche
+501163	<sprite=\"tmp_icon\" index=134> Schwäche
+501164	<sprite=\"tmp_icon\" index=128> Schwäche
+501165	Max.-ATB-Boost
+501166	Fähigkeitssperre
+501167	Spezialverstärkung
+501168	Erlittener phys. Einzelziel-Schaden +
+501169	Erlittener phys. Flächenschaden +
+501170	Erlittener mag. Einzelziel-Schaden +
+501171	Erlittener mag. Flächenschaden +
+501172	Erlittener Feuer-Einzelziel-Schaden +
+501173	Erlittener Feuer-Flächenschaden +
+501174	Erlittener Eis-Einzelziel-Schaden +
+501175	Erlittener Eis-Flächenschaden +
+501176	Erlittener Blitz-Einzelziel-Schaden +
+501177	Erlittener Blitz-Flächenschaden +
+501178	Erlittener Erd-Einzelziel-Schaden +
+501179	Erlittener Erd-Flächenschaden +
+501180	Erlittener Wasser-Einzelziel-Schaden +
+501181	Erlittener Wasser-Flächenschaden +
+501182	Erlittener Wind-Einzelziel-Schaden +
+501183	Erlittener Wind-Flächenschaden +
+501184	{0}-Siegel-Resistenz
+501185	Starre

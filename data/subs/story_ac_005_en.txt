@@ -1,0 +1,7 @@
+## FF7AC_5
+135,135,Kadaj,Wir vereinen uns als Familie und\nschlagen gegen den Planeten zurück!,bottom
+410,80,Kadaj,Macht es mir nach.,bottom
+3365,45,Kadaj,Schön，dass du kommen konntest.,bottom
+3415,40,Cloud,Ich bin nur wegen der Kinder hier.,bottom
+3460,180,Kadaj,Seht ihr diesen Mann? Er ist unser großer Bruder.,bottom
+3660,190,Kadaj,Doch leider... In unserer glücklichen Herde...\n...ist er das，was man ein schwarzes Schaf nennt.,bottom

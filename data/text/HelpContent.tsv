@@ -1,0 +1,496 @@
+907000000010102	Werte
+907000000010201	Waffen
+907000000010302	Fähigkeitswaffe
+907000000010303	Nebenwaffen
+907000000010304	Ultimative Waffen
+907000000010402	Unterstützungs-Materia
+907000000010901	KP
+907000000011301	Ausrüstung
+907000000011303	Hauptausrüstung
+907000000011305	Nebenausrüstung
+907000000011701	Gegnerfähigkeiten
+907000000020102	Charakter-Stream
+907000000020106	Rollen-Stream
+907000000020201	Beschwörungs-Stream
+907000000020303	GROSSER ERFOLG
+907000000020701	Ultimative Waffen
+907000000020801	Prägungen
+907000000021001	Gegnerfähigkeits-Stream
+907000000021201	Anpassung
+907000000030101	Synthese
+907000000030102	Rezepte
+907000000030201	Nebenwerte
+907000000040302	Gesprächsverlauf
+907000000040303	Überspringen
+907000000040404	Begegnungen
+907000000040501	Extra-Abschnitt
+907000000050103	Fähigkeiten
+907000000050304	Limit-Kombos
+907000000050401	Elemente
+907000000050701	Siegel
+907000000051401	Schadens-Siegel
+907000000051601	KETTENLEISTE
+907000000060101	Verstärkungsquests
+907000000060201	Tägliche Quests
+907000000060301	Prüfung der Beschwörungen
+907000000060601	Charakterquests
+907000000070101	Koop-Kämpfe
+907000000070102	Koop-Medaillen
+907000000080104	Dungeon-Missionen
+907000000080201	Symbolgegner
+907000000090201	Trance-Fähigkeiten
+907000000090301	Dungeon-Schlüssel
+907000000090401	Krisenlevel
+907000000090501	Punktzahlen
+907000000100101	Kampfturm
+907000000100301	Max.-Schaden-Herausforderung
+907000000110101	Stempelkarten
+907000000110304	Umwandlung seltene Waffenmedaillen
+907000000110305	Overboost+ entfernen
+907000000130101	Chocobo-Farm
+907000000130201	Chocobo-Expeditionen
+907000000130401	Chocobo-Medaillentausch
+907000000140101	Missionen
+907000000150101	Profil
+907000000150102	Abzeichen
+907000000150201	Freunde
+907000000150301	Geschenkbox
+907000000150401	Hintergrund-Einstellungen
+907000000150501	Blockliste
+907000000160102	Spieler-Lv.
+907000000160201	Ausdauer
+907000000170201	Erkundung
+907000000170203	Erkundungs-Lv.-Kauf
+907000000180101	Die Highwind
+907000000180102	Luftschiff verstärken
+907000000180201	Sammlung
+907000000200101	Gilden
+907000000200301	Gildensuche
+907000000200302	Merkliste
+907000000200601	Gildenmissionen
+907000000200701	Gildenboni
+907000000200904	Einstellungen Empfohlene Suche
+907000000200905	Anfrage-Einstellung
+907000000201101	Erfolge
+907000000010301	Hauptwaffen
+907000000010501	C-Fähigkeiten (Befehlsfähigkeiten)
+907000000010701	R-Fähigkeiten (Verstärkungsfähigkeiten)
+907000000010801	S-Fähigkeiten (Unterstützungsfähigkeiten)
+907000000010902	Physischer Angriff
+907000000010905	Magische Verteidigung
+907000000010910	Krit.-Stärke
+907000000010911	Krit.-Rate
+907000000011201	Beschwörungsfähigkeiten
+907000000011401	U-C-Fähigkeiten (Ultimative Befehlsfähigkeiten)
+907000000011501	Ü-Fähigkeiten (Überschall-Fähigkeiten)
+907000000040101	Die Story
+907000000050602	Auslöser-Markierungen
+907000000051501	M.-Fähigkeiten (Memoria-Fähigkeiten)
+907000000060202	Belohnungen täglicher Quests
+907000000060501	Ausdauer-Boost
+907000000070501	Erhöhen
+907000000071001	Belohnungen für das erste Match
+907000000110102	Auswahlfelder
+907000000110302	Das Arsenal
+907000000120301	Sortiment auffüllen
+907000000180103	Luftschiffkämpfe
+907000000200901	Gildeneinstellungen
+907000000220202	Memoria verstärken
+908000000011401	Diese Fähigkeiten kannst du im Kampf einsetzen, wenn du ultimative Waffen ausrüstest. \nSie verbrauchen kein ATB, doch <color=#95C7FF>die Anzahl der Einsätze</color> pro Kampf \nist begrenzt, und sie müssen sich eventuell erst <color=#95C7FF>wieder aufladen</color>.
+908000000100301	Ziel dieser Herausforderung ist es, in der vorgegebenen Zeit so viel Schaden wie möglich zu verursachen. Manche Leisten sind zu Kampfbeginn teilweise gefüllt, und für jede Stage werden Höchstpunktzahlen gespeichert.
+908000000100401	Jede Stage hat ihre eigene Rangliste. Die Ranglisten werden nicht zurückgesetzt und spiegeln die Ergebnisse über den gesamten Zeitraum wider.
+907000000010101	Charakterlevel (Lv.)
+907000000010401	Materia
+907000000010502	A-Fähigkeiten
+907000000010601	L-Fähigkeiten (Limitfähigkeiten)
+907000000010903	Mag. Angriff
+907000000010904	Phys. Verteidigung
+907000000010906	Heilstärke
+907000000010907	Elementarstärke
+907000000010908	Elementarresistenz
+907000000010909	Resistenz gg. Statusveränderungen
+907000000011001	Gruppe
+907000000011002	Stärke/Gesamtstärke
+907000000011003	Empfohlene Gruppe/Beste Ausrüstung
+907000000011004	Gruppenanführer
+907000000011005	Gruppendetails kopieren & einfügen
+907000000011101	Limit Breaks
+907000000011601	Memoria
+907000000011602	Anzahl ausrüstbarer Memoria
+907000000020101	Charakterverstärkung
+907000000020103	Knoten freischalten
+907000000020104	Charaktererinnerungen
+907000000020105	Limit-Break-Missionen
+907000000020107	Rollenerinnerungen
+907000000020108	Überschall-Missionen
+907000000020202	Beschwörungserinnerungen
+907000000020203	Beschwörungsmissionen
+907000000020301	Lv. & Verstärkung
+907000000020302	Levelgrenze aufheben
+907000000020401	Waffenseltenheit
+907000000020402	Seltenheit aufwerten
+907000000020501	Overboost
+907000000020601	Materia-Verstärkung
+907000000020602	Materia-Aufwertungen
+907000000020901	Verstärkte Waffen erhalten
+907000000021002	Gegnertyp
+907000000021101	Aufschub von Sephiroth (Original)
+907000000021102	Unbekannt-Abstimmung von Sephiroth (Original)
+907000000030103	Optionale Materialien
+907000000030104	Synthesedauer
+907000000030105	Synthese-Lesezeichen
+907000000030202	Materia-Seltenheit
+907000000040201	Story-Gruppenmodus
+907000000040202	Freier Gruppenmodus
+907000000040203	Gruppenmodus
+907000000040301	Spiel pausieren
+907000000040304	Auto
+907000000040401	Dungeons in der Story
+907000000040402	Schatztruhen
+907000000040403	Fortbewegung
+907000000040405	Werteübernahme
+907000000040406	Fallen
+907000000040601	Story-Belohnungen
+907000000050101	Kampfablauf
+907000000050102	ATB-Leiste
+907000000050104	Manuelle Fähigkeiten
+907000000050105	Automatische Fähigkeiten
+907000000050201	Befehlshaltung
+907000000050202	Angriffshaltung
+907000000050203	Verteidigungshaltung
+907000000050301	Limit Breaks, Beschwörungs- und Gegnerfähigkeiten
+907000000050302	Limitleiste
+907000000050303	Beschwörungsleiste
+907000000050305	G-Fähigkeitsleiste
+907000000050402	Gegnertypen
+907000000050501	Ziele
+907000000050601	Stream-Phase
+907000000050801	Siegel zerstören & Stream-Phase unterbrechen
+907000000050901	Charaktere wechseln
+907000000051001	K.O.
+907000000051101	Zeitlimits
+907000000051201	Spiel unterbrechen & fortsetzen
+907000000051202	Auto-Modus
+907000000051203	Beschleunigter Modus
+907000000051301	Buffs und Debuffs
+907000000051302	Stufen erhöhen und Dauer verlängern
+907000000051303	Stufen senken und Dauer verkürzen
+907000000051304	Buffs und Debuffs: Keine Stufen/Nicht entfernbar
+907000000051305	Resistenz gegen Debuffs
+907000000051306	Effekte von Buffs
+907000000051307	Effekte von Debuffs
+907000000051402	Schadensbonus
+907000000051602	Taumeln
+907000000060102	Punktzahlen & Ränge
+907000000060203	Auftragsrang-Aufstiege
+907000000060401	Fortsetzungen
+907000000060602	Charakterquest-Kämpfe
+907000000070201	Private Matches
+907000000070202	Zufällige Matches
+907000000070203	Erforderliche Stärke
+907000000070301	Punktzahlen & Ränge
+907000000070302	Kampfberichte
+907000000070401	Kampfprotokoll
+907000000070601	Befehle
+907000000070701	Chat
+907000000070801	Freunde einladen
+907000000070901	Spiel fortsetzen
+907000000080101	Dungeons
+907000000080102	Senkung der max. KP
+907000000080103	Werte übernehmen
+907000000080301	Dungeon-Gegenstände
+907000000080302	Dungeon-Truhen
+907000000080401	Dungeon-Details
+907000000080402	Spiel in Dungeons unterbrechen
+907000000090502	Ränge
+907000000100201	Kampfeffekte (Kampfturm)
+907000000100401	Rangliste (Max.-Schaden-Herausforderung)
+907000000110201	Wunschlisten
+907000000110301	Doppelte Waffen
+907000000110303	Waffenmedaillen-Umwandlung
+907000000120101	Shops
+907000000120201	Tauschangebote
+907000000120302	Altersbeschränkungen
+907000000130202	Chocobooster
+907000000130203	Charakter-EP aus Expeditionen
+907000000130301	Ställe
+907000000130302	Chocobos in den Ruhestand schicken
+907000000130303	Chocobos schützen
+907000000140201	Missionspunkte
+907000000140301	Missionsführer
+907000000150302	Abholzeitraum
+907000000160101	Name
+907000000160202	Automatische Ausdauer-Wiederherstellung
+907000000160203	Manuelle Ausdauer-Wiederherstellung
+907000000160301	Login-Boni
+907000000170101	Saisonpässe
+907000000170202	Erkundungs-Lv.
+907000000170301	Saisonpass-Belohnungen
+907000000170302	Normale Jagden
+907000000170303	Premium-Jagden
+907000000170304	Auswahlbelohnungen
+907000000170401	Neue Saisons
+907000000170402	Nicht abgeholte Belohnungen bei Ablauf
+907000000180104	Gegenstandseinheiten
+907000000180202	Sammelobjekte verstärken
+907000000180203	Sammelobjekte overboosten
+907000000200102	Gilden-Lv.
+907000000200201	Gilden beitreten
+907000000200401	Gilden verlassen
+907000000200402	24-Stunden-Sperre
+907000000200403	Gilden während eines Gildenkampfs verlassen
+907000000200501	Gilden-Login-Boni
+907000000200801	Chat
+907000000200902	Diverse Einstellungen
+907000000200903	Gildenembleme und -hintergründe
+907000000201001	Gildenmitgliederliste
+907000000201102	Erhaltene Belohnungen
+907000000201201	Gildenkarten
+907000000220101	Memoria
+907000000220102	Duplikate erhalten
+907000000220201	Memoria-Level (Lv.)
+908000000030102	Damit kannst du die entsprechende Materia synthetisieren.
+908000000030105	Ein Gegenstand, der die benötigte Synthesedauer verkürzen kann.
+908000000040203	Bestreite Kämpfe in der Story in einem der beiden Gruppenmodi.
+908000000130301	Hier kannst du deine Chocobos verwalten und ihre Fähigkeiten prüfen.
+908000000200102	Eine Gilde steigt mit den Gilden-EP ihrer Mitglieder im Level.
+908000000201101	Gilden-Eventaufzeichnungen kannst du im Gildenmenü ansehen.
+908000000010101	Ein Maß für das Wachstum eines Charakters. Das Level (Lv.) steigt,\nwenn genug Erfahrung gesammelt wurde, und <color=#95C7FF>erhöht dabei die Werte</color>.
+908000000010102	Es gibt 6 Arten von Charakterwerten:\n・KP\n・Physischer Angriff (PANG)\n・Magischer Angriff (MANG)\n・Physische Verteidigung (PVER)\n・Magische Verteidigung (MVER)\n・Heilkraft (HEIL)
+908000000010201	Jede Waffe hat ein Level und eine Seltenheit, die ihre Werte und \nFähigkeiten bestimmen. \nDurch <color=#95C7FF>Verstärken von Waffen</color> kannst du <color=#95C7FF>ihre Werte steigern</color>\nund <color=#95C7FF>Fähigkeiten freischalten oder stärken</color>.\n\nDie Werte und Fähigkeiten einer Waffe gelten für den Charakter, \nder sie ausgerüstet hat.\nWelche Waffenarten als „Hauptwaffe“ oder „Fähigkeitswaffe“ \nausgerüstet werden können, hängt vom Charakter ab.
+908000000010301	Hauptwaffen werden im Kampf <color=#95C7FF>als Ausrüstung des Charakters angezeigt</color>.\nIhr Ausrüsten hat folgende Effekte.\n\nFür den ausgerüsteten Charakter:\n *Die Werte der Waffe werden übernommen.\n *<color=#95C7FF>C-Fähigkeiten werden nutzbar</color>.\n *<color=#95C7FF>R-Fähigkeiten werden übernommen</color>.\n\nAusgerüstete Materia:\n *Die <color=#95C7FF>S-Fähigkeiten der Materia werden nutzbar</color>.
+908000000010302	Fähigkeitswaffen haben ausgerüstet folgende Effekte.\n\nCharakter:\n・<color=#95C7FF>50 % der Waffenwerte werden übernommen</color>.\n・<color=#95C7FF>Die C-Fähigkeit kann im Kampf eingesetzt werden</color>.\n・<color=#95C7FF>50 % der R-Fähigkeitspunkte werden übernommen</color>.
+908000000010303	<color=#95C7FF>Nebenwaffen</color> haben ausgerüstet folgende Effekte.\n\nCharakter:\n *<color=#95C7FF>50 % der Waffenwerte werden übernommen</color>.\n *<color=#95C7FF>50 % der R-Fähigkeitspunkte werden übernommen</color>.\n\nAnders als Haupt-, Fähigkeits- und ultimative Waffen können <color=#95C7FF>Nebenwaffen</color>\nunabhängig vom Waffentyp ausgerüstet werden.
+908000000010304	Ultimative Waffen haben ausgerüstet folgende Effekte:\n\n- Die Waffenwerte werden übernommen\n- <color=#95C7FF>U-C-Fähigkeiten im Kampf</color> werden nutzbar\n- <color=#95C7FF>R-Fähigkeiten werden übernommen</color>
+908000000010401	<color=#95C7FF>Materia</color> hat ausgerüstet folgende Effekte:\n\nCharakter:\n *<color=#95C7FF>Die Nebenwerte der Materia werden übernommen</color>.\n *<color=#95C7FF>C-Fähigkeiten können im Kampf eingesetzt werden</color>.\n\nPro Charakter können bis zu 3 <color=#95C7FF>Materia</color> ausgerüstet werden.
+908000000010402	Unterstützungs-Materia sind fest verbaute Materia, 3 pro Waffe.\nIhre Effekte werden nach und nach freigeschaltet, wenn die Waffe verstärkt\nund die Bedingungen erfüllt werden.\n\nDie <color=#95C7FF>S-Fähigkeiten</color> der Unterstützungs-Materia <color=#95C7FF>wirken auch\nauf die damit gepaarte ausgerüstete Materia</color>. \nJe nach Materia-Kombination werden die S-Fähigkeiten eventuell nicht aktiviert.
+908000000010501	<color=#95C7FF>C-Fähigkeiten (Befehlsfähigkeiten)</color> werden im Kampf durch Verbrauch der ATB-Leiste eingesetzt. \nEs gibt zwei Arten von C-Fähigkeiten: <color=#95C7FF>physische</color> und <color=#95C7FF>magische</color>. \nDer verursachte Schaden richtet sich nach den passenden Werten für den jeweiligen Typ. \n\nBeispiele: \nPhysisch: Fast Blade, Ruinra-Schlag usw. \nMagisch: Feuer, Blitz, Eis usw.
+908000000010502	Manche C-Fähigkeiten, wie Eisga A, tragen ein <color=#95C7FF>„A“</color>\nhinter dem Fähigkeitsnamen.\n\nDiese Fähigkeiten haben einen <color=#95C7FF>erweiterten Wirkungsbereich</color>. \nJe nach Effekt wirken sie auf alle Charaktere oder alle Gegner.
+908000000010601	<color=#95C7FF>L-Fähigkeiten (Limit-Fähigkeiten)</color> werden im Kampf durch Verbrauch der Limitleiste eingesetzt. Du kannst entweder den charaktereigenen <color=#95C7FF>Limit Break</color>, eine <color=#95C7FF>Beschwörungsfähigkeit</color> oder eine <color=#95C7FF>Gegnerfähigkeit</color> ausrüsten; diese dürfen innerhalb einer Party nicht doppelt vorkommen.
+908000000010701	<color=#95C7FF>R-Fähigkeiten (Verstärkungsfähigkeiten)</color> haben eine <color=#95C7FF>dauerhafte Wirkung im Kampf</color>.\nDas R-Fähigkeits-Lv. ergibt sich aus der Gesamtpunktzahl gleichartiger R-Fähigkeiten\nin der Ausrüstung des Charakters, und der Effekt richtet sich nach dem Lv.
+908000000010801	<color=#95C7FF>S-Fähigkeiten (Unterstützungsfähigkeiten)</color> wirken auf <color=#95C7FF>die mit der Unterstützungs-Materia gepaarte Materia</color>.\nDamit sie wirken, muss die Unterstützungs-Materia der Hauptwaffe freigeschaltet sein.\nJe nach Materia-Kombination werden manche Effekte eventuell nicht aktiviert.
+908000000010901	KP (Kraftpunkte) geben an, wie viel Schaden ein Charakter aushalten kann.\nDie KP sinken, wenn der Charakter von Gegnern angegriffen wird.\nFallen die KP auf 0, ist der Charakter kampfunfähig.\nSind alle Partymitglieder kampfunfähig, ist das Spiel vorbei.
+908000000010902	Die Angriffskraft bei physischen Angriffen. Je höher der physische Angriff,\ndesto höher der <color=#95C7FF>Schaden physischer Fähigkeiten</color>.
+908000000010903	Die Angriffskraft bei magischen Angriffen. \nJe höher der magische Angriff, desto höher der <color=#95C7FF>Schaden magischer Fähigkeiten</color>.
+908000000010904	Die Abwehrkraft gegen physische Angriffe. \nJe höher die physische Verteidigung, desto <color=#95C7FF>weniger Schaden erleidest du\ndurch physische Angriffe</color>.
+908000000010905	Die Abwehrkraft gegen magische Angriffe. \nJe höher die magische Verteidigung, desto <color=#95C7FF>weniger Schaden erleidest du\ndurch magische Angriffe</color>.
+908000000010906	Die Stärke von Heilfähigkeiten. \nJe höher die Heilkraft, <color=#95C7FF>desto stärker wirken\nHeilfähigkeiten</color>.
+908000000010907	Beeinflusst die Stärke von Fähigkeiten mit bestimmten Elementen. \nMit <color=#95C7FF>Feuerkraft+</color> \nsteigt der Schaden von <color=#95C7FF>Feuerfähigkeiten</color>.
+908000000010908	Die Abwehr gegen bestimmte Elemente. \nHat ein Charakter <color=#95C7FF>Feuerresistenz</color>, \nwird der <color=#95C7FF>Schaden durch Feuerangriffe</color> verringert.
+908000000010909	Eine Resistenz gegen bestimmte Statusveränderungen. \nMit <color=#95C7FF>Giftresistenz</color> \nwirst du <color=#95C7FF>bei Giftangriffen seltener vergiftet</color>.
+908000000010910	Beim Einsatz <color=#95C7FF>nicht-elementarer Angriffsfähigkeiten</color> \nkann ein <color=#95C7FF>kritischer Treffer auftreten</color>.\n\nJe höher der Wert von <color=#95C7FF>Kritische Kraft+</color>, \ndesto mehr Schaden verursacht ein kritischer Treffer.
+908000000010911	Je höher die kritische Trefferrate, desto häufiger treten kritische Treffer auf.
+908000000011001	Eine Kombination aus Charakteren und Ausrüstung für den Kampf.\nDu kannst Partys für Solo- und Koop-Spiel bilden.\n\nMit einer Solo-Party trittst du in <color=#95C7FF>Quests und Dungeons der Solo-Inhalte</color> an.\n\nMit einer Koop-Party trittst du in <color=#95C7FF>Koop-Kämpfen</color> an. \nBei Story-Quests wird die Party automatisch zusammengestellt.
+908000000011002	Die Stärke ist <color=#95C7FF>ein Zahlenwert als grober Richtwert für die Kampfkraft</color>,\nberechnet aus den Werten und Fähigkeiten eines Charakters und seiner Ausrüstung.\n\nDie Gesamtstärke ist die Summe der Stärke aller Charaktere in deiner aktuellen Party.\nSie dient als Richtwert für Herausforderungen.
+908000000011003	Mit „Empf. Party“ wird automatisch eine Party mit optimierter Ausrüstung zusammengestellt. \nNutzt du „Empf. Party“ direkt vor <color=#95C7FF>Solo-Inhalten oder einem Koop-Kampf</color>, \nwerden dabei die <color=#95C7FF>empfohlenen Elemente und Siegel\ndes Kampfes</color> berücksichtigt.\n\n„Beste Ausrüstung“ wählt automatisch die Ausrüstung für den Charakter,\nder auf dem Charakterbildschirm angezeigt wird.
+908000000011004	Der als Anführer angezeigte Charakter ist der <color=#95C7FF>Charakter, den du\nzu Kampfbeginn steuerst</color>.
+908000000011005	Es können mehrere Partyzusammenstellungen gebildet und gespeichert werden.\nBereits erstellte Partys können außerdem in einen anderen\nParty-Platz kopiert und eingefügt werden.
+908000000011101	Ein <color=#95C7FF>Limit Break</color>, eine <color=#95C7FF>charaktereigene Spezialtechnik</color>,\nkann eingesetzt werden, sobald sich die <color=#95C7FF>Limitleiste</color> im Kampf gefüllt hat.\nWähle einen der verfügbaren <color=#95C7FF>Limit Breaks</color> des Charakters und rüste ihn aus,\num ihn im Kampf zu nutzen.
+908000000011201	Statt eines Limit Breaks ausgerüstet, kann sie im Kampf eingesetzt werden,\nsobald sich die <color=#95C7FF>Beschwörungsleiste gefüllt hat</color>,\ndie dann die Limitleiste ersetzt.\n\nAuch wenn du mehrere Beschwörungsfähigkeiten besitzt,\nkann dieselbe Beschwörung nicht von mehreren Charakteren einer Party ausgerüstet werden.
+908000000011301	Dies ist die Ausrüstung (Outfit) eines Charakters. Besitzt du Ausrüstung für den Charakter,\nkannst du sie im Einstellungsbildschirm wechseln.
+908000000011303	Wird Ausrüstung als <color=#95C7FF>Hauptausrüstung</color> angelegt, werden ihr <color=#95C7FF>Aussehen</color> und ihre <color=#95C7FF>R-Fähigkeitspunkte</color> auf den Charakter übertragen.\n\nHat die Ausrüstung eine <color=#95C7FF>C-Fähigkeit</color>, kannst du wählen, ob der Charakter die <color=#95C7FF>C-Fähigkeit der Ausrüstung</color> oder die <color=#95C7FF>C-Fähigkeit der Materia im ersten Platz</color> erhält.
+908000000011305	Nebenausrüstung hat folgenden Effekt:\n\n- <color=#95C7FF>50 % der R-Fähigkeitspunkte</color> werden auf den Charakter übertragen.\n\nWelche Nebenausrüstung angelegt werden kann, hängt vom Charakter ab.
+908000000011501	Ü-Fähigkeiten verleihen Charakteren beim Einsatz vorübergehende Verstärkungen.\nSie laden sich mit der Zeit auf, und die Dauer der Verstärkung hängt von der Ladezeit ab.
+908000000011601	Das Ausrüsten von <color=#95C7FF>Memoria</color> hat folgende Effekte:\n\n- Alle Charaktere der Party erhalten die <color=#95C7FF>Werte</color> der Memoria.\n- Die Party erhält die Effekte der <color=#95C7FF>M-Fähigkeiten</color> der Memoria.\n\nDie Effekte der Memoria <color=#95C7FF>gelten für alle Charaktere der Party</color>. Manche M-Fähigkeiten wirken jedoch nur auf bestimmte Charaktere.\n\n*In Koop-Kämpfen wirkt Memoria nur auf deinen eigenen Charakter.\n
+908000000011602	Pro Party kann <color=#95C7FF>nur eine Memoria ausgerüstet</color> werden. Eine ausgerüstete Memoria kann gleichzeitig auch von einer anderen Party ausgerüstet werden. 
+908000000011701	Rüstest du Gegnerfähigkeiten statt Limit Breaks aus, wird die Limitleiste durch eine <color=#95C7FF>G-Fähigkeitsleiste ersetzt, die sich füllt und den Einsatz von Gegnerfähigkeiten ermöglicht</color>. Dieselbe Gegnerfähigkeit kann nicht von mehreren Charakteren einer Party ausgerüstet werden.
+908000000020101	Es gibt zwei Wege, einen Charakter zu verstärken.\n\n- Durch <color=#95C7FF>Erhöhen des Charakterlevels</color> steigen alle Werte.\n\n- Durch <color=#95C7FF>Freischalten von Knoten im Charakter-Stream</color> lassen sich\neinzelne Werte gezielt steigern und der Limit Break des Charakters verstärken.
+908000000020102	Durch Verbrauch spezieller Gegenstände zum Freischalten von Knoten kannst du die <color=#95C7FF>Werte</color> eines Charakters steigern\nund <color=#95C7FF>erhaltene Limit Breaks</color> verstärken. \nAußerdem können neue Limit Breaks erlangt werden.
+908000000020103	Aktiviere mit einem speziellen Gegenstand einen Knoten im Charakter-Stream. \nMeist wird dafür eine Erinnerung des jeweiligen Charakters verwendet.
+908000000020104	Gegenstände zum Freischalten von Knoten im Charakter-Stream eines Charakters.\nCharakterspezifische Gegenstände können nur im Charakter-Stream des \njeweiligen Charakters verwendet werden.
+908000000020105	Eine Mission zum Erlangen eines Limit Breaks.\n\nErfüllst du alle Bedingungen, erhältst du einen Limit Break.\n<color=#95C7FF>Pro Charakter kann nur eine Limit-Break-Mission gleichzeitig laufen.</color>\nMehrere Limit-Break-Missionen gleichzeitig sind nicht möglich.\n\nWechselst du die Limit-Break-Mission, beginnt für den jeweiligen Charakter\neine <color=#95C7FF>Abklingzeit</color>. Während der Abklingzeit kannst du nicht\nzwischen Limit-Break-Missionen wechseln.
+908000000020106	Durch Freischalten von Knoten mit bestimmten Gegenständen kannst du die <color=#95C7FF>Werte</color>, <color=#95C7FF>C-/U-C-/L-Fähigkeiten</color> und <color=#95C7FF>Überschall-Fähigkeiten</color> deiner Charaktere verstärken. Außerdem kannst du versuchen, neue Überschall-Fähigkeiten zu erlangen.
+908000000020107	Rollen-Erinnerungen werden zum Freischalten von Knoten im Rollen-Stream benötigt. Erinnerungen können nur im jeweiligen Rollen-Stream verwendet werden.
+908000000020108	In diesen Missionen erhältst du Überschall-Fähigkeiten, wenn du alle Bedingungen erfüllst. Pro Charakter kann <color=#95C7FF>nur eine Überschall-Mission gleichzeitig</color> angegangen werden.
+908000000020201	Durch Abschließen von Beschwörungsmissionen kannst du einen <color=#95C7FF>Pakt</color> mit der Beschwörung\nschließen und neue Beschwörungsfähigkeiten erlangen. \nNach dem Pakt kannst du <color=#95C7FF>durch Verbrauch spezieller Gegenstände Knoten freischalten</color> und\n<color=#95C7FF>Beschwörungsfähigkeiten verstärken</color>.
+908000000020202	Dieser Gegenstand schaltet einen Knoten im Beschwörungs-Stream frei. Beschwörungsspezifische Gegenstände\nkönnen nur im zugehörigen Beschwörungs-Stream verwendet werden.
+908000000020203	Eine Mission, um eine Beschwörung zu binden oder Beschwörungsfähigkeiten zu erlangen.\n\nErfüllst du alle Bedingungen, kannst du einen <color=#95C7FF>neuen Pakt mit einer Beschwörung</color> schließen\nund <color=#95C7FF>Beschwörungsfähigkeiten erlangen</color>. \nFür alle Beschwörungen zusammen kann nur eine Beschwörungsmission laufen, \nmehrere gleichzeitig sind nicht möglich.\n\nWechselst du die Beschwörungsmission, beginnt für alle Beschwörungen eine Abklingzeit. \nWährend der Abklingzeit kannst du nicht zwischen\nBeschwörungsmissionen wechseln.
+908000000020301	Durch Verbrauch von Waffen-Verstärkungsmaterial kannst du das Level\ndeiner Waffe erhöhen. \nMit steigendem Waffenlevel steigen auch alle Werte. \nIst das Max.-Level erreicht, wird überschüssige Erfahrung als\nVerstärkungsmaterial zurückerstattet.
+908000000020302	Mit speziellen Gegenständen kannst du über <color=#95C7FF>Level-Grenze erhöhen</color>\ndas Max.-Level einer Waffe anheben. \nBei Waffen mit erhöhter Level-Grenze <color=#95C7FF>steigt das Max.-Level,\nund sie können weiter verstärkt werden</color>.\n\nWie oft die Grenze erhöht werden kann, hängt von der Seltenheit der Waffe ab;\nhöhere Seltenheiten haben höhere Max.-Level.\n\nDurch Erhöhen der Level-Grenze werden nach und nach R-Fähigkeiten freigeschaltet und verstärkt \nsowie Unterstützungs-Materia freigeschaltet.
+908000000020303	Beim Verstärken von Waffen kann gelegentlich ein <color=#95C7FF>„GROSSER ERFOLG“</color> eintreten,\nwodurch du mehr EP erhältst.
+908000000020401	Waffen-Seltenheiten reichen von 3★ bis 6★.\nZwischen 3★ und 5★ gilt: Je höher die Seltenheit, desto höher die Werte und Fähigkeitseffekte der Waffe.\n6★ ist eine Seltenheit exklusiv für ultimative Waffen.
+908000000020402	Es gibt zwei Wege, die Seltenheit einer Waffe zu erhöhen:\n\n- Erhältst du dieselbe Waffe aus einer Ziehung oder als Belohnung mit höherer Seltenheit\nals deine eigene, wird sie <color=#95C7FF>automatisch aufgewertet</color>.\n- Du kannst die Seltenheit auch im Verstärkungsbildschirm mit einem speziellen Gegenstand\nfür eine Waffe in deinem Besitz erhöhen.\nSo kannst du die <color=#95C7FF>Seltenheit nach Belieben erhöhen</color>.\n\nBeim Erhöhen der Seltenheit bleibt das aktuelle Waffenlevel erhalten.
+908000000020501	5★-Waffen können mit waffenspezifischen <color=#95C7FF>Waffenteilen</color>\nüber ihre Grenzen hinaus gebracht werden.\n\nJe nach <color=#95C7FF>Overboost</color>-Stufe der Waffe \nkönnen Waffenwerte, C-Fähigkeiten und R-Fähigkeiten verstärkt werden.
+908000000020601	Durch Verbrauch von <color=#95C7FF>Materia-Verstärkungsmaterial</color> oder <color=#95C7FF>anderer Materia</color> \nkannst du deine Materia verstärken und ihr Level erhöhen. \n\nMit steigendem Materia-Level werden die Fähigkeiten verstärkt \nund <color=#95C7FF>Nebenwerte freigeschaltet und erhöht</color>.
+908000000020602	Materia auf dem Max.-Level kann durch Verbrauch von Gegenständen weiter verstärkt werden. \nVerstärkte Materia wird zu höherstufiger Materia, und ihre Fähigkeiten werden <color=#95C7FF>verstärkt</color>. \nAußerdem steigt ihr Max.-Level, wodurch sie noch mächtiger wird. \n\nDie <color=#95C7FF>Seltenheit</color> der Materia kann beim <color=#95C7FF>Verstärken</color> steigen.
+908000000020701	Ultimative Waffen können in bestimmten Plätzen ausgerüstet werden, \nund ihr <color=#95C7FF>Level</color> lässt sich durch <color=#95C7FF>Waffenverstärkung</color> erhöhen.\n \nVerschiedene Charaktere können verschiedene Waffen ausrüsten.
+908000000020801	Mit <color=#95C7FF>Prägesteinen</color> können Waffen geprägt werden und <color=#95C7FF>neue Effekte</color> erhalten.\n\nDie Effekte und ihre Werte werden <color=#95C7FF>zufällig</color> bestimmt, doch die Art des Steins legt fest, welche Effekte <color=#95C7FF>wahrscheinlicher gewählt werden</color>.\n\nWaffen können auch <color=#95C7FF>neu geprägt</color> werden; dabei wählst du, ob du <color=#95C7FF>die aktuellen Effekte behältst oder sie mit den neuen überschreibst</color>.
+908000000020901	- Verbesserte Waffen haben festgelegte Level, Seltenheiten und Overboost-Stufen.\n- Erhältst du eine doppelte Waffe mit höherem Level, höherer Seltenheit oder Overboost-Stufe, wird der jeweils höhere Wert übernommen.\n- Du erhältst Waffenteile entsprechend dem Unterschied zwischen deiner vorhandenen und der neu erhaltenen verbesserten Waffe.\n- Waffen-Verstärkungsmaterial für den Levelunterschied zwischen deiner vorhandenen und der neu erhaltenen verbesserten Waffe wird nicht zurückerstattet.\n- Bestehende Prägungen bleiben erhalten.\n- Erhältst du eine verbesserte Version einer Waffe in deinem Besitz, erscheint eine Bestätigung zur Waffenumwandlung, in der du wählen kannst, ob du die neue Waffe sofort annimmst.\n- Wird die verbesserte Waffe nicht sofort angenommen, wird sie in deine Geschenkbox geschickt.\n- Die Bestätigung zur Waffenumwandlung kann in den Einstellungen ein- und ausgeschaltet werden.\n
+908000000021001	Durch Erlangen von Gegnerfähigkeiten wird der Gegnerfähigkeits-Stream freigeschaltet.\n\nDanach kannst du <color=#95C7FF>die Gegnerfähigkeit verstärken</color>, indem du <color=#95C7FF>Knoten mit bestimmten Gegenständen freischaltest</color>.
+908000000021002	Gegnerfähigkeits-Erinnerungen werden zum Freischalten von Knoten im Gegnerfähigkeits-Stream benötigt. Sie können nur im jeweiligen Gegnerfähigkeits-Stream verwendet werden.
+908000000021101	Der Charakter besitzt die R-Fähigkeit <sprite=\"tmp_icon\" index=342>Aufschub.
+908000000021102	Während Überschall aktiv ist, erhält der Charakter <color=#95C7FF>Schadensimmunität, und alle seine ATB-Kosten sinken auf 1</color>. Jedes Mal, wenn der während Überschall erlittene Schaden einen bestimmten Anteil der max. KP übersteigt, wird die Überschall-Leiste verbraucht. Durch Steigern von „Unbekannte Abstimmung“ erhöhen sich PANG und MANG des Charakters.
+908000000021201	<color=#95C7FF>Anpassung</color> ist eine spezielle Verstärkung, die nur für bestimmte Waffen verfügbar ist. Mit dieser Funktion kannst du diese Waffen durch Verbrauch von Gegenständen weiter verstärken.\n\nVerfügbare Anpassungen und Effekte unterscheiden sich je nach Waffe.\n\nBereits angepasste Waffen können durch Verbrauch von Gegenständen zwischen Anpassungen wechseln, um andere Anpassungen freizuschalten.\n\n*Eine einmal freigeschaltete Anpassung kann ohne Gegenstandskosten erneut gewählt werden.  
+908000000030101	Erhältst du ein <color=#95C7FF>Synthese-Rezept</color> für eine Materia,\nkannst du sie mit den nötigen Materialien <color=#95C7FF>jederzeit herstellen</color>.
+908000000030103	Bei der Synthese kannst du <color=#95C7FF>zusätzliche Materialien</color> wählen.\nManche Materialien können die <color=#95C7FF>Seltenheit</color> der fertigen Materia beeinflussen.
+908000000030104	Nach dem Start der Synthese dauert es eine Weile, bis die Materia fertig ist. \nDie voraussichtliche Synthesezeit siehst du bei der Rezeptauswahl. \nDie tatsächliche Synthesezeit wird beim Start zufällig bestimmt,\nund die Restzeit kannst du im Synthesebildschirm prüfen. \n\nMit einem <color=#95C7FF>Lesezeichen</color> kannst du die Synthesezeit verkürzen.
+908000000030201	Materia erhält zufällig bis zu 4 Nebenwerte. \n\nAls ??? angezeigte Nebenwerte werden mit steigendem Materia-Level nach und nach freigeschaltet. \nSind alle 4 Plätze belegt und ein bestimmtes Level erreicht,\n<color=#95C7FF>wird 1 der 4 Werte zufällig verstärkt</color>.
+908000000030202	Die Seltenheit von Materia reicht von 1★ bis 5★. \nJe höher die Seltenheit, desto stärker der Effekt der Materia-Fähigkeit.
+908000000040101	Für jeden Titel kann die Story durchgespielt werden.\n\nIn der Story kann es innerhalb von Episoden zu Kämpfen kommen, oder du erkundest Dungeons.\n\nDurch Abschließen der Episoden schreitest du im Abschnitt voran; \nsind alle Abschnitte abgeschlossen, geht es zum nächsten Kapitel.
+908000000040201	In diesem Modus trittst du mit einer <color=#95C7FF>Story-Quest-Party</color> in Quests an. \nDie Partymitglieder sind für jede Episode festgelegt.\n\nDurch Abschließen dieses Modus erhältst du <color=#95C7FF>Erstabschluss-Belohnungen</color>. \nDieselben Quests können wiederholt gespielt werden,\nBelohnungen gibt es aber nur beim <color=#95C7FF>ersten Abschluss</color>.\nVerlierst du einen Kampf in der Story, kannst du vor Kampfbeginn fortfahren. \nDabei werden die Werte der Partymitglieder auf den Stand vor Kampfbeginn zurückgesetzt.
+908000000040202	Tritt mit einer <color=#95C7FF>Party deiner Wahl</color> in Quests an. \nDie Anzahl nutzbarer Charaktere unterliegt denselben Beschränkungen wie die Story-Party.\n\nAuch in diesem Modus gilt die Episode als abgeschlossen, und du kannst in der Story\nvoranschreiten.
+908000000040301	Du kannst dein Spiel während der Story vorübergehend unterbrechen.\nTippe dazu während der Story im Menü auf „Unterbrechen“.
+908000000040302	Zeige ein Protokoll aller Dialoge der Szene an.\nTippe dazu im Menü auf „Gesprächsverlauf“.
+908000000040303	Überspringe die aktuelle Szene.\nTippe dazu auf die Überspringen-Taste rechts auf dem Bildschirm.\nFolgt ein Kampf oder eine Auswahl, wird die Story bis dorthin übersprungen.
+908000000040304	Lässt den Text der Szene automatisch weiterlaufen.\nTippe zum Aktivieren auf die Auto-Taste rechts auf dem Bildschirm.
+908000000040401	Dungeons ist der Oberbegriff für Gebiete, in denen du deine Charaktere selbst steuerst.\n\nIn Dungeons ist dein Ziel, auf der Karte voranzukommen, indem du Rätsel löst, kämpfst\nund Truhen öffnest.
+908000000040402	Nähere dich und tippe, um Belohnungen zu erhalten.\nIn <color=#95C7FF>Story-Dungeons</color> gibt es Belohnungen nur einmal.
+908000000040403	In Dungeons kannst du deinen Charakter frei bewegen.\nEs gibt zwei Arten der Bewegung: <color=#95C7FF>Wischen</color> und/oder <color=#95C7FF>Tippen</color>.\n\nWischst du mit dem Finger über den Bildschirm, erscheint ein virtuelles Steuerkreuz,\nund dein Charakter bewegt sich in die entsprechende Richtung.\n\nTippst du auf einen begehbaren Bereich, läuft dein Charakter zu dieser Stelle.
+908000000040404	Während du dich durch einen <color=#95C7FF>Dungeon</color> bewegst, kann es zu Kämpfen kommen.
+908000000040405	In Story-Dungeons werden die <color=#95C7FF>KP</color> der Charaktere nach jedem <color=#95C7FF>Kampf auf 100 % wiederhergestellt</color>.\nCharaktere, deren KP auf 0 gefallen sind und die kampfunfähig wurden,\nwerden ebenfalls wiederhergestellt.\n\nManche Zustände, etwa die Limitleiste, werden in den nächsten Kampf übernommen,\naußer bei Charakteren, die kampfunfähig wurden.
+908000000040406	In <color=#95C7FF>Dungeons</color> gibt es verschiedene Arten von Mechanismen.\nNähere dich und tippe, um sie zu bedienen.
+908000000040501	Hast du ein Kapitel abgeschlossen, kannst du dich <color=#95C7FF>EXTRA</color>-Kämpfen stellen.\n\nDiese Kampfinhalte mit hohem Schwierigkeitsgrad lassen die Bosse des jeweiligen Kapitels\n<color=#95C7FF>noch stärker zurückkehren</color>.
+908000000040601	Spielst du eine bereits abgeschlossene Episode erneut,\nerhältst du keine Kampfbelohnungen (inklusive EP).\n\nBereits geöffnete Truhen im Dungeon werden ebenfalls als erhalten markiert.
+908000000050101	Im Kampf greifen die Charaktere Gegner in regelmäßigen Abständen <color=#95C7FF>automatisch</color> mit ihren Waffen an.\nBehalte die Lage im Blick und setze Fähigkeiten ein, damit deine Charaktere nicht\nkampfunfähig werden. Du gewinnst, wenn die <color=#95C7FF>KP aller Gegner auf 0</color> fallen.\n\nGegner können in <color=#95C7FF>mehreren Wellen</color> erscheinen; \nder Sieg ist erreicht, wenn du die letzte Welle erreichst und alle Gegner besiegst.\n\n*Gibt es einen Boss, gewinnst du durch Besiegen des Bosses.
+908000000050102	Die ATB-Leiste <color=#95C7FF>füllt sich mit der Zeit</color>.\nWährend Gegner erscheinen und während das Menü im Kampf geöffnet ist,\nfüllt sie sich nicht. \nDurch Verbrauch der ATB-Leiste kannst du <color=#95C7FF>C-Fähigkeiten einsetzen</color>.
+908000000050103	Im Kampf gibt es Fähigkeiten, die der Spieler <color=#95C7FF>manuell\naktivieren</color> kann, und solche, die <color=#95C7FF>automatisch aktiviert werden</color>.\n\n・Manuell aktivierbare Fähigkeiten: <color=#95C7FF>C-Fähigkeiten, L-Fähigkeiten, U-C-Fähigkeiten</color>\n・Im Kampf automatisch aktivierte Fähigkeiten: <color=#95C7FF>R-Fähigkeiten, S-Fähigkeiten</color>
+908000000050104	<color=#95C7FF>C-Fähigkeiten und L-Fähigkeiten</color> werden im Kampf manuell aktiviert,\nindem die <color=#95C7FF>ATB-Leiste bzw. die Limitleiste</color> verbraucht wird.\n\n<color=#95C7FF>U-C-Fähigkeiten</color> verbrauchen kein ATB, können aber <color=#95C7FF>nur begrenzt oft</color> pro Kampf eingesetzt werden und benötigen eventuell Zeit zum <color=#95C7FF>Aufladen</color>.\n\nSie haben verschiedene Effekte wie Angriff, Heilung, Werteverstärkung und Statusveränderungen. \nBei elementaren Angriffen hängt der Schaden davon ab, ob eine Schwäche oder\nResistenz des Ziels getroffen wird.
+908000000050105	<color=#95C7FF>R-Fähigkeiten und S-Fähigkeiten</color> <color=#95C7FF>wirken im Kampf automatisch</color>.\n\nR-Fähigkeiten beeinflussen oft direkt die <color=#95C7FF>Werte eines Charakters</color>.\nS-Fähigkeiten beeinflussen die Effekte der <color=#95C7FF>C-Fähigkeit einer Materia</color>.
+908000000050201	Es gibt 2 Befehlshaltungen: <color=#95C7FF>Angriff oder Verteidigung</color>.\n\nIm Kampf kannst du jederzeit durch <color=#95C7FF>Tippen auf das Befehlssymbol</color> rechts\nauf dem Bildschirm zwischen ihnen wechseln.\n\nHältst du die Befehlsleiste hoch, profitierst du den ganzen Kampf über von ihren Effekten.
+908000000050202	Die <color=#95C7FF>Angriffshaltung</color> ist auf Offensive ausgelegt.\n\n・Der <color=#95C7FF>vom Charakter verursachte Schaden steigt</color>.\n・Mit allen Angriffs-Befehlsfähigkeiten kannst du <color=#95C7FF>gegnerische Siegel zerstören</color>.\n・Bei Fähigkeiten, die zum Siegel passen, <color=#95C7FF>werden mehr Siegel zerstört</color>.\n\nIn der <color=#95C7FF>Angriffshaltung</color> <color=#95C7FF>füllt sich die Befehlsleiste</color>, und der Effekt steigt,\nwenn die Leiste voll ist.\nAuch deine Verbündeten handeln offensiver.
+908000000050203	Die <color=#95C7FF>Verteidigungshaltung</color> ist auf die Abwehr gegnerischer Angriffe ausgelegt.\n\n・Der <color=#95C7FF>vom Charakter erlittene Schaden sinkt</color>.\n・Die <color=#95C7FF>Heilkraft des Charakters steigt</color>.\n\nIn der <color=#95C7FF>Verteidigungshaltung</color> <color=#95C7FF>leert sich die Befehlsleiste</color>, und der Effekt sinkt,\nwenn die Leiste leer ist.\nAuch deine Verbündeten handeln stärker auf Verteidigung und Heilung bedacht.
+908000000050301	<color=#95C7FF>Limit Breaks und Beschwörungsfähigkeiten</color> haben mächtige Effekte, doch ihre Leiste muss zum Aktivieren erst aufgeladen sein. Die benötigte Leistenmenge hängt vom jeweiligen Limit Break, der Beschwörungs- oder Gegnerfähigkeit ab. \n<color=#95C7FF>Ist die Leiste voll, kannst du sie jederzeit aktivieren</color>. Die Anzahl der Einsätze pro Kampf ist nicht begrenzt.
+908000000050302	Steuerst du Charaktere mit ausgerüstetem <color=#95C7FF>Limit Break</color>, wird die <color=#95C7FF>Limitleiste</color> angezeigt, \ndie sich durch ihre Aktionen im Kampf füllt.\n\nDie <color=#95C7FF>Limitleiste</color> steigt, wenn du <color=#95C7FF>C-Fähigkeiten einsetzt</color> oder <color=#95C7FF>von Gegnern Schaden erleidest</color>.
+908000000050303	Bei Charakteren mit ausgerüsteter <color=#95C7FF>Beschwörungsfähigkeit</color> wird die Limitleiste zur <color=#95C7FF>Beschwörungs-\nleiste</color>. \n\nDie Beschwörungsleiste steigt wie die Limitleiste,\nwenn du <color=#95C7FF>eine C-Fähigkeit einsetzt</color> oder <color=#95C7FF>von Gegnern Schaden erleidest</color>.
+908000000050304	Setzen Partycharaktere Limit Breaks, Beschwörungs- und Gegnerfähigkeiten nacheinander ein, entsteht eine <color=#95C7FF>Limit-Kombo</color>. Je nach Kombozahl wird ein Bonusmultiplikator auf den <color=#95C7FF>Schaden jeder aktivierten Fähigkeit</color> angewendet.
+908000000050305	Bei Charakteren mit ausgerüsteten <color=#95C7FF>Gegnerfähigkeiten</color> wird die Limitleiste durch eine <color=#95C7FF>G-Fähigkeitsleiste</color> ersetzt.\n\nWie die Limitleiste füllt sich die G-Fähigkeitsleiste durch <color=#95C7FF>Einsatz von C-Fähigkeiten</color> und <color=#95C7FF>erlittenen Schaden durch Gegner</color>.\n\n
+908000000050401	Gegner können <color=#95C7FF>Elemente als Schwächen oder Resistenzen</color> haben. \nAngriffe mit einem Element, gegen das der Gegner schwach ist, <color=#95C7FF>erhöhen den verursachten Schaden</color>. \nAngriffe mit einem Element, gegen das er resistent ist, <color=#95C7FF>verringern den Schaden oder werden absorbiert</color>. \nWie stark Schwäche oder Resistenz ausfallen, hängt vom Gegner ab. \nHat dein gesteuerter Charakter eine Fähigkeit, die zur Schwäche des Gegners passt,\n<color=#95C7FF>leuchtet das Elementsymbol der Fähigkeit</color>.
+908000000050402	Manche Gegner gehören bestimmten <color=#95C7FF>Gegnertypen</color> an, und es gibt Fähigkeiten, die nur bei bestimmten Gegnertypen wirken.\n\nGegner können mehreren Gegnertypen angehören. \n\n 
+908000000050501	Im Kampf kannst du <color=#95C7FF>dein Angriffsziel wechseln</color>, indem du auf den Namen über dem Gegner tippst. \nAuch die Partymitglieder greifen dann diesen Gegner an. \n*In Koop-Kämpfen betrifft dies nur dich.
+908000000050601	Manche Bosse gehen in einen besonderen Zustand namens <color=#95C7FF>Stream-Phase</color> über.\nWird die <color=#95C7FF>Stream-Phase</color> aktiviert, \nerscheint oben im Kampfbildschirm eine Leiste, die Beginn und Ende anzeigt.\nWichtige Effekte während der <color=#95C7FF>Stream-Phase</color>:\n\n・Während der <color=#95C7FF>Stream-Phase</color> kann der Gegner <color=#95C7FF>anhaltende vorteilhafte Effekte</color>\nerhalten.\n・Während der <color=#95C7FF>Stream-Phase</color> kann sich das <color=#95C7FF>Verhalten des Gegners</color> ändern.\n・Am Ende der <color=#95C7FF>Stream-Phase</color> kann der Gegner eine <color=#95C7FF>mächtige Technik</color> einsetzen.
+908000000050602	Erreicht die Zeitleiste während der Stream-Phase eine <color=#95C7FF>„Auslöser“-Markierung</color>, <color=#95C7FF>entfesselt der Gegner eine mächtige Fähigkeit</color>. Du kannst diese Fähigkeiten verhindern, indem du die Stream-Phase vor Erreichen der Markierung <color=#95C7FF>unterbrichst</color>.\n\n*Bei mehreren Markierungen wird für jede erreichte Markierung eine Fähigkeit ausgelöst.\n*Der Name der nächsten ausgelösten Fähigkeit wird oben im Kampfbildschirm angezeigt.
+908000000050701	Das Symbol mit Zahlen unter der <color=#95C7FF>Stream-Phasen</color>-Leiste.\nAuch manche <color=#95C7FF>C-Fähigkeiten</color> von Waffen und Materia besitzen <color=#95C7FF>Siegel</color>.\n\nGreifst du mit einer Fähigkeit an, die zum angezeigten <color=#95C7FF>Siegel</color> passt, wird sie zum „<color=#95C7FF>Siegelbrecher</color>“, und\ndie Zahl sinkt. \nAuch wenn die Fähigkeit nicht zum <color=#95C7FF>Siegel</color> passt,\nkannst du in der <color=#95C7FF>Angriffshaltung</color> einen <color=#95C7FF>Siegelbrecher</color> ausführen.
+908000000050801	Zerstörst du während der Stream-Phase alle <color=#95C7FF>Siegel</color> und senkst die Zahl auf 0,\nwird die Stream-Phase zwangsweise beendet und es kommt zu einer <color=#95C7FF>Unterbrechung</color>.\nWährend der Unterbrechung treten folgende Effekte ein:\n\n・Die <color=#95C7FF>ATB-Leiste</color> füllt sich schneller.\n・Der Effekt der <color=#95C7FF>Befehlsfähigkeiten</color> wird maximiert.\n・Der <color=#95C7FF>Gegner</color> hält inne.\n\nZerstörst du die Siegel schnell, wird der Unterbrechung außerdem Bonuszeit hinzugefügt.
+908000000050901	Tippe auf die Charaktersymbole links auf dem Bildschirm,\num <color=#95C7FF>den gesteuerten Charakter zu wechseln</color>.
+908000000051001	Wird der gesteuerte Charakter kampfunfähig, wechselt die Steuerung \nautomatisch zu einem anderen Partymitglied. \nKampfunfähige Charaktere können im Kampf nicht wiederbelebt werden. \nSind alle Partymitglieder kampfunfähig, ist der Kampf verloren. \n\nIn manchen Kämpfen kannst du nach einer Niederlage mit roten oder blauen Kristallen \nweiterspielen.
+908000000051101	Kämpfe haben ein Zeitlimit. Läuft es ab, wird der Kampf zwangsweise beendet,\nund das Spiel ist vorbei. \nDie Restzeit kannst du im Kampf jederzeit im Menü prüfen.\n\n*Dies gilt für alle Kämpfe unabhängig vom Inhalt, etwa Story, Quests, Dungeons\nund Koop-Kämpfe. \n*Die Zeit bei geöffnetem Menü zählt nicht.\n(In Koop-Kämpfen läuft die Zeit auch bei geöffnetem Menü weiter.)
+908000000051201	Beendest du die App während eines Kampfes, kannst du diesen beim nächsten Start fortsetzen.
+908000000051202	Du kannst im Kampf zwischen den folgenden 3 Steuerungsmodi wechseln:\n\n・<color=#95C7FF>MANUELL</color>\nAlle Aktionen führt der Spieler selbst aus.\n\n・<color=#95C7FF>HALBAUTO</color>\nDer gesteuerte Charakter setzt <color=#95C7FF>C-Fähigkeiten automatisch ein, wenn die ATB-Leiste voll ist</color>.\n\n・<color=#95C7FF>AUTO</color>\nAlle Aktionen außer <color=#95C7FF>Limit Breaks werden automatisch ausgeführt</color>.\n*Die Auto-Einstellungen für Limit- und U-C-Fähigkeiten können geändert werden.
+908000000051203	Der Kampfablauf kann beschleunigt werden.\nDer Abstand zwischen automatischen Waffenangriffen, die Füllrate der ATB-Leiste \nund die Bewegungsgeschwindigkeit von Charakteren und Gegnern werden <color=#95C7FF>verdoppelt</color>.\n\nDies gilt jedoch nicht für bestimmte Angriffe mancher Gegner, \nL-Fähigkeiten und andere Momente, in denen die Zeit vorübergehend stillsteht.
+908000000051301	Im Kampf können Gegnern und Charakteren vorteilhafte Effekte (<color=#95C7FF>Buffs</color>) und nachteilige Effekte (<color=#95C7FF>Debuffs</color>)\nverliehen werden.\n\nManche Buffs und Debuffs haben Stufen.\nDetails zu den Buff- und Debuff-Symbolen findest du über die Taste <sprite=\"tmp_icon\" index=835>.
+908000000051302	Wird ein <color=#95C7FF>gleichartiger Buff oder Debuff</color> wie der aktuelle des Ziels verliehen, \n<color=#95C7FF>steigt seine Stufe</color> und <color=#95C7FF>seine Dauer verlängert sich</color>.\n\nMaximale Stufe und Dauer von Buffs und Debuffs hängen von der jeweiligen Fähigkeit ab.
+908000000051303	Wird ein gegenteiliger Buff oder Debuff zum aktuellen des Ziels verliehen,\n<color=#95C7FF>sinkt seine Stufe</color> und <color=#95C7FF>seine Dauer verkürzt sich</color>.\n\nStatusveränderungen können nach Ablauf einer bestimmten Zeit oder durch\nbestimmte Fähigkeiten aufgehoben werden.
+908000000051304	Manche Buffs und Debuffs können weder verstärkt, abgeschwächt noch aufgehoben werden. \nSolche Buffs und Debuffs werden\nwie folgt mit anderen Farben und Rahmen angezeigt:\n\n<sprite=\"tmp_icon\" index=324>PANG +\n<sprite=\"tmp_icon\" index=606>PANG + (kann nicht verstärkt, abgeschwächt oder aufgehoben werden)
+908000000051305	Manche Gegner können gegen bestimmte Debuffs resistent sein. \nDebuffs, die die Elementresistenz senken, wirken nur bei Gegnern, die gegen dieses\nElement schwach sind.
+908000000051401	Bestimmte Bosse haben spezielle Siegel, sogenannte <color=#95C7FF>Schadens-Siegel</color>. Greifst du mit einer Fähigkeit an, die zu einem <color=#95C7FF>Schadens-Siegel</color> passt, steigt dein Schadensbonus je nach Anzahl der dadurch zerstörten Siegel.\n*Die zum Schadens-Siegel passende Fähigkeit zerstört, sofern möglich, auch normale Siegel.\n*Greifst du mit einer Fähigkeit an, die nicht zum Schadens-Siegel passt, steigt der Schadensbonus nicht. \n*Höhe und Obergrenze des Schadensbonus hängen vom Gegner und der Art der Stream-Phase ab.
+908000000051306	- Erhöhte Werte\n<sprite=\"tmp_icon\" index=324>PANG +: Der physische Angriff steigt.\n<sprite=\"tmp_icon\" index=323>PVER +: Die physische Verteidigung steigt.\n<sprite=\"tmp_icon\" index=326>MANG +: Der magische Angriff steigt.\n<sprite=\"tmp_icon\" index=325>MVER +: Die magische Verteidigung steigt.\n\n- Erhöhte Werte (Elementstärke +)\n<sprite=\"tmp_icon\" index=578>Feuer-Stärke +: Der Schaden von Feuerfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=576>Eis-Stärke +: Der Schaden von Eisfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=612>Blitz-Stärke +: Der Schaden von Blitzfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=579>Erde-Stärke +: Der Schaden von Erdfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=611>Wasser-Stärke +: Der Schaden von Wasserfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=610>Wind-Stärke +: Der Schaden von Windfähigkeiten steigt.\n\n- Erhöhte Werte (Elementschaden +)\n<sprite=\"tmp_icon\" index=328>Feuerschaden +: Der Schaden von Feuerfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=329>Eisschaden +: Der Schaden von Eisfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=330>Blitzschaden +: Der Schaden von Blitzfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=331>Erdschaden +: Der Schaden von Erdfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=332>Wasserschaden +: Der Schaden von Wasserfähigkeiten steigt.\n<sprite=\"tmp_icon\" index=333>Windschaden +: Der Schaden von Windfähigkeiten steigt.\n\n- Erhöhte Werte (Resistenz +)\n<sprite=\"tmp_icon\" index=594>Phys.-Resistenz +: Erlittener physischer Schaden sinkt.\n<sprite=\"tmp_icon\" index=595>Mag.-Resistenz +: Erlittener magischer Schaden sinkt.\n\n- Erhöhte Werte (Elementresistenz +)\n<sprite=\"tmp_icon\" index=602>Feuer-Resistenz +: Schaden durch Feuerfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=600>Eis-Resistenz +: Schaden durch Eisfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=599>Blitz-Resistenz +: Schaden durch Blitzfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=603>Erde-Resistenz +: Schaden durch Erdfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=598>Wasser-Resistenz +: Schaden durch Wasserfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=597>Wind-Resistenz +: Schaden durch Windfähigkeiten sinkt.\n\n- Erhöhte Werte (Siegelresistenz +)\n<sprite=\"tmp_icon\" index=364><sprite=\"tmp_icon\" index=71>Siegelresistenz +: Die Zahl zerstörter <sprite=\"tmp_icon\" index=71>Siegel sinkt.\n<sprite=\"tmp_icon\" index=365><sprite=\"tmp_icon\" index=69>Siegelresistenz +: Die Zahl zerstörter <sprite=\"tmp_icon\" index=69>Siegel sinkt.\n<sprite=\"tmp_icon\" index=366><sprite=\"tmp_icon\" index=67>Siegelresistenz +: Die Zahl zerstörter <sprite=\"tmp_icon\" index=67>Siegel sinkt.\n<sprite=\"tmp_icon\" index=367><sprite=\"tmp_icon\" index=65>Siegelresistenz +: Die Zahl zerstörter <sprite=\"tmp_icon\" index=65>Siegel sinkt.\n\n- Statusveränderungen\n<sprite=\"tmp_icon\" index=321>Regena: KP werden nach und nach wiederhergestellt.\n<sprite=\"tmp_icon\" index=322>Unverwundbar: Erlittener Schaden sinkt.\n<sprite=\"tmp_icon\" index=327>Hast: Die ATB-Leiste füllt sich schneller. Hebt Gemach auf.\n<sprite=\"tmp_icon\" index=342>Aufschub: Bei tödlichem Schaden bleibt 1 KP übrig.\n Der Buff Unverwundbar wird verliehen und etwas KP wiederhergestellt. (Nur einmal)\n<sprite=\"tmp_icon\" index=334>Provozieren: Angriffe konzentrieren sich auf das Ziel mit Provozieren.\n<sprite=\"tmp_icon\" index=335>Schleier: Der Schleier blockt Schaden bis zu einer Menge, die sich nach \n den max. KP des Betroffenen richtet, und zerbricht, wenn mehr Schaden erlitten wird. \n Wird ein gegnerischer Angriff vom Schleier aufgehoben, bleiben alle Effekte dieses Angriffs wirkungslos.\n *Manche Fähigkeiten haben Effekte, gegen die der Schleier nicht schützt.\n<sprite=\"tmp_icon\" index=346>Schwäche ausnutzen: Erhöht den Schaden beim Ausnutzen einer gegnerischen Schwäche.\n<sprite=\"tmp_icon\" index=343>Phys.-Resistenz +: Verringert erlittenen physischen Schaden.\n<sprite=\"tmp_icon\" index=344>Mag.-Resistenz +: Verringert erlittenen magischen Schaden.\n<sprite=\"tmp_icon\" index=347>Verstärkt: Im verstärkten Zustand verursachen passende C-/U-C-Fähigkeiten einmalig mehr Schaden.\n Nach Einsatz einer passenden Fähigkeit wird der Zustand sofort aufgehoben.\nLB verstärkt: Im LB-verstärkten Zustand verursachen passende L-Fähigkeiten einmalig mehr Schaden.\n Nach Einsatz einer passenden Fähigkeit wird der Zustand sofort aufgehoben.\n<sprite=\"tmp_icon\" index=345>KP-Zuwachs: Solange der Buff wirkt, stellt der Anwender bei jedem Angriff mit einer C-/U-C-Fähigkeit \n einen bestimmten Anteil seiner max. KP wieder her.\n<sprite=\"tmp_icon\" index=348>Phys. Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer physischen Fähigkeit.\n<sprite=\"tmp_icon\" index=349>Mag. Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer magischen Fähigkeit.\n<sprite=\"tmp_icon\" index=350>Feuer-Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer Feuerfähigkeit.\n<sprite=\"tmp_icon\" index=351>Eis-Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer Eisfähigkeit.\n<sprite=\"tmp_icon\" index=352>Blitz-Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer Blitzfähigkeit.\n<sprite=\"tmp_icon\" index=353>Erde-Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer Erdfähigkeit.\n<sprite=\"tmp_icon\" index=354>Wasser-Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer Wasserfähigkeit.\n<sprite=\"tmp_icon\" index=355>Wind-Schadensbonus: Verursacht Zusatzschaden beim Einsatz einer Windfähigkeit.\n<sprite=\"tmp_icon\" index=356>Phys. Waffen-Boost: Erhöht den Schaden physischer Waffen-C-/U-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=357>Mag. Waffen-Boost: Erhöht den Schaden magischer Waffen-C-/U-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=358>Feuer-Waffen-Boost: Erhöht den Schaden von Feuer-Waffen-C-/U-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=359>Eis-Waffen-Boost: Erhöht den Schaden von Eis-Waffen-C-/U-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=360>Blitz-Waffen-Boost: Erhöht den Schaden von Blitz-Waffen-C-/U-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=361>Erde-Waffen-Boost: Erhöht den Schaden von Erde-Waffen-C-/U-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=362>Wasser-Waffen-Boost: Erhöht den Schaden von Wasser-Waffen-C-/U-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=363>Wind-Waffen-Boost: Erhöht den Schaden von Wind-Waffen-C-/U-C-Fähigkeiten.\n\n<sprite=\"tmp_icon\" index=369>Phys. ATB-Ersparnis: Senkt den ATB-Verbrauch physischer Waffen-/Ausrüstungs-C-Fähigkeiten.\n<sprite=\"tmp_icon\" index=370>Mag. ATB-Ersparnis: Senkt den ATB-Verbrauch magischer Waffen-/Ausrüstungs-C-Fähigkeiten.\n\n<sprite=\"tmp_icon\" index=377>Beleben: Erhöht die Wirkung von Buffs (Werte/Stärke/Resistenz) auf ein Ziel.\n\nLB Ultimate: Erhöht den Limit-Break-Schaden und nutzt zudem Schwächen aus.
+908000000051307	- Gesenkte Werte \n<sprite=\"tmp_icon\" index=388>PANG -: Der physische Angriff sinkt. \n<sprite=\"tmp_icon\" index=387>PVER -: Die physische Verteidigung sinkt. \n<sprite=\"tmp_icon\" index=390>MANG -: Der magische Angriff sinkt. \n<sprite=\"tmp_icon\" index=389>MVER -: Die magische Verteidigung sinkt. \n\n- Gesenkte Werte (Elementstärke -)\n<sprite=\"tmp_icon\" index=702>Feuer-Stärke -: Der Schaden von Feuerfähigkeiten sinkt. \n<sprite=\"tmp_icon\" index=707>Eis-Stärke -: Der Schaden von Eisfähigkeiten sinkt. \n<sprite=\"tmp_icon\" index=706>Blitz-Stärke -: Der Schaden von Blitzfähigkeiten sinkt. \n<sprite=\"tmp_icon\" index=703>Erde-Stärke -: Der Schaden von Erdfähigkeiten sinkt. \n<sprite=\"tmp_icon\" index=705>Wasser-Stärke -: Der Schaden von Wasserfähigkeiten sinkt. \n<sprite=\"tmp_icon\" index=694>Wind-Stärke -: Der Schaden von Windfähigkeiten sinkt. \n\n- Gesenkte Werte (Elementschaden -)\n<sprite=\"tmp_icon\" index=400>Feuerschaden -: Der Schaden von Feuerfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=401>Eisschaden -: Der Schaden von Eisfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=402>Blitzschaden -: Der Schaden von Blitzfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=403>Erdschaden -: Der Schaden von Erdfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=404>Wasserschaden -: Der Schaden von Wasserfähigkeiten sinkt.\n<sprite=\"tmp_icon\" index=405>Windschaden -: Der Schaden von Windfähigkeiten sinkt.\n\n- Gesenkte Werte (Resistenz -) \n<sprite=\"tmp_icon\" index=678>Phys.-Resistenz -: Erlittener physischer Schaden steigt. \n<sprite=\"tmp_icon\" index=679>Mag.-Resistenz -: Erlittener magischer Schaden steigt. \n\n- Gesenkte Werte (Elementresistenz -) \n<sprite=\"tmp_icon\" index=686>Feuer-Resistenz -: Schaden durch Feuerfähigkeiten steigt. \n<sprite=\"tmp_icon\" index=684>Eis-Resistenz -: Schaden durch Eisfähigkeiten steigt. \n<sprite=\"tmp_icon\" index=683>Blitz-Resistenz -: Schaden durch Blitzfähigkeiten steigt. \n<sprite=\"tmp_icon\" index=687>Erde-Resistenz -: Schaden durch Erdfähigkeiten steigt. \n<sprite=\"tmp_icon\" index=682>Wasser-Resistenz -: Schaden durch Wasserfähigkeiten steigt. \n<sprite=\"tmp_icon\" index=681>Wind-Resistenz -: Schaden durch Windfähigkeiten steigt. \n\n- Gesenkte Werte (Siegelresistenz -)\n<sprite=\"tmp_icon\" index=442><sprite=\"tmp_icon\" index=71>Siegelresistenz -: Die Zahl zerstörter <sprite=\"tmp_icon\" index=71>Siegel steigt.\n<sprite=\"tmp_icon\" index=443><sprite=\"tmp_icon\" index=69>Siegelresistenz -: Die Zahl zerstörter <sprite=\"tmp_icon\" index=69>Siegel steigt.\n<sprite=\"tmp_icon\" index=444><sprite=\"tmp_icon\" index=67>Siegelresistenz -: Die Zahl zerstörter <sprite=\"tmp_icon\" index=67>Siegel steigt.\n<sprite=\"tmp_icon\" index=445><sprite=\"tmp_icon\" index=65>Siegelresistenz -: Die Zahl zerstörter <sprite=\"tmp_icon\" index=65>Siegel steigt.\n\n- Statusveränderungen (Charakter) \n<sprite=\"tmp_icon\" index=395>Gift: KP sinken nach und nach. \n<sprite=\"tmp_icon\" index=386>Dunkelheit: Physische C-Fähigkeiten sind nicht nutzbar. \n<sprite=\"tmp_icon\" index=393>Schweigen: Magische C-Fähigkeiten sind nicht nutzbar. \n<sprite=\"tmp_icon\" index=384>Erschöpfung: Physische C-Fähigkeiten verbrauchen \n mehr ATB-Leiste. \n<sprite=\"tmp_icon\" index=385>Nebel: Magische C-Fähigkeiten verbrauchen \n mehr ATB-Leiste. \n<sprite=\"tmp_icon\" index=392>Betäubung: Die Bewegung ist eingeschränkt, und die ATB-Leiste füllt sich nicht. \n<sprite=\"tmp_icon\" index=394>Sedierung: Limit-/Beschwörungs-/G-Fähigkeitsleisten füllen sich schwerer. \n<sprite=\"tmp_icon\" index=396>Verwirrung: Beim Einsatz einer Fähigkeit greift der Charakter eventuell sich selbst an. \n Greift er sich selbst an, kann die Verwirrung aufgehoben werden. \n<sprite=\"tmp_icon\" index=397>Schlaf: Macht einen Charakter handlungsunfähig und erhöht den nächsten erlittenen Schaden.\n  Wird durch erlittenen Schaden aufgehoben. \n<sprite=\"tmp_icon\" index=399>Gemach: Die ATB-Leiste füllt sich langsamer. Hebt Hast auf. \n<sprite=\"tmp_icon\" index=398>Heilblock: Heilende C-Fähigkeiten sind nicht nutzbar. \n<sprite=\"tmp_icon\" index=406>Furcht: Die Füllrate der Befehlsleiste sinkt, und der Effekt der Angriffshaltung wird aufgehoben. \n Wird aufgehoben, wenn die Befehlsleiste voll ist. \n<sprite=\"tmp_icon\" index=709>Toxin: Zehrt nach und nach an den KP. Kann nicht durch Fähigkeiten gegen Gift aufgehoben werden \n und wird von Giftresistenz nicht beeinflusst. \n<sprite=\"tmp_icon\" index=407>Schmerz: Bei jedem Fähigkeitseinsatz sinken die KP. \n Wird Schmerz erneut verliehen, während der Zustand bereits besteht,\n  wird er durch <sprite=\"tmp_icon\" index=408>Qual ersetzt.\n  Kann durch vollständige KP-Wiederherstellung aufgehoben werden. \n<sprite=\"tmp_icon\" index=408>Qual: Bei jedem Fähigkeitseinsatz sinken die KP stark. \n Kann durch vollständige KP-Wiederherstellung aufgehoben werden. \n<sprite=\"tmp_icon\" index=415>Schwächung: Erhöht die Wirkung von Werte-Debuffs. \n<sprite=\"tmp_icon\" index=416>Stopp: Macht das Ziel handlungsunfähig und verhindert, dass sich seine ATB-Leiste füllt. \n<sprite=\"tmp_icon\" index=425>Fähigkeitssperre: Außer C-Fähigkeiten sind keine Fähigkeiten nutzbar.\n<sprite=\"tmp_icon\" index=426>Einzelziel-Phys.-Schaden erh. +: Erhöht erlittenen Schaden durch physische Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=427>Einzelziel-Mag.-Schaden erh. +: Erhöht erlittenen Schaden durch magische Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=434>Flächen-Phys.-Schaden erh. +: Erhöht erlittenen Schaden durch physische Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=435>Flächen-Mag.-Schaden erh. +: Erhöht erlittenen Schaden durch magische Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=428>Einzelziel-Feuerschaden erh. +: Erhöht erlittenen Feuerschaden durch Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=429>Einzelziel-Eisschaden erh. +: Erhöht erlittenen Eisschaden durch Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=430>Einzelziel-Blitzschaden erh. +: Erhöht erlittenen Blitzschaden durch Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=431>Einzelziel-Erdschaden erh. +: Erhöht erlittenen Erdschaden durch Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=432>Einzelziel-Wasserschaden erh. +: Erhöht erlittenen Wasserschaden durch Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=433>Einzelziel-Windschaden erh. +: Erhöht erlittenen Windschaden durch Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=436>Flächen-Feuerschaden erh. +: Erhöht erlittenen Feuerschaden durch Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=437>Flächen-Eisschaden erh. +: Erhöht erlittenen Eisschaden durch Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=438>Flächen-Blitzschaden erh. +: Erhöht erlittenen Blitzschaden durch Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=439>Flächen-Erdschaden erh. +: Erhöht erlittenen Erdschaden durch Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=440>Flächen-Wasserschaden erh. +: Erhöht erlittenen Wasserschaden durch Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=441>Flächen-Windschaden erh. +: Erhöht erlittenen Windschaden durch Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=447>Starre: Handlungsunfähig; während der Wirkung erlittener Schaden steigt.\n\n- Statusveränderungen (Gegner) \n<sprite=\"tmp_icon\" index=395>Gift: KP sinken nach und nach. \n<sprite=\"tmp_icon\" index=386>Dunkelheit: Physische Fähigkeiten sind nicht nutzbar. \n<sprite=\"tmp_icon\" index=393>Schweigen: Magische Fähigkeiten sind nicht nutzbar. \n<sprite=\"tmp_icon\" index=384>Erschöpfung: Beim Einsatz physischer Fähigkeiten kommt Wartezeit hinzu. \n<sprite=\"tmp_icon\" index=385>Nebel: Beim Einsatz magischer Fähigkeiten kommt Wartezeit hinzu. \n<sprite=\"tmp_icon\" index=392>Betäubung: Die Bewegung ist eingeschränkt, und die Stream-Phase wird angehalten. \n<sprite=\"tmp_icon\" index=407>Schmerz: Bei jedem Fähigkeitseinsatz sinken die KP. \n Wird Schmerz erneut verliehen, während der Zustand bereits besteht, \n wird er durch <sprite=\"tmp_icon\" index=408>Qual ersetzt. \n Kann durch vollständige KP-Wiederherstellung aufgehoben werden. \n<sprite=\"tmp_icon\" index=408>Qual: Bei jedem Fähigkeitseinsatz sinken die KP stark. \n Kann durch vollständige KP-Wiederherstellung aufgehoben werden. \n<sprite=\"tmp_icon\" index=415>Schwächung: Erhöht die Wirkung von Werte-Debuffs. \n<sprite=\"tmp_icon\" index=416>Stopp: Macht das Ziel handlungsunfähig und hält die Zeit bei Aktionen wie der Stream-Phase an. \n Bei jedem erneuten Einsatz auf dasselbe Ziel verkürzt sich die Wirkungsdauer um 25 %, \n mindestens jedoch auf 3 Sekunden. \n<sprite=\"tmp_icon\" index=417>Feuer-Schwäche: Wird anfällig für Feuer. \n<sprite=\"tmp_icon\" index=418>Eis-Schwäche: Wird anfällig für Eis. \n<sprite=\"tmp_icon\" index=419>Blitz-Schwäche: Wird anfällig für Blitz. \n<sprite=\"tmp_icon\" index=420>Erde-Schwäche: Wird anfällig für Erde. \n<sprite=\"tmp_icon\" index=421>Wasser-Schwäche: Wird anfällig für Wasser. \n<sprite=\"tmp_icon\" index=422>Wind-Schwäche: Wird anfällig für Wind.\n\n<sprite=\"tmp_icon\" index=426>Einzelziel-Phys.-Schaden erh. +: Erhöht erlittenen Schaden durch physische Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=427>Einzelziel-Mag.-Schaden erh. +: Erhöht erlittenen Schaden durch magische Einzelziel-Fähigkeiten.\n<sprite=\"tmp_icon\" index=434>Flächen-Phys.-Schaden erh. +: Erhöht erlittenen Schaden durch physische Flächenfähigkeiten.\n<sprite=\"tmp_icon\" index=435>Flächen-Mag.-Schaden erh. +: Erhöht erlittenen Schaden durch magische Flächenfähigkeiten.\n\n<sprite=\"tmp_icon\" index=447>Starre: Handlungsunfähig; hält die Zeit bei Aktionen wie der Stream-Phase an.     \n    Während der Wirkung erlittener Schaden steigt.\n Kann auf dasselbe Ziel höchstens dreimal angewendet werden.
+908000000051402	Wird eine Stream-Phase mit Schadens-Siegel erfolgreich unterbrochen, <color=#95C7FF>erhältst du einen Schadensbonus gegen den unterbrochenen Gegner</color>.\n*Bei mehreren Schadens-Siegeln wird der Bonusmultiplikator aus der Summe aller Schadens-Siegel berechnet.\n*Während die Stream-Phase unterbrochen ist, gilt der aktive Schadensbonus gegen alle Gegner.\n*Der Schadensbonus gilt nicht für bestimmte Schadensarten wie Zusatzschaden und Schaden über Zeit (z. B. Gift). 
+908000000051501	<color=#95C7FF>M-Fähigkeiten</color> sind Effekte, die im Kampf wirken. Manche Effekte halten den ganzen Kampf über an, andere werden unter bestimmten Bedingungen ausgelöst.\n\nDas Level einer M-Fähigkeit ergibt sich aus der Gesamtpunktzahl (Pkt.) gleichartiger M-Fähigkeiten. Je höher das Level, desto stärker der Effekt.\n\n*Memoria-Levelpunkte werden getrennt von R-Fähigkeitspunkten berechnet.
+908000000051601	Manche Bosse können ihren Zielen eine <color=#95C7FF>Kettenleiste</color> auferlegen. Über dem Kopf betroffener Charaktere erscheint dann eine <color=#95C7FF>Kettenleiste</color>.\n\nDie <color=#95C7FF>Kettenleiste</color> füllt sich, wenn der betroffene Charakter Schaden erleidet, und leert sich mit der Zeit von selbst.\n*Wie stark die Leiste durch Schaden steigt und mit der Zeit sinkt, hängt vom Gegner ab.\n\nIst die Leiste komplett gefüllt, gerät der Charakter ins <color=#95C7FF>Taumeln</color>.
+908000000051602	Charaktere mit komplett gefüllter Kettenleiste geraten für eine bestimmte Zeit ins <color=#95C7FF>Taumeln</color>. <color=#95C7FF>Taumelnde</color> Charaktere sind handlungsunfähig, können keine Fähigkeiten einsetzen, und ihre ATB-Leiste füllt sich nicht. Außerdem erleiden sie erhöhten Schaden.\n\n*Die Dauer des Taumelns hängt vom Gegner ab, der die Kettenleiste auferlegt.\n*Mancher Schaden (etwa fester Schaden und Schaden über Zeit) wird nicht erhöht.
+908000000060101	In dieser Quest erhältst du leicht <color=#95C7FF>Charakter-EP</color> und <color=#95C7FF>Material zum Verstärken und\nfür die Synthese</color>.\n\nStelle eine Solo-Party zusammen und kämpfe. Gewinnst du den Kampf,\nist die Quest abgeschlossen und du erhältst Belohnungen.
+908000000060102	Nach Abschluss der Quest wird anhand des Kampfes deine Punktzahl berechnet\nund dein Rang von F bis S bestimmt. \nJe höher der Rang, desto üppiger die Abschlussbelohnungen.
+908000000060201	Diese Quests bringen Belohnungen und werden täglich erneuert. \nJede Quest kann nur einmal pro Tag abgeschlossen werden, und <color=#95C7FF>unabhängig vom Abschlussstatus \nwerden die Quests täglich um 12:00 Uhr (PST) erneuert</color>. \n*Tägliche Quests verbrauchen keine Ausdauer.
+908000000060202	Bei manchen täglichen Quests kannst du die <color=#95C7FF>gewünschten Belohnungen</color> festlegen. \nWähle im Belohnungsbildschirm fünf Belohnungen aus; \nbeim Abschluss der Quest hast du per Verlosung die Chance, sie zu erhalten. \n\nAußerdem gibt es Quests mit mehr Belohnungen als üblich, \nsogenannte <color=#95C7FF>zusätzliche Sonderbelohnungen</color>.
+908000000060203	Sind bestimmte Bedingungen erfüllt, steigen die Anforderungen der Quest im Rang. \nDer Schwierigkeitsgrad steigt, aber auch die Belohnungen.
+908000000060301	In diesen Quests kämpfst du gegen Beschwörungen. \n\nDurch Abschließen von Beschwörungsquests erhältst du <color=#95C7FF>Beschwörungswaffen</color> und <color=#95C7FF>Verstärkungs-\nmaterial für Beschwörungen</color>. \nAußerdem wird der <color=#95C7FF>Beschwörungs-Stream der jeweiligen Beschwörung</color> freigeschaltet.\n*Beschwörungsquests verbrauchen pro Quest eine bestimmte Menge Ausdauer.
+908000000060401	Wirst du in einem Questkampf besiegt,\nkannst du durch Verbrauch roter oder blauer Kristalle weiterspielen.\n\nSpielst du weiter, werden alle Partymitglieder vollständig geheilt und der Kampf \nwird fortgesetzt. \nGibst du auf, ohne weiterzuspielen,\nist das Spiel vorbei, und du erhältst keine Belohnungen.
+908000000060501	Mit dieser Funktion kannst du bei einer Quest <color=#95C7FF>ein Vielfaches an Ausdauer</color> auf einmal\nverbrauchen \nund mit nur einem Durchgang <color=#95C7FF>mehrere Belohnungen auf einmal erhalten</color>.\nSie ist für bereits einmal abgeschlossene Quests nutzbar.
+908000000060601	In Story-Quests erfährst du mehr über die Charaktere und ihre Vorgeschichte.\n \n*Story-Quests verbrauchen keine Ausdauer.
+908000000060602	In Kämpfen von Story-Quests können manche <color=#95C7FF>Charaktere fest</color> in deiner Party sein.\nKämpfe von Story-Quests können wiederholt werden,\n<color=#95C7FF>Belohnungen gibt es aber nur beim ersten Abschluss.</color>
+908000000070101	Inhalte, in denen bis zu 3 Spieler zusammen denselben Kampf bestreiten. \nDu kannst zwischen einem <color=#95C7FF>privaten Match</color> mit bestimmten Spielern und \neinem <color=#95C7FF>Zufalls-Match</color> mit beliebigen Spielern wählen.\n\nIn Koop-Kämpfen kämpft jeder Spieler mit einer Party aus nur einem Charakter. \nGewinne den Kampf, um Belohnungen zu erhalten.\n*In Koop-Kämpfen wird pro Kampf eine bestimmte Menge Ausdauer verbraucht.
+908000000070102	Schließe Koop-Kämpfe ab, um <color=#95C7FF>Koop-Medaillen</color> als Belohnung zu erhalten. \nMit Freunden erhältst du mehr Medaillen.\n\nDie Anzahl an Koop-Medaillen, die pro Woche erhalten und besessen werden kann, ist begrenzt. \n<color=#95C7FF>Koop-Medaillen</color> können im Tausch eingesetzt werden.
+908000000070201	Du kannst eine <color=#95C7FF>Lobby</color> erstellen, um nur mit bestimmten Spielern zu spielen. \n\nWähle dazu den gewünschten Kampf und dann <color=#95C7FF>Privates Match</color>.\nIn der erstellten <color=#95C7FF>Lobby</color> wird die <color=#95C7FF>Lobby-ID</color> angezeigt. \n\nAndere Spieler können derselben <color=#95C7FF>Lobby</color> beitreten und mitkämpfen, indem sie die <color=#95C7FF>Lobby-ID</color> \nim Menü <color=#95C7FF>Koop-Kampf</color> eingeben. \nIn einem <color=#95C7FF>privaten Match</color> kann der Kampf beginnen, sobald mindestens zwei Spieler versammelt sind\nund alle „Bereit“ gewählt haben.\n\nIn den Lobby-Details kannst du einstellen, dass auch <color=#95C7FF>Zufalls-Matches</color> angenommen werden. \n*Standardmäßig ist dies ausgeschaltet.
+908000000070202	<color=#95C7FF>Spiele mit zufälligen Spielern</color> aus aller Welt.\n\nUm mit anderen Spielern zu spielen,\nwähle den gewünschten Kampf und dann <color=#95C7FF>Zufalls-Match</color>.\n\nWarte auf andere Spieler, die denselben Kampf bestreiten wollen;\nsind drei Spieler versammelt, kann das Match beginnen. \nAlle Spieler müssen „Bereit“ wählen, damit der Kampf startet.
+908000000070203	In Koop-Kämpfen gibt es für jeden Kampf eine <color=#95C7FF>erforderliche Stärke</color>, \nunabhängig von der empfohlenen Stärke.\n\nWillst du einen Kampf per Zufalls-Match bestreiten, \nmuss die <color=#95C7FF>Gesamtstärke deiner Koop-Party die erforderliche Stärke des Kampfes \nübersteigen</color>.\n\nDie erforderliche Stärke für Zufalls-Matches findest du in den Stufendetails.
+908000000070301	Nach Abschluss der Quest wird anhand des Kampfverlaufs eine Punktzahl berechnet\nund ein Rang von F bis S bestimmt. \nJe höher der Rang, desto üppiger die Abschlussbelohnungen. \nAlle Spieler eines Matches erhalten dieselbe Punktzahl.
+908000000070302	In den Kampfergebnissen kannst du den Kampfbericht einsehen,\nder die Aktionen der Spieler in jeder Kategorie zeigt.
+908000000070401	In den Kampfergebnissen werden Beitragstitel angezeigt, je nachdem, <color=#95C7FF>worin jeder Spieler\nam meisten beigetragen hat</color>, \netwa verursachter Schaden oder Einsatz von Fähigkeiten, die Werte erhöhen oder senken.
+908000000070501	In Koop-Kämpfen kannst du kampfunfähige Charaktere mit <color=#95C7FF>Wiederbeleben</color> zurückholen.\n\nWird ein Charakter deines Teams kampfunfähig, erscheint die Taste <color=#95C7FF>Wiederbeleben</color>. \nJeder Spieler kann <color=#95C7FF>Wiederbeleben</color> einmal beim Charakter eines anderen Spielers einsetzen, \nund jeder Charakter kann nur einmal per <color=#95C7FF>Wiederbeleben</color> zurückgeholt werden.\n\n<color=#95C7FF>Wiederbeleben</color> verbraucht wie eine C-Fähigkeit ATB.\n*Wiederbeleben wird von Effekten, die den ATB-Verbrauch erhöhen oder senken, nicht beeinflusst.
+908000000070601	In Koop-Kämpfen kann <color=#95C7FF>jeder Spieler seine Befehlshaltung selbst wechseln</color>,\nund der Effekt wirkt nur auf den eigenen Charakter.\n \nSind alle drei Spieler kampffähig und haben sie <color=#95C7FF>dieselbe Haltung</color> gewählt,\nverstärkt sich der Effekt. \nBei zwei oder weniger Teilnehmern wird dieser Effekt nicht aktiviert.
+908000000070701	Zusammen spielende Spieler können während \neines Kampfes oder in der Lobby vorgefertigte Nachrichten senden.
+908000000070801	Beim Erstellen einer Lobby für ein privates Match kann der Gastgeber <color=#95C7FF>Freunde einladen</color>. \n\nEingeladene Spieler können teilnehmen, indem sie die Lobby in der <color=#95C7FF>Einladungsliste</color> im\nMenü Koop-Kampf auswählen.
+908000000070901	Sind alle Charaktere eines Spielers kampfunfähig, \nkann dieser weiterspielen. \nEntscheidet sich eine Person fürs Weiterspielen, werden alle Spielercharaktere im Kampf \nvollständig geheilt und der Kampf wird fortgesetzt.\n\nEntscheiden sich alle Spieler dagegen\noder ist kein Weiterspielen mehr möglich, ist das Spiel vorbei. \nIn Koop-Kämpfen kannst du bis zu dreimal weiterspielen.
+908000000071001	<color=#95C7FF>Schließt du einen Koop-Kampf mit einem Spieler ab, mit dem du zum ersten Mal spielst</color>,\nerhältst du eine Erst-Match-Belohnung.\nAb der 201. Person gelten auch Spieler, mit denen du länger nicht gespielt hast, \nwieder als Erst-Match.
+908000000080101	Dungeons sind Inhalte, in denen das Ziel ist, den <color=#95C7FF>Boss im tiefsten Teil \ndes Dungeons</color> zu besiegen.\nZu den Dungeon-Arten gehören <color=#95C7FF>Criterion-Dungeons</color>, in denen du beim Abschließen Missionen\nmeisterst, und <color=#95C7FF>Krisen-Dungeons</color>, in denen du eine möglichst hohe Punktzahl anstrebst.
+908000000080102	In Dungeons sinkt das <color=#95C7FF>KP-Limit</color> deines Charakters bei jedem erlittenen Schaden.\nDie Abnahme ist ein fester Prozentsatz, \nder von den Fähigkeiten des Gegners und dem Dungeon abhängt.\n\nDas gesunkene KP-Limit kann mit <color=#95C7FF>speziellen Gegenständen</color> wiederhergestellt werden, \ndie du im Dungeon erhältst.
+908000000080103	In Dungeons werden folgende Werte zwischen Kämpfen übernommen. \n- KP\n- KP-Limit \n- ATB-Leiste\n- Limit-/Beschwörungs-/Gegnerfähigkeitsleiste\n- Befehlshaltung/Befehlsleiste\nFolgende Werte werden zwischen Kämpfen nicht übernommen, sondern aufgehoben (kampfunfähige Charaktere werden mit 1 KP wiederbelebt).\n- Alle Buffs/Debuffs\n- Statusveränderungen\n- Statuseffekte \n- K.O.-Status (kampfunfähig)
+908000000080104	Jede Stufe der Criterion-Dungeons hat <color=#95C7FF>drei Missionen</color>.\nErfüllst du diese Missionen, erhältst du beim Abschluss des Dungeons Belohnungen.\nBelohnungen für Dungeon-Missionen gibt es nur beim ersten Erfüllen.
+908000000080201	Oberbegriff für Bosse, gegen die du kämpfst, indem du Symbole in Dungeons berührst.\nGewinnst du den <color=#95C7FF>Bosskampf</color> am großen Symbol im tiefsten Teil des Dungeons,\nist der Dungeon abgeschlossen.\nDie Farbe des Symbols <color=#95C7FF>richtet sich nach der Stärke deiner Party</color>.\n\nLila: Die Stärke der Party ist gering im Vergleich zum Boss.\nOrange: Die Stärke des Bosses entspricht der Stärke der Party.\nGelb: Die Stärke der Party ist höher als die des Bosses.\n\nSymbolgegner in anderen als den genannten Farben können besonders\nmächtige Bosse sein.
+908000000080301	In Dungeons kannst du <color=#95C7FF>Gegenstände erhalten, die nur im Dungeon nutzbar sind</color>.\nIhre Effekte, etwa Wiederherstellung der max. KP oder Erhöhung der Limitleiste,\nsind bei der Dungeon-Erkundung nützlich.\nNur im Dungeon nutzbare Gegenstände gehen beim Wechsel zu den Dungeon-Ergebnissen verloren,\nunabhängig davon, ob du den Dungeon abschließt oder aufgibst.
+908000000080302	Anders als in Story-Dungeons gibt es im Dungeon zwei Arten von Truhen:\n\n<color=#95C7FF>Gelbe Truhen</color> enthalten Gegenstände, die nur im Dungeon nutzbar sind.\nDu erhältst sie bei jedem Versuch.\n\n<color=#95C7FF>Blaue Truhen</color> sind „Seltene Truhen“.\nIhre Belohnungen gibt es nur einmal.
+908000000080401	Informationen zu Dungeons findest du vor dem Versuch\noder unter Menü > Dungeons.
+908000000080402	Beendest du die App während eines Dungeons, wird dein Fortschritt vorübergehend gespeichert.\n\nWählst du einen Dungeon mit gespeichertem Stand, erscheint eine Abfrage zum Fortsetzen\nder unterbrochenen Daten, und du kannst dort weitermachen, wo du aufgehört hast.\n\nDie unterbrochenen Daten werden beim Fortsetzen verworfen.
+908000000090201	Dieser Begriff bezeichnet Buffs, Debuffs und andere <color=#95C7FF>Änderungen der Charakterwerte</color>, die in\nKrisen-Dungeons dauerhaft wirken.\n\nBeim Betreten wird die anfängliche Trance-Fähigkeit des Dungeons aktiviert. \nZusätzlich erhältst du weitere Fähigkeiten, indem du im Dungeon <color=#95C7FF>Symbolgegner besiegst</color>. \nDabei wählst du 1 aus mehreren vorgegebenen Trance-Fähigkeiten.
+908000000090301	Bei jedem Versuch im Krisen-Dungeon wird ein Dungeon-Schlüssel verbraucht.\n\nDungeon-Schlüssel werden <color=#95C7FF>jeden Montag automatisch um 3 aufgefüllt</color>\nund können auch gegen Kristalle getauscht werden. \nDie Anzahl der Tauschvorgänge pro Woche ist begrenzt.
+908000000090401	Besiegst du im Dungeon einen <color=#95C7FF>Symbolgegner</color>, \n<color=#95C7FF>steigt dein Krisenlevel</color>. \nMit <color=#95C7FF>steigendem Krisenlevel</color> \nsteigen auch die Level deiner Gegner, einschließlich der Symbolgegner. \nDein aktuelles Krisenlevel siehst du im Dungeon-Menü.
+908000000090501	Im Krisen-Dungeon steigt deine Punktzahl, wenn du Symbolgegner besiegst oder \nden Dungeon abschließt.\n\nBeim <color=#95C7FF>Besiegen eines Symbolgegners</color> beeinflusst deine Kampfleistung die Punktzahl,\nbeim Abschluss des Dungeons dagegen deine Gesamtleistung beim Besiegen von Symbolgegnern und beim <color=#95C7FF>Verbrauch von Gegenständen</color>.
+908000000090502	Dein Rang ergibt sich aus deiner Gesamtpunktzahl beim Abschluss des Dungeons,\nund du erhältst <color=#95C7FF>„Erstmalige Erfolgsbelohnungen“</color> und <color=#95C7FF>„Erfolgsbelohnungen“</color>.\n\nDie <color=#95C7FF>erstmalige Erfolgsbelohnung</color> gibt es nur einmal,\nwenn du den Rang zum ersten Mal erreichst. \nDabei erhältst du auch die erstmaligen Belohnungen aller niedrigeren Ränge, \ndie du übersprungen hast.\n\nErfolgsbelohnungen richten sich nach dem erreichten Rang. \nDu <color=#95C7FF>erhältst sie bei jedem Abschluss des Dungeons</color>.
+908000000100101	Inhalte, in denen du Stufe um Stufe voranschreitest.  \nDie <color=#95C7FF>Belohnungen jedes Kampfes gibt es nur einmal</color>, während du immer höhere Stufen anstrebst.\n\nWeitere Stufen werden regelmäßig hinzugefügt.
+908000000100201	Im Turm werden zu Kampfbeginn Effekte aktiviert, die <color=#95C7FF>Werte und Resistenzen</color> \naller Verbündeten oder Gegner <color=#95C7FF>erhöhen oder senken</color>. \nManche Effekte halten bis zum Kampfende an, andere sind zeitlich begrenzt.
+908000000110101	Tippst du bei einer <color=#95C7FF>Neue-Waffen-Ziehung</color> \nauf <color=#95C7FF>„10x ziehen“</color>, \nfolgt eine Verlosungsanimation, und ein Stempel wird auf deine Stempelkarte gedrückt. \nWird ein Feld gestempelt, <color=#95C7FF>erhältst du die Belohnung dieses Feldes</color>.\n \n*Die Wahrscheinlichkeit für Stempel findest du in den Details der Neue-Waffen-Ziehung \nim Ziehungsbildschirm.
+908000000110102	Auf der Stempelkarte kann es <color=#95C7FF>Wahlfelder</color> geben. \nIn Wahlfeldern kannst du <color=#95C7FF>die gewünschte Belohnung aus mehreren Optionen auswählen</color>. \nAuch nach der Auswahl kannst du sie in den Stempelkarten-Details beliebig oft ändern,\nsolange du die zugehörige Belohnung noch nicht erhalten hast.
+908000000110201	Bei Neue-Waffen-Ziehungen gibt es die Funktion <color=#95C7FF>Wunschliste</color>. \nDie Wahrscheinlichkeit für Waffen auf der <color=#95C7FF>Wunschliste</color> steigt. \nDieselbe Waffe kann nicht mehrfach gewählt werden. \nDie Registrierung ist abgeschlossen, wenn alle fünf Plätze der <color=#95C7FF>Wunschliste</color> mit verschiedenen Waffen belegt sind. \nDu kannst deine <color=#95C7FF>Wunschliste</color> beliebig oft ändern.\n*Ultimative Waffen können nicht auf die Wunschliste gesetzt werden.
+908000000110301	Besitzt du eine aus Ziehungen erhaltene Waffe bereits,\nwird sie ins Arsenal geschickt.\n\nErhältst du eine Waffe mit höherer Seltenheit als deine vorhandene, \nsteigt die Seltenheit der Waffe,\nund die Waffe mit niedrigerer Seltenheit kommt ins Arsenal.
+908000000110302	Das Arsenal erreichst du über den Waffen-Verstärkungsbildschirm. \nWaffen im Arsenal können <color=#95C7FF>in Gegenstände umgewandelt</color> werden, um Waffen zu verstärken oder gegen andere Gegenstände zu tauschen.
+908000000110303	Waffenspezifische Teile können in <color=#95C7FF>Waffenmedaillen</color> umgewandelt werden,\ndie im Tausch gegen verschiedene Gegenstände eingelöst werden können.
+908000000110304	Mit der <color=#95C7FF>Umwandlung seltener Waffenmedaillen</color> kannst du Waffenteile in <color=#95C7FF>seltene Waffenmedaillen</color> umwandeln. Diese Funktion ist nur für Waffenteile von <sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198><sprite=\"tmp_icon\" index=198>-Waffen verfügbar. Seltene Waffenmedaillen können im Tausch gegen verschiedene Gegenstände eingelöst werden.\n
+908000000110305	Mit <color=#95C7FF>Overboost+ entfernen</color> kannst du den „+“-Wert von Overboost+-Waffen entfernen und in eine entsprechende Menge Waffenteile umwandeln. Diese Funktion ist nur für Waffen aus Ziehungen verfügbar. Waffen, die mit charakterspezifischen Waffenteilen overboostet wurden, liefern trotzdem <color=#95C7FF>Waffenteile der jeweiligen Waffe</color>.\n\n*Überschreitet die Anzahl deiner Waffenteile beim Annehmen das Limit, werden die übrigen Waffenteile in deine Geschenkbox geschickt. Gegenstände in der Geschenkbox haben eine Annahmefrist und können danach eventuell nicht mehr angenommen werden. \n
+908000000120101	Im Shop kannst du verschiedene Gegenstände für Kristalle oder Gil kaufen. \nManche Shops und Gegenstände haben Einschränkungen wie Ablaufdaten oder Kaufbegrenzungen.
+908000000120201	Im Tausch kannst du Gegenstände in deinem Besitz, etwa Medaillen, gegen andere Gegenstände eintauschen. \nManche Tauschangebote und Gegenstände haben Einschränkungen bei Ablaufdatum oder Tauschmenge.
+908000000120301	In manchen Shops wird das Angebot mit der Zeit automatisch erneuert. \nAußerdem gibt es Shops, deren Angebot Spieler manuell erneuern können. \nDie Anzahl der Erneuerungen pro Tag ist begrenzt.
+908000000120302	Die Kaufmenge hängt von deinem Alter ab:\nUnter 16 Jahren: bis zu 5.000 Yen pro Monat\n16–17 Jahre: bis zu 30.000 Yen pro Monat\nAb 18 Jahren: keine Einschränkung\nDas Spieleralter wird in Monaten gezählt; ab dem Monat nach dem Geburtstag gilt\ndas neue Alter.\nMinderjährige benötigen für Käufe die Zustimmung ihrer Erziehungsberechtigten (Eltern usw.).\nEin einmal eingegebenes Geburtsdatum kann nicht geändert werden.
+908000000130101	Mit deinen erhaltenen Chocobos kannst du dich an verschiedenen Inhalten versuchen.
+908000000130201	Schickst du Chocobos zusammen mit Charakteren auf Expeditionen in <color=#95C7FF>Expeditionsgebiete</color>, \n<color=#95C7FF>erhältst du Gegenstände und Charakter-EP</color>.\n\nNach dem Aufbruch dauert es eine Weile, bis Belohnungen eingesammelt werden können.\nSammelzeit und maximale Sammelanzahl hängen von den Werten des Chocobos ab.
+908000000130202	Dieser Gegenstand verkürzt die Zeit zwischen Expeditionsbeginn und \nBelohnungsabholung. \nDie Anzahl der Einsätze pro Tag ist begrenzt.
+908000000130203	Liegt das Level des für das Tag-Team der Expedition gewählten Charakters um \neinen bestimmten Wert unter dem Durchschnittslevel deiner 3 stärksten Charaktere, \nerhält er einen Bonus auf die während der Expedition gewonnenen <color=#95C7FF>Charakter-EP</color>\nund verdient so mehr.
+908000000130302	Du kannst Chocobos <color=#95C7FF>in den Ruhestand schicken</color>.\n\nEin Chocobo im Ruhestand verlässt den Chocobo-Stall \nund kehrt nie zurück. \nJe nach Rang des Chocobos erhältst du <color=#95C7FF>Chocobo-Medaillen</color>.\n\nDu kannst nicht alle Chocobos in den Ruhestand schicken; mindestens einer muss immer\nim Chocobo-Stall bleiben.
+908000000130303	Geschützte Chocobos im Chocobo-Stall können nicht in den Ruhestand geschickt werden.
+908000000130401	Du kannst <color=#95C7FF>auf der Chocobo-Farm erhaltene Chocobo-Medaillen gegen Chocobos tauschen</color>.
+908000000140101	Durch Erfüllen der als Missionen festgelegten Bedingungen erhältst du verschiedene Belohnungen.\n\nDie Missionen findest du über die Taste <color=#95C7FF>„Missionen“</color> im Hauptbildschirm, \nund verschiedene Missionen kannst du im <color=#95C7FF>Menü des Hauptbildschirms</color> einsehen.\n\nNach Abschluss der Missionen kannst du die Belohnungen abholen.
+908000000140201	<color=#95C7FF>Tägliche und wöchentliche Missionen</color> gewähren beim Abschluss <color=#95C7FF>Bonuspunkte</color>.\n\nHast du eine bestimmte Anzahl Bonuspunkte gesammelt, erhältst du Belohnungen.
+908000000140301	Dies sind Einsteigermissionen, die im Hauptbildschirm angezeigt werden. \nSchließt du eine Mission ab und holst die Belohnung ab, erscheint eine neue Mission.
+908000000150101	Du kannst deine eigenen Informationen einsehen und bearbeiten.\n\n- Namen anzeigen/bearbeiten\n- Spieler-ID anzeigen/kopieren\n- Profilelemente festlegen\n- Selbstvorstellung anzeigen/bearbeiten\n- Spielstatistiken anzeigen\n- Gildeninfos anzeigen/Gildenkarte anzeigen\n- Abzeichen anzeigen
+908000000150102	<color=#95C7FF>Abzeichen</color> erhältst du durch die folgenden Leistungen.\n\nCrash-Kampf (Solo): Schließe den jeweiligen <color=#95C7FF>Crash-Kampf (Solo)</color> eines Events ab. Bei Events mit mehreren Crash-Kämpfen (Solo) musst du den mit dem höchsten Schwierigkeitsgrad abschließen.\nCrash-Kampf (Koop): Schließe den jeweiligen <color=#95C7FF>Crash-Kampf (Koop)</color> eines Events ab. Bei Events mit mehreren Crash-Kämpfen (Koop) musst du den mit dem höchsten Schwierigkeitsgrad abschließen.\nEskalations-Herausforderung (Solo): Schließe <color=#95C7FF>Eskalationskämpfe (Solo) Lv. 20</color> eines Events ab.\nKampf-Rangliste: Platziere dich unter den <color=#95C7FF>Top 20</color>.\nDungeon-Rangliste: Platziere dich unter den <color=#95C7FF>Top 20</color>.\nGilden-Rangliste: Platziere dich unter den <color=#95C7FF>Top 10</color>.\nSchadens-Rangliste: Platziere dich unter den <color=#95C7FF>Top 20</color>.
+908000000150201	Du kannst deine Freunde einsehen, <color=#95C7FF>Freundschaftsanfragen</color> senden und annehmen.\n\nFreunde können sich <color=#95C7FF>zu Koop-Kämpfen einladen</color>, \nund manche Belohnungen steigen, wenn ihr Koop-Kämpfe gemeinsam abschließt.
+908000000150301	Hier erhältst du Spielgegenstände und verschiedene Belohnungen, die an die Geschenkbox geschickt wurden.
+908000000150302	Manche Gegenstände in der Geschenkbox haben ein <color=#95C7FF>Ablaufdatum</color>.\nIst es überschritten, werden sie <color=#95C7FF>automatisch gelöscht</color>.
+908000000150401	Du kannst die Anzeige der erhaltenen <color=#95C7FF>Hintergründe</color> festlegen.\n\nLegst du mehrere Hintergründe in fester oder zufälliger Reihenfolge fest, \nwechselt der Hintergrund des Hauptbildschirms in regelmäßigen Abständen gemäß der Reihenfolge.\n\nWählst du nur einen Hintergrund, bleibt dieser fest eingestellt.
+908000000150501	Nachrichten von Spielern auf deiner Blockliste werden nicht angezeigt. Spieler auf deiner Blockliste werden aus deiner Freundesliste entfernt.
+908000000160101	Den festgelegten Spielernamen kannst du jederzeit im Profil im Menü frei ändern.\n\n*Ein Spielername muss registriert werden.
+908000000160102	Schließt du Kämpfe unter Verbrauch von Ausdauer ab, \nerhältst du Spieler-EP. \nErreichen die EP eine bestimmte Menge, steigt dein Spieler-Lv. \nDadurch kann auch die maximale Ausdauer steigen, und es kann Voraussetzung\nfür bestimmte Inhalte sein.
+908000000160201	Ausdauer wird bei Verstärkungsquests und Koop-Kämpfen verbraucht. \nFehlt dir die nötige Ausdauer für einen Kampf, kannst du ihn nicht beginnen.
+908000000160202	Ausdauer regeneriert sich mit der Zeit von selbst. \nTippst du oben im Hauptbildschirm auf den Ausdauerwert, \nsiehst du die Zeit bis zur vollständigen Regeneration. \nIst deine Ausdauer bereits auf dem Maximum, regeneriert sie sich nicht.
+908000000160203	Du kannst Ausdauer durch Verbrauch roter/blauer Kristalle \noder mit Ausdauer-Gegenständen wiederherstellen. \nMit Kristallen und Gegenständen kann die Ausdauer höchstens auf 999 gebracht werden.
+908000000160301	Diese Belohnung kann einmal pro Tag beim Einloggen abgeholt werden. \nDer Inhalt ändert sich täglich je nach laufendem Login-Bonus.\n\nDer Login-Bonus wird täglich um 12:00 Uhr (PST) zurückgesetzt.
+908000000170101	Mit dem Season Pass erhältst du verschiedene Belohnungen durch Abschließen von <color=#95C7FF>Erkundungen</color>.
+908000000170201	Erkundungen haben verschiedene Bedingungen; erfüllst du sie, kommst du voran.\n\nEs gibt drei Arten von Erkundungen: <color=#95C7FF>Tägliche Erkundung</color>, <color=#95C7FF>Wöchentliche Erkundung</color> \nund <color=#95C7FF>Saison-Erkundung</color>. Jede wird nach ihrem Zeitraum zurückgesetzt.\n\n* Saison-Erkundungen können auch mitten im Zeitraum hinzukommen.
+908000000170202	Mit deinem Fortschritt in der Erkundung <color=#95C7FF>steigt dein Erkundungs-Lv.</color>\n\nMit jedem neuen <color=#95C7FF>Erkundungs-Lv.</color> kannst du die zugehörigen <color=#95C7FF>Belohnungen erhalten</color>.\n*Nach dem Aufstieg deines Erkundungs-Lv. \nkannst du die Belohnungen im Season-Pass-Bildschirm abholen.
+908000000170203	Du kannst dein Erkundungs-Lv. auch mit roten/blauen Kristallen erhöhen. \nErreichst du so das maximale Erkundungs-Lv.,\nverfallen überschüssige Erkundungspunkte.
+908000000170301	Season-Pass-Belohnungen erhältst du über die <color=#95C7FF>normale Jagd</color> und die <color=#95C7FF>Premium-Jagd</color>.\n\nDein Erkundungs-Lv. gilt für die <color=#95C7FF>normale Jagd</color> und die <color=#95C7FF>Premium-Jagd</color> gleichermaßen.
+908000000170302	Die normale Jagd ist eine Jagdroute, die <color=#95C7FF>von Anfang an freigeschaltet</color> ist. \nDu kannst sie mit jeder neuen Saison angehen.
+908000000170303	Anders als die normale Jagd ist die Premium-Jagd zunächst gesperrt, kann aber <color=#95C7FF>durch Kauf freigeschaltet</color> werden. \nNach dem Freischalten <color=#95C7FF>erhältst du zusätzliche Belohnungen</color> zur normalen Jagd.\nDie Premium-Jagd wechselt mit jeder Saison. \nDer Kaufstatus der Premium-Jagd wird beim Saisonwechsel nicht übernommen.\nUm die Belohnungen der Premium-Jagd in der neuen Saison zu erhalten, musst du sie erneut kaufen.
+908000000170304	Bei manchen Belohnungen kannst du eine aus mehreren wählen.\n\nMit <color=#95C7FF>SELECT</color> markierte Symbole sind Auswahlbelohnungen; \nbeim Erhalt wählst du in einem eigenen Bildschirm.
+908000000170401	Der Season Pass ist in regelmäßige <color=#95C7FF>Saisons</color> unterteilt. \nNach Ende des Season Pass können keine Erkundungen mehr abgeschlossen werden.\n\nBelohnungen bereits abgeschlossener Erkundungen können bis zum Beginn des nächsten\nSeason Pass abgeholt werden.
+908000000170402	Beginnt der nächste Season Pass und wurden Belohnungen des vorherigen noch nicht\nabgeholt, werden alle verfügbaren Belohnungen automatisch in die Geschenkbox geschickt.\n\nWurden Auswahlbelohnungen nicht gewählt, \nwird automatisch eine der verfügbaren Belohnungen gewählt und in die Geschenkbox geschickt.
+908000000180101	Die Highwind ist ein Luftschiff, das verstärkt und auch als Kampfschauplatz genutzt werden kann.\nDas Schiff sammelt mit der Zeit Belohnungen an, \ndie du für verschiedene Gegenstände einsammeln kannst.
+908000000180102	Mit bestimmten Gegenständen kann das Luftschiff verstärkt werden, \nwodurch nach und nach die einzelnen Teile des Schiffs verstärkt werden können.
+908000000180103	Erreicht das Luftschiff ein bestimmtes Level, kannst du Luftschiffkämpfe bestreiten, \nund beim Einsammeln von Gegenständen können seltene Gegner erscheinen. \nKämpfe gegen seltene Gegner haben ein Zeitlimit von 60 Minuten.
+908000000180104	Die Einheiten mancher Gegenstände ändern sich, je mehr sich ansammelt.\n \n7–9 Stellen: M\n10–12 Stellen: G\n13–15 Stellen: T\n16–18 Stellen: P\n19–21 Stellen: E\n22–24 Stellen: Z\n25–27 Stellen: Y\n28–30 Stellen: R\n31–33 Stellen: Q
+908000000180201	Mit der Highwind kannst du Gegenstände sammeln.\nDurch Verstärken dieser Gegenstände kannst du deine Charaktere stärken.
+908000000180202	Sammelgegenstände kannst du anhand verschiedener Leistungen in Kämpfen, \nVerstärkungen und mehr verstärken.
+908000000180203	Mit bestimmten Gegenständen können Sammelgegenstände overboostet werden,\nwodurch ihre Effekte steigen.
+908000000200101	Du kannst eine Gilde gründen, in der du mit anderen Mitgliedern chattest und an gildenexklusiven Events teilnimmst.
+908000000200201	Du kannst <color=#95C7FF>eine eigene Gilde gründen</color> oder <color=#95C7FF>einer anderen beitreten</color>. Zum Gründen einer Gilde <color=#95C7FF>benötigst du blaue oder rote Kristalle</color>. Um einer Gilde beizutreten, <color=#95C7FF>musst du eine Anfrage senden, die angenommen werden muss</color>.
+908000000200301	Du kannst Gilden anhand <color=#95C7FF>bestimmter Bedingungen</color> oder per <color=#95C7FF>Gilden-ID</color> suchen.
+908000000200302	Du kannst Gilden auf deiner Merkliste speichern und jederzeit ansehen.\nWird eine Gilde aufgelöst, wird sie automatisch von deiner Merkliste entfernt.
+908000000200401	Es gibt drei Wege, eine Gilde zu verlassen: <color=#95C7FF>freiwillig</color>, durch <color=#95C7FF>manuellen Ausschluss</color> oder durch <color=#95C7FF>automatischen Ausschluss</color>. Gildenmeister und Untermeister können Mitglieder ausschließen. Untermeister können ausgeschlossen werden, nachdem der Gildenmeister sie herabgestuft hat.\n\n<color=#95C7FF>Wird 14 Tage lang kein Gilden-Login erkannt</color>, wirst du automatisch aus der Gilde ausgeschlossen. Verlässt der Gildenmeister die Gilde, gehen seine Rechte automatisch auf ein anderes Mitglied über. Eine Gilde ohne Mitglieder wird aufgelöst.
+908000000200402	Unabhängig davon, wie du eine Gilde verlässt: Verlässt du an einem Tag zweimal eine Gilde, folgt <color=#95C7FF>eine 24-stündige Abklingzeit</color>, in der du keine Gilde gründen oder ihr beitreten kannst.
+908000000200403	<color=#95C7FF>Während Gildenkämpfen können Mitglieder weder vom Gildenmeister und den Untermeistern ausgeschlossen werden, \nnoch können sie die Gilde freiwillig verlassen.</color>\nDiese Einschränkung soll etwa einen Austritt durch Fehlbedienung oder \nungerechtfertigte Ausschlüsse vor der Belohnungsverteilung verhindern.\nDer automatische Ausschluss gilt auch während des Gildenkampf-Zeitraums.\nBeachte, dass ein Gildenbeitritt während Gildenkämpfen möglich ist.
+908000000200501	Beim Einloggen in deine Gilde erhältst du einmal pro Tag Gilden-EP.\nDer Gilden-Login-Bonus wird täglich um 5 Uhr zurückgesetzt.
+908000000200601	Diese Missionen kannst du angehen, wenn du einer Gilde angehörst.\nAbgeschlossene Gildenmissionen bringen Belohnungen wie Gilden-EP oder Punkte, mit denen Gildenboni freigeschaltet oder verstärkt werden können.
+908000000200701	Gildenboni sind Effekte, die allen Gildenmitgliedern automatisch gewährt werden. Gildenmeister und Untermeister können <color=#95C7FF>mit den Bonuspunkten der Gilde diese Boni freischalten oder verstärken</color>.\n*Beim Wechsel zum Haupt- oder Gildenbildschirm werden die Gildenbonus-Effekte aktualisiert.\n\nBonuspunkte können von den Gildenmitgliedern gesammelt werden.
+908000000200801	Im Gildenchat kannst du mit <color=#95C7FF>Text und Stickern</color> mit anderen Gildenmitgliedern kommunizieren, Koop-Kampf-Einladungen senden und Koop-Kämpfen beitreten. Chatverläufe werden <color=#95C7FF>30 Tage</color> gespeichert.
+908000000200901	Gildenmeister und Untermeister können im Gildenmenü verschiedene Gildeneinstellungen ändern.
+908000000200902	Es gibt sieben Gildeneinstellungen:\n\n- Gildenname\n- Gildenwappen\n- Gildenhintergrund\n- Einstellungen Empfohlene Suche\n- Anfrage-Einstellung\n- Gildenausrichtung\n- Gildenvorstellung
+908000000200903	Gildenwappen und -hintergrund werden allen Gildenmitgliedern angezeigt und erscheinen auch auf der Gildenkarte.
+908000000200904	Wählst du „Verbergen“, erscheint deine Gilde nur bei der Suche per Gilden-ID in den Suchergebnissen.
+908000000200905	Ist die Annahmemethode auf „Auto“ gestellt, werden alle Anfragen automatisch angenommen, solange in der Gilde Platz ist.
+908000000201001	Im Gildenmenü kannst du die Mitgliederliste einsehen oder <color=#95C7FF>die Gilde verlassen</color>. Der Gildenmeister kann <color=#95C7FF>Untermeister ernennen und bestimmte Rechte entziehen</color>.
+908000000201102	Wappen und Hintergründe erhältst du durch die Leistungen der Gilde.\nWappen und Hintergründe gehören der Gilde; wechselst du die Gilde, gelten die Leistungen der neuen Gilde.
+908000000201201	Du kannst folgende Informationen über deine Gilde einsehen. Bist du nach dem Freischalten der Gildenfunktion noch keiner Gilde beigetreten, kannst du über Gildenkarten Anfragen senden.\n\n- Gildenname\n- Gildenlevel\n- Gilden-ID anzeigen/kopieren\n- Gildenmeister\n- Gildenmitglieder\n- Annahmemethode\n- Zuletzt aktiv\n- Gründungsdatum\n- Gildenschwerpunkt\n- Gildenvorstellung\n- Spielstil der Gilde\n- Erfolge\n- Aktive Gildenboni
+908000000220101	Memoria kann <color=#95C7FF>einer Party angelegt</color> werden, um alle Partymitglieder zu stärken. Memoria besitzt <color=#95C7FF>Werte</color>, die die gesamte Party stärken, sowie <color=#95C7FF>M-Fähigkeiten</color>.\n\nWerte und M-Fähigkeiten unterscheiden sich je nach Memoria.\n\n*In Koop-Kämpfen wirkt Memoria nur auf deinen eigenen Charakter.\n
+908000000220102	Doppelt erhaltene Memoria werden <color=#95C7FF>automatisch in Memoria-Medaillen umgewandelt</color>. Memoria-Medaillen können im Tausch eingesetzt werden.
+908000000220201	Ein Maß für die Entwicklung der Memoria. Ist eine bestimmte Menge EP gesammelt, steigt das Level (Lv.) der Memoria, und ihre <color=#95C7FF>Werte und M-Fähigkeitspunkte steigen</color>. Manche Memoria <color=#95C7FF>schalten beim Levelaufstieg neue M-Fähigkeiten frei</color>.
+908000000220202	Das Level (Lv.) einer Memoria steigt, wenn eine bestimmte Menge EP gesammelt ist. Memoria-EP erhältst du auf folgende Weise:\n\n- <color=#95C7FF>Schließe einen Kampf mit ausgerüsteter Memoria ab</color>, um der ausgerüsteten Memoria EP zu geben.\n- Nutze <color=#95C7FF>Memoria-Verstärkungsmaterial</color> im Memoria-Verstärkungsbildschirm.\n\nWird mit Material im Memoria-Verstärkungsbildschirm das Max.-Level erreicht, werden überschüssige EP als Memoria-Verstärkungsmaterial zurückerstattet.
